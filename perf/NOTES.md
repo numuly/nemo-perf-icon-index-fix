@@ -31,6 +31,7 @@ after the icon is detached from `details->icons` (batch map may be stale), and r
 was not the profiled hotspot.
 
 ## Not measured / risk
-- No before/after 100k wall-clock median (5-run) yet; no cold/hot cache split.
 - Accessibility behavior (Orca/Accerciser, add/remove/reorder) not manually verified.
+- Controlled 100k/50k wall-clock + perf stat evidence exists (see `AB-RESULTS.md`), but no cold/hot cache split and no non-empty-files/thumbnails/list-view/network workloads.
 - `nemo-desktop` must be restarted to load the new library.
+- Debug assertion (O(B)) checks batch-order/index invariant in `finish_adding_new_icons()` when assertions are enabled.
