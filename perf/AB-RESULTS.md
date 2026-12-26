@@ -90,6 +90,19 @@ Workload: local tmpfs/ext4 dir with N empty files (`f_0`..), icon view, no thumb
 
 Medians (3 runs): task-clock 12.745s -> 5.801s (-54.5%), cycles 52.75B -> 23.25B (-55.9%), instructions 62.09B -> 44.93B (-27.6%).
 
+## 50k perf stat (3 alternating pairs, same method)
+
+| Run | Version | Load | First render | task-clock | cycles | instructions | ctx switches | page faults | VmHWM |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Original | 4.631s | 233ms | 4.246s | 17.61B | 19.11B | 12,601 | 34,845 | 334280 kB |
+| 1 | Patched  | 2.815s | 312ms | 1.680s | 6.75B  | 12.65B | 4,263  | 30,636 | 334692 kB |
+| 2 | Original | 4.293s | 306ms | 3.938s | 16.28B | 19.19B | 11,241 | 33,938 | 333432 kB |
+| 2 | Patched  | 2.856s | 330ms | 1.768s | 7.04B  | 13.18B | 8,992  | 31,518 | 334676 kB |
+| 3 | Original | 4.458s | 273ms | 4.198s | 17.48B | 18.13B | 11,903 | 34,447 | 333228 kB |
+| 3 | Patched  | 2.792s | 305ms | 1.620s | 6.46B  | 12.32B | 4,395  | 29,947 | 334492 kB |
+
+Medians (3 runs): task-clock 4.198s -> 1.680s (-60.0%), cycles 17.48B -> 6.75B (-61.4%), instructions 19.11B -> 12.65B (-33.8%).
+
 ## Interpretation
 
 Solid:
