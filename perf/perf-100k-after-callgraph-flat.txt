@@ -1,0 +1,474 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 8K of event 'cpu/cycles/P'
+# Event count (approx.): 34164595968
+#
+# Overhead  Symbol                                                       Shared Object                  IPC   [IPC Coverage]
+# ........  ...........................................................  .............................  ....................
+#
+     3.22%  [.] g_hash_table_lookup                                      libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---g_hash_table_lookup
+               |          
+               |--0.77%--0x710820eb58d4
+               |          g_param_spec_pool_lookup
+               |          |          
+               |           --0.46%--g_object_set_valist
+               |                     |          
+               |                      --0.43%--eel_canvas_item_set_valist
+               |                                eel_canvas_item_set
+               |                                |          
+               |                                 --0.42%--nemo_icon_view_container_update_icon
+               |                                           nemo_icon_view_container_finish_adding_new_icons
+               |                                           redo_layout_internal
+               |                                           redo_layout_callback
+               |                                           0x710820d9bc1a
+               |                                           0x710820d9d256
+               |                                           g_main_context_iteration
+               |                                           g_application_run
+               |                                           main
+               |                                           __libc_start_call_main
+               |                                           __libc_start_main@@GLIBC_2.34
+               |                                           _start
+               |          
+               |--0.40%--g_signal_handlers_destroy
+               |          |          
+               |           --0.39%--0x710820eb95a4
+               |                     g_object_unref
+               |          
+               |--0.36%--0x710820f6277d
+               |          
+                --0.32%--nemo_icon_container_accessible_icon_added_cb
+                          g_closure_invoke
+                          0x710820ec7bc8
+                          0x710820ec9b65
+                          g_signal_emit_valist
+                          g_signal_emit
+                          nemo_icon_view_container_finish_adding_new_icons
+                          redo_layout_internal
+                          redo_layout_callback
+                          0x710820d9bc1a
+                          0x710820d9d256
+
+     2.83%  [.] _int_malloc                                              libc.so.6                      -      -            
+            |          
+             --2.50%--_int_malloc
+                       |          
+                        --2.17%--__libc_malloc2
+                                  |          
+                                  |--1.25%--g_malloc
+                                  |          |          
+                                  |           --0.38%--g_strdup
+                                  |          
+                                   --0.85%--g_realloc
+                                             |          
+                                              --0.81%--0x710820d62fd2
+                                                        g_ptr_array_add
+                                                        pango_attr_iterator_next
+                                                        |          
+                                                         --0.80%--0x71082125cfce
+                                                                   0x7108212610ad
+                                                                   measure_label_text
+                                                                   nemo_icon_canvas_item_ensure_bounds_up_to_date
+                                                                   nemo_icon_canvas_item_get_bounds_for_layout
+                                                                   nemo_icon_view_container_lay_down_icons
+
+     2.00%  [k] __d_lookup_rcu                                           [kernel.kallsyms]              -      -            
+            |          
+             --1.97%--__d_lookup_rcu
+                       |          
+                        --1.89%--lookup_fast
+                                  |          
+                                  |--1.06%--path_lookupat
+                                  |          filename_lookup
+                                  |          |          
+                                  |           --1.05%--vfs_statx
+                                  |                     |          
+                                  |                      --0.84%--vfs_fstatat
+                                  |                                __do_sys_newfstatat
+                                  |                                __x64_sys_newfstatat
+                                  |                                x64_sys_call
+                                  |                                do_syscall_64
+                                  |                                entry_SYSCALL_64_after_hwframe
+                                  |                                __GI___fstatat64
+                                  |                                g_file_test
+                                  |                                |          
+                                  |                                 --0.53%--0x71082103ec95
+                                  |                                           0x710821043e49
+                                  |          
+                                   --0.81%--link_path_walk
+                                             path_lookupat
+                                             filename_lookup
+                                             |          
+                                              --0.72%--vfs_statx
+                                                        |          
+                                                         --0.66%--vfs_fstatat
+                                                                   __do_sys_newfstatat
+                                                                   __x64_sys_newfstatat
+                                                                   x64_sys_call
+                                                                   do_syscall_64
+                                                                   entry_SYSCALL_64_after_hwframe
+                                                                   __GI___fstatat64
+                                                                   g_file_test
+                                                                   |          
+                                                                    --0.30%--0x71082103ec95
+                                                                              0x710821043e49
+
+     1.49%  [.] g_mutex_lock                                             libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---g_mutex_lock
+               |          
+                --0.34%--0x710820f62769
+
+     1.48%  [.] __strcmp_evex                                            libc.so.6                      -      -            
+            |
+            ---__strcmp_evex
+               |          
+                --0.30%--nemo_file_compare_for_sort
+                          nemo_icon_view_compare_files
+                          0x710820d90e74
+
+     1.39%  [.] __strlen_evex                                            libc.so.6                      -      -            
+            |
+            ---__strlen_evex
+               |          
+                --0.40%--0x71081ecc1f28
+                          0x71081ecc2074
+                          0x71081ecc4a23
+                          0x71081ecc4c0f
+                          0x71081ecbaf18
+                          0x710821043f68
+
+     1.26%  [.] g_type_check_instance_is_a                               libgobject-2.0.so.0.8800.0     -      -            
+            |
+            ---g_type_check_instance_is_a
+
+     1.22%  [.] malloc                                                   libc.so.6                      -      -            
+            |          
+            |--0.61%--tcache_get_n (inlined)
+            |          tcache_get (inlined)
+            |          malloc
+            |          |          
+            |           --0.40%--g_malloc
+            |          
+             --0.61%--malloc
+                       |          
+                        --0.44%--g_malloc
+
+     1.14%  [.] cfree@GLIBC_2.2.5                                        libc.so.6                      -      -            
+            |          
+             --0.94%--cfree@GLIBC_2.2.5
+
+     1.12%  [.] g_mutex_unlock                                           libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---g_mutex_unlock
+
+     1.09%  [.] nemo_icon_container_get_real_selection                   nemo                           -      -            
+            |
+            ---nemo_icon_container_get_real_selection
+               nemo_icon_container_update_selection
+               nemo_icon_container_get_selection
+               nemo_icon_view_get_selection
+
+     1.02%  [.] g_str_hash                                               libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---g_str_hash
+               |          
+                --0.76%--g_hash_table_lookup
+                          |          
+                           --0.48%--0x710820f6277d
+
+     0.92%  [.] _int_free_chunk                                          libc.so.6                      -      -            
+            |
+            ---_int_free_chunk
+
+     0.87%  [.] __strncmp_evex                                           libc.so.6                      -      -            
+            |
+            ---__strncmp_evex
+               |          
+                --0.58%--0x71081ecc1f7e
+                          0x71081ecc2074
+                          0x71081ecc4a23
+                          0x71081ecc4c0f
+                          0x71081ecbaf18
+                          0x710821043f68
+
+     0.85%  [.] g_pointer_bit_lock_and_get                               libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---g_pointer_bit_lock_and_get
+               |          
+                --0.40%--0x710820d79046
+
+     0.84%  [.] nemo_file_get_is_favorite                                nemo                           -      -            
+            |          
+             --0.83%--nemo_file_get_is_favorite
+                       |          
+                        --0.64%--nemo_file_compare_for_sort_internal
+                                  nemo_file_compare_for_sort
+                                  nemo_icon_view_compare_files
+                                  0x710820d90e74
+                                  |          
+                                   --0.36%--0x710820d90e13
+
+     0.78%  [.] __libc_malloc2                                           libc.so.6                      -      -            
+            |
+            ---__libc_malloc2
+               |          
+                --0.71%--g_malloc
+
+     0.70%  [.] __memmove_evex_unaligned_erms                            libc.so.6                      -      -            
+            |          
+             --0.68%--__memmove_evex_unaligned_erms
+
+     0.70%  [k] hash_name                                                [kernel.kallsyms]              -      -            
+            |          
+             --0.68%--hash_name
+                       |          
+                        --0.59%--link_path_walk
+                                  path_lookupat
+                                  filename_lookup
+                                  |          
+                                   --0.47%--vfs_statx
+                                             |          
+                                              --0.45%--vfs_fstatat
+                                                        __do_sys_newfstatat
+                                                        __x64_sys_newfstatat
+                                                        x64_sys_call
+                                                        do_syscall_64
+                                                        entry_SYSCALL_64_after_hwframe
+                                                        __GI___fstatat64
+                                                        g_file_test
+
+     0.69%  [k] clear_bhb_loop                                           [kernel.kallsyms]              -      -            
+            |
+            ---clear_bhb_loop
+               |          
+                --0.62%--entry_SYSCALL_64_after_hwframe
+                          |          
+                           --0.44%--__GI___fstatat64
+                                     g_file_test
+
+     0.68%  [.] compare_by_display_name                                  nemo                           -      -            
+            |
+            ---compare_by_display_name
+               |          
+                --0.61%--nemo_file_compare_for_sort
+                          nemo_icon_view_compare_files
+                          0x710820d90e74
+
+     0.65%  [.] g_source_ref                                             libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---g_source_ref
+               |          
+                --0.59%--0x710820d99583
+                          |          
+                           --0.34%--0x710820d9cad4
+                                     0x710820d9d110
+                                     |          
+                                      --0.33%--g_main_context_iteration
+                                                g_application_run
+                                                main
+                                                __libc_start_call_main
+                                                __libc_start_main@@GLIBC_2.34
+                                                _start
+
+     0.64%  [k] link_path_walk                                           [kernel.kallsyms]              -      -            
+            |          
+             --0.46%--link_path_walk
+                       |          
+                        --0.45%--path_lookupat
+                                  filename_lookup
+                                  |          
+                                   --0.33%--vfs_statx
+                                             |          
+                                              --0.32%--vfs_fstatat
+                                                        __do_sys_newfstatat
+                                                        __x64_sys_newfstatat
+                                                        x64_sys_call
+                                                        do_syscall_64
+                                                        entry_SYSCALL_64_after_hwframe
+                                                        __GI___fstatat64
+                                                        g_file_test
+
+     0.64%  [.] g_pointer_bit_unlock                                     libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---g_pointer_bit_unlock
+               |          
+                --0.32%--0x710820d790c6
+
+     0.60%  [.] _int_free_merge_chunk                                    libc.so.6                      -      -            
+            |          
+             --0.34%--_int_free_create_chunk (inlined)
+                       _int_free_merge_chunk
+                       _int_free_chunk
+
+     0.56%  [.] 0x000000000009862a                                       libharfbuzz.so.0.61232.0       -      -            
+            |
+            ---0x71082016d62a
+               0x71082017601c
+               0x7108201b788e
+               0x7108201bb26b
+               hb_shape_plan_execute
+               hb_shape_full
+
+     0.55%  [.] eel_canvas_group_draw                                    nemo                           -      -            
+            |          
+             --0.53%--eel_canvas_group_draw
+                       eel_canvas_draw
+                       0x710821779d7a
+                       gtk_container_propagate_draw
+                       0x71082152c4bb
+                       0x7108216a27d4
+                       0x71082152cbd4
+                       0x710821537541
+                       0x7108216a3884
+                       0x710821779d7a
+                       gtk_container_propagate_draw
+                       0x71082152c4bb
+                       0x710821779d7a
+                       gtk_container_propagate_draw
+                       0x71082152c4bb
+                       0x7108214cc100
+                       0x71082152cbd4
+                       0x710821537541
+                       0x7108214cc6d4
+                       0x710821779d7a
+                       gtk_container_propagate_draw
+                       0x71082163db23
+                       0x71082152cbd4
+                       0x710821537541
+
+     0.52%  [.] eel_canvas_group_point                                   nemo                           -      -            
+            |
+            ---eel_canvas_group_point
+               pick_current_item
+               |          
+                --0.39%--do_update
+                          idle_handler
+                          0x710820d9bc1a
+                          0x710820d9d256
+                          g_main_context_iteration
+                          g_application_run
+                          main
+                          __libc_start_call_main
+                          __libc_start_main@@GLIBC_2.34
+                          _start
+
+     0.52%  [.] 0x0000000000098666                                       libharfbuzz.so.0.61232.0       -      -            
+            |
+            ---0x71082016d666
+               0x71082017601c
+               0x7108201b788e
+               0x7108201bb26b
+               hb_shape_plan_execute
+               hb_shape_full
+
+     0.50%  [.] g_object_unref                                           libgobject-2.0.so.0.8800.0     -      -            
+            |
+            ---g_object_unref
+
+     0.46%  [.] 0x0000000000055ded                                       libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---0x710820d90ded
+
+     0.46%  [.] 0x0000000000055de0                                       libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---0x710820d90de0
+
+     0.45%  [.] 0x000000000005e132                                       libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---0x710820d99132
+               |          
+                --0.42%--0x710820d995c4
+
+     0.45%  [k] strncpy_from_user                                        [kernel.kallsyms]              -      -            
+            |          
+             --0.44%--strncpy_from_user
+                       |          
+                        --0.40%--do_getname
+                                  |          
+                                   --0.36%--getname_flags
+                                             |          
+                                              --0.35%--vfs_fstatat
+                                                        __do_sys_newfstatat
+                                                        __x64_sys_newfstatat
+                                                        x64_sys_call
+                                                        do_syscall_64
+                                                        entry_SYSCALL_64_after_hwframe
+                                                        __GI___fstatat64
+                                                        g_file_test
+
+     0.44%  [.] 0x0000000000098631                                       libharfbuzz.so.0.61232.0       -      -            
+            |
+            ---0x71082016d631
+               0x71082017601c
+               0x7108201b788e
+               0x7108201bb26b
+               hb_shape_plan_execute
+               hb_shape_full
+
+     0.43%  [.] g_malloc                                                 libglib-2.0.so.0.8800.0        -      -            
+            |
+            ---g_malloc
+
+     0.42%  [.] g_type_check_instance_is_fundamentally_a                 libgobject-2.0.so.0.8800.0     -      -            
+            |
+            ---g_type_check_instance_is_fundamentally_a
+
+     0.41%  [k] step_into_slowpath                                       [kernel.kallsyms]              -      -            
+            |          
+             --0.39%--step_into_slowpath
+                       |          
+                        --0.32%--link_path_walk
+                                  path_lookupat
+                                  filename_lookup
+
+     0.40%  [.] 0x000000000009861e                                       libharfbuzz.so.0.61232.0       -      -            
+            |
+            ---0x71082016d61e
+               0x71082017601c
+               0x7108201b788e
+               0x7108201bb26b
+               hb_shape_plan_execute
+               hb_shape_full
+
+     0.39%  [k] filename_lookup                                          [kernel.kallsyms]              -      -            
+            |          
+             --0.35%--filename_lookup
+
+     0.37%  [k] may_lookup                                               [kernel.kallsyms]              -      -            
+            |          
+             --0.31%--may_lookup
+
+     0.37%  [.] __gconv_transform_utf8_internal                          libc.so.6                      -      -            
+     0.35%  [.] realloc                                                  libc.so.6                      -      -            
+            |          
+             --0.32%--realloc
+                       g_realloc
+
+     0.34%  [k] generic_permission                                       [kernel.kallsyms]              -      -            
+            |          
+             --0.33%--generic_permission
+
+     0.33%  [k] its_return_thunk                                         [kernel.kallsyms]              -      -            
+     0.33%  [.] 0x000000000009863a                                       libharfbuzz.so.0.61232.0       -      -            
+            |
+            ---0x71082016d63a
+               0x71082017601c
+               0x7108201b788e
+               0x7108201bb26b
+               hb_shape_plan_execute
+               hb_shape_full
+
+     0.33%  [k] do_syscall_64                                            [kernel.kallsyms]              -      -            
+            |          
+             --0.32%--do_syscall_64
+
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

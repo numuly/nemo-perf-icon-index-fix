@@ -1,0 +1,2476 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 8K of event 'cpu/cycles/P'
+# Event count (approx.): 34164595968
+#
+#     Self  Symbol                                                          IPC   [IPC Coverage]
+# ........  ..............................................................  ....................
+#
+     3.22%  [.] g_hash_table_lookup                                         -      -            
+            |          
+            |--2.22%--g_hash_table_lookup
+            |          
+             --1.74%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       g_application_run
+                       g_main_context_iteration
+                       0x710820d9d256
+                       0x710820d9bc1a
+
+     2.83%  [.] _int_malloc                                                 -      -            
+            |          
+             --2.06%--_int_malloc
+                       |          
+                        --1.09%--asm_exc_page_fault
+                                  |          
+                                   --1.08%--exc_page_fault
+                                             |          
+                                              --1.06%--do_user_addr_fault
+
+     2.00%  [k] __d_lookup_rcu                                              -      -            
+            |          
+             --1.15%--0x710821043e49
+
+     1.49%  [.] g_mutex_lock                                                -      -            
+     1.47%  [.] __strcmp_evex                                               -      -            
+     1.32%  [.] __strlen_evex                                               -      -            
+     1.26%  [.] g_type_check_instance_is_a                                  -      -            
+     1.22%  [.] malloc                                                      -      -            
+     1.14%  [.] cfree@GLIBC_2.2.5                                           -      -            
+     1.12%  [.] g_mutex_unlock                                              -      -            
+     1.09%  [.] nemo_icon_container_get_real_selection                      -      -            
+     1.02%  [.] g_str_hash                                                  -      -            
+     0.92%  [.] _int_free_chunk                                             -      -            
+     0.84%  [.] nemo_file_get_is_favorite                                   -      -            
+     0.78%  [.] __libc_malloc2                                              -      -            
+            |          
+             --3.50%--__libc_malloc2
+                       |          
+                        --3.35%--_int_malloc
+
+     0.64%  [k] link_path_walk                                              -      -            
+            |          
+             --3.55%--link_path_walk
+                       |          
+                        --1.17%--may_lookup
+
+     0.50%  [.] g_object_unref                                              -      -            
+            |          
+             --3.86%--g_object_unref
+
+     0.45%  [.] strncpy_from_user                                           -      -            
+     0.43%  [.] g_malloc                                                    -      -            
+            |          
+             --4.03%--g_malloc
+                       |          
+                        --3.05%--__libc_malloc2
+                                  |          
+                                   --2.22%--_int_malloc
+
+     0.39%  [.] filename_lookup                                             -      -            
+            |          
+             --6.21%--filename_lookup
+                       |          
+                        --6.14%--path_lookupat
+                                  |          
+                                  |--4.00%--link_path_walk
+                                  |          |          
+                                  |           --1.17%--may_lookup
+                                  |          
+                                   --1.15%--lookup_fast
+                                             |          
+                                              --1.06%--__d_lookup_rcu
+
+     0.37%  [.] may_lookup                                                  -      -            
+     0.35%  [.] realloc                                                     -      -            
+     0.33%  [.] do_syscall_64                                               -      -            
+            |          
+             --12.17%--do_syscall_64
+                       |          
+                        --11.91%--x64_sys_call
+                                  |          
+                                  |--7.15%--__x64_sys_newfstatat
+                                  |          |          
+                                  |           --7.10%--__do_sys_newfstatat
+                                  |                     |          
+                                  |                      --6.94%--vfs_fstatat
+                                  |                                |          
+                                  |                                |--5.44%--vfs_statx
+                                  |                                |          |          
+                                  |                                |           --5.22%--filename_lookup
+                                  |                                |                     |          
+                                  |                                |                      --4.93%--path_lookupat
+                                  |                                |                                |          
+                                  |                                |                                 --3.30%--link_path_walk
+                                  |                                |                                           |          
+                                  |                                |                                            --1.12%--may_lookup
+                                  |                                |          
+                                  |                                 --1.33%--getname_flags
+                                  |                                           |          
+                                  |                                            --1.28%--do_getname
+                                  |          
+                                  |--1.35%--__x64_sys_access
+                                  |          |          
+                                  |           --1.32%--do_faccessat
+                                  |          
+                                   --1.16%--__x64_sys_statx
+                                             |          
+                                              --1.02%--do_statx
+
+     0.29%  [.] __GI___fstatat64                                            -      -            
+            |          
+             --8.35%--__GI___fstatat64
+                       |          
+                        --7.97%--entry_SYSCALL_64_after_hwframe
+                                  |          
+                                   --7.51%--do_syscall_64
+                                             |          
+                                              --7.16%--x64_sys_call
+                                                        |          
+                                                         --7.15%--__x64_sys_newfstatat
+                                                                   |          
+                                                                    --7.10%--__do_sys_newfstatat
+                                                                              |          
+                                                                               --6.94%--vfs_fstatat
+                                                                                         |          
+                                                                                         |--5.44%--vfs_statx
+                                                                                         |          |          
+                                                                                         |           --5.22%--filename_lookup
+                                                                                         |                     |          
+                                                                                         |                      --4.93%--path_lookupat
+                                                                                         |                                |          
+                                                                                         |                                 --3.30%--link_path_walk
+                                                                                         |                                           |          
+                                                                                         |                                            --1.12%--may_lookup
+                                                                                         |          
+                                                                                          --1.33%--getname_flags
+                                                                                                    |          
+                                                                                                     --1.28%--do_getname
+
+     0.28%  [.] __libc_calloc2                                              -      -            
+     0.27%  [.] lookup_fast                                                 -      -            
+            |          
+             --1.95%--lookup_fast
+                       |          
+                        --1.89%--__d_lookup_rcu
+
+     0.25%  [.] g_hash_table_insert                                         -      -            
+     0.25%  [.] measure_label_text                                          -      -            
+            |          
+             --5.16%--measure_label_text
+                       |          
+                        --3.72%--0x7108212610ad
+
+     0.24%  [.] g_type_create_instance                                      -      -            
+            |          
+             --2.20%--g_type_create_instance
+
+     0.23%  [.] g_strdup                                                    -      -            
+            |          
+             --1.55%--g_strdup
+                       |          
+                        --1.11%--g_malloc
+
+     0.23%  [.] g_closure_invoke                                            -      -            
+            |          
+             --4.51%--g_closure_invoke
+                       |          
+                        --1.69%--g_cclosure_marshal_generic
+                                  |          
+                                   --1.65%--ffi_call
+                                             |          
+                                              --1.55%--0x71081f762d15
+                                                        0x71081f767055
+                                                        |          
+                                                         --1.31%--nemo_icon_view_add_file
+                                                                   |          
+                                                                    --1.24%--nemo_icon_container_add
+
+     0.21%  [.] eel_canvas_group_update                                     -      -            
+            |          
+             --1.41%--eel_canvas_group_update
+                       eel_canvas_item_invoke_update
+                       |          
+                        --1.30%--nemo_icon_canvas_item_update
+                                  |          
+                                   --1.02%--eel_canvas_request_redraw
+
+     0.20%  [.] nemo_icon_view_compare_files                                -      -            
+            |          
+             --3.43%--nemo_icon_view_compare_files
+                       |          
+                        --2.95%--nemo_file_compare_for_sort
+                                  |          
+                                   --1.62%--nemo_file_compare_for_sort_internal
+                                             |          
+                                              --1.01%--nemo_file_get_is_favorite
+
+     0.18%  [.] nemo_file_compare_for_sort_internal                         -      -            
+            |          
+             --1.65%--nemo_file_compare_for_sort_internal
+                       |          
+                        --1.01%--nemo_file_get_is_favorite
+
+     0.16%  [.] g_object_new_valist                                         -      -            
+            |          
+             --4.37%--g_object_new_valist
+                       |          
+                        --1.43%--0x710820ebb579
+
+     0.16%  [.] g_array_insert_vals                                         -      -            
+            |          
+             --1.20%--g_array_insert_vals
+
+     0.16%  [.] fnmatch@@GLIBC_2.2.5                                        -      -            
+            |          
+             --1.11%--fnmatch@@GLIBC_2.2.5
+
+     0.14%  [.] g_malloc0                                                   -      -            
+            |          
+             --1.06%--g_malloc0
+
+     0.13%  [.] nemo_file_compare_for_sort                                  -      -            
+            |          
+             --3.01%--nemo_file_compare_for_sort
+                       |          
+                        --1.62%--nemo_file_compare_for_sort_internal
+                                  |          
+                                   --1.01%--nemo_file_get_is_favorite
+
+     0.11%  [.] eel_canvas_item_invoke_update                               -      -            
+            |          
+             --1.51%--eel_canvas_item_invoke_update
+                       eel_canvas_group_update
+                       |          
+                        --1.30%--eel_canvas_item_invoke_update
+                                  nemo_icon_canvas_item_update
+                                  |          
+                                   --1.02%--eel_canvas_request_redraw
+
+     0.11%  [.] g_list_foreach                                              -      -            
+            |          
+             --1.58%--g_list_foreach
+                       g_object_unref
+
+     0.11%  [.] is_needy                                                    -      -            
+            |          
+             --2.19%--is_needy
+                       |          
+                        --1.75%--should_get_directory_count_now
+                                  |          
+                                   --1.69%--nemo_file_should_show_directory_item_count
+                                             |          
+                                              --1.68%--nemo_file_get_filesystem_use_preview
+                                                        |          
+                                                         --1.66%--nemo_directory_get_corresponding_file
+                                                                   nemo_directory_get_existing_corresponding_file
+                                                                   |          
+                                                                    --1.45%--nemo_file_get_existing_by_uri
+
+     0.11%  [.] dequeue_pending_idle_callback                               -      -            
+            |          
+             --10.46%--dequeue_pending_idle_callback
+                       |          
+                       |--6.84%--nemo_file_new_from_info
+                       |          |          
+                       |           --6.24%--update_info_internal
+                       |                     |          
+                       |                     |--1.28%--g_file_info_has_attribute
+                       |                     |          
+                       |                      --1.22%--update_links_if_target
+                       |                                get_link_files
+                       |                                |          
+                       |                                 --1.14%--nemo_file_get_uri
+                       |          
+                        --1.57%--g_list_free_full
+                                  g_list_foreach
+                                  g_object_unref
+
+     0.10%  [.] nemo_directory_async_state_changed                          -      -            
+            |          
+             --3.32%--nemo_directory_async_state_changed
+                       |          
+                        --2.12%--is_needy
+                                  |          
+                                   --1.75%--should_get_directory_count_now
+                                             |          
+                                              --1.69%--nemo_file_should_show_directory_item_count
+                                                        |          
+                                                         --1.68%--nemo_file_get_filesystem_use_preview
+                                                                   |          
+                                                                    --1.66%--nemo_directory_get_corresponding_file
+                                                                              nemo_directory_get_existing_corresponding_file
+                                                                              |          
+                                                                               --1.45%--nemo_file_get_existing_by_uri
+
+     0.10%  [.] entry_SYSCALL_64_after_hwframe                              -      -            
+            |          
+             --13.18%--entry_SYSCALL_64_after_hwframe
+                       |          
+                        --12.45%--do_syscall_64
+                                  |          
+                                   --11.91%--x64_sys_call
+                                             |          
+                                             |--7.15%--__x64_sys_newfstatat
+                                             |          |          
+                                             |           --7.10%--__do_sys_newfstatat
+                                             |                     |          
+                                             |                      --6.94%--vfs_fstatat
+                                             |                                |          
+                                             |                                |--5.44%--vfs_statx
+                                             |                                |          |          
+                                             |                                |           --5.22%--filename_lookup
+                                             |                                |                     |          
+                                             |                                |                      --4.93%--path_lookupat
+                                             |                                |                                |          
+                                             |                                |                                 --3.30%--link_path_walk
+                                             |                                |                                           |          
+                                             |                                |                                            --1.12%--may_lookup
+                                             |                                |          
+                                             |                                 --1.33%--getname_flags
+                                             |                                           |          
+                                             |                                            --1.28%--do_getname
+                                             |          
+                                             |--1.35%--__x64_sys_access
+                                             |          |          
+                                             |           --1.32%--do_faccessat
+                                             |          
+                                              --1.16%--__x64_sys_statx
+                                                        |          
+                                                         --1.02%--do_statx
+
+     0.09%  [.] nemo_icon_canvas_item_ensure_bounds_up_to_date              -      -            
+            |          
+             --5.49%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                       |          
+                        --5.34%--measure_label_text
+                                  |          
+                                   --3.67%--0x7108212610ad
+
+     0.09%  [.] g_object_new_with_properties                                -      -            
+            |          
+             --1.86%--g_object_new_with_properties
+                       |          
+                        --1.03%--0x710820ebb3e3
+                                  |          
+                                   --1.01%--g_type_create_instance
+
+     0.09%  [.] g_build_filename                                            -      -            
+            |          
+             --2.64%--g_build_filename
+
+     0.09%  [.] nemo_icon_view_container_lay_down_icons                     -      -            
+            |          
+             --5.56%--nemo_icon_view_container_lay_down_icons
+                       |          
+                        --5.31%--nemo_icon_canvas_item_get_bounds_for_layout
+                                  |          
+                                   --5.29%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                                             |          
+                                              --5.11%--measure_label_text
+                                                        |          
+                                                         --3.46%--0x7108212610ad
+
+     0.09%  [.] do_faccessat                                                -      -            
+            |          
+             --1.26%--do_faccessat
+
+     0.09%  [.] update_info_internal                                        -      -            
+            |          
+             --6.18%--update_info_internal
+                       |          
+                       |--1.28%--g_file_info_has_attribute
+                       |          
+                        --1.22%--update_links_if_target
+                                  get_link_files
+                                  |          
+                                   --1.14%--nemo_file_get_uri
+
+     0.08%  [.] g_realloc                                                   -      -            
+            |          
+             --2.54%--g_realloc
+                       |          
+                        --1.27%--realloc
+
+     0.08%  [.] __do_sys_newfstatat                                         -      -            
+            |          
+             --7.03%--__do_sys_newfstatat
+                       |          
+                        --6.94%--vfs_fstatat
+                                  |          
+                                  |--5.44%--vfs_statx
+                                  |          |          
+                                  |           --5.22%--filename_lookup
+                                  |                     |          
+                                  |                      --4.93%--path_lookupat
+                                  |                                |          
+                                  |                                 --3.30%--link_path_walk
+                                  |                                           |          
+                                  |                                            --1.12%--may_lookup
+                                  |          
+                                   --1.33%--getname_flags
+                                             |          
+                                              --1.28%--do_getname
+
+     0.07%  [.] path_lookupat                                               -      -            
+            |          
+             --6.12%--path_lookupat
+                       |          
+                       |--4.00%--link_path_walk
+                       |          |          
+                       |           --1.17%--may_lookup
+                       |          
+                        --1.15%--lookup_fast
+                                  |          
+                                   --1.06%--__d_lookup_rcu
+
+     0.07%  [.] g_object_ref                                                -      -            
+     0.07%  [.] __GI___access                                               -      -            
+            |          
+             --1.58%--__GI___access
+                       |          
+                        --1.51%--entry_SYSCALL_64_after_hwframe
+                                  |          
+                                   --1.40%--do_syscall_64
+                                             |          
+                                              --1.37%--x64_sys_call
+                                                        |          
+                                                         --1.35%--__x64_sys_access
+                                                                   |          
+                                                                    --1.32%--do_faccessat
+
+     0.06%  [.] nemo_icon_canvas_item_set_property                          -      -            
+            |          
+             --4.89%--nemo_icon_canvas_item_set_property
+                       |          
+                        --3.21%--atk_gobject_accessible_for_object
+                                  |          
+                                   --2.87%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                                             |          
+                                              --1.84%--gtk_text_buffer_set_text
+                                                        |          
+                                                         --1.79%--gtk_text_buffer_get_bounds
+
+     0.06%  [.] g_object_new                                                -      -            
+            |          
+             --5.82%--g_object_new
+                       |          
+                       |--3.86%--g_object_new_valist
+                       |          |          
+                       |           --1.42%--0x710820ebb579
+                       |          
+                        --1.95%--g_object_new_with_properties
+                                  |          
+                                   --1.04%--0x710820ebb3e3
+                                             |          
+                                              --1.01%--g_type_create_instance
+
+     0.06%  [.] g_param_spec_pool_lookup                                    -      -            
+            |          
+             --1.74%--g_param_spec_pool_lookup
+                       |          
+                        --1.20%--0x710820eb58d4
+                                  |          
+                                   --1.17%--g_hash_table_lookup
+
+     0.06%  [.] __handle_mm_fault                                           -      -            
+            |          
+             --1.07%--__handle_mm_fault
+                       handle_pte_fault
+                       |          
+                        --1.00%--do_anonymous_page
+
+     0.06%  [.] hb_shape_plan_execute                                       -      -            
+            |          
+             --5.53%--hb_shape_plan_execute
+                       |          
+                        --3.95%--0x7108201bb26b
+                                  |          
+                                   --3.86%--0x7108201b788e
+                                             |          
+                                              --3.50%--0x71082017601c
+
+     0.06%  [.] do_getname                                                  -      -            
+            |          
+             --1.60%--do_getname
+                       |          
+                        --1.16%--strncpy_from_user
+
+     0.05%  [.] x64_sys_call                                                -      -            
+            |          
+             --11.88%--x64_sys_call
+                       |          
+                       |--7.15%--__x64_sys_newfstatat
+                       |          |          
+                       |           --7.10%--__do_sys_newfstatat
+                       |                     |          
+                       |                      --6.94%--vfs_fstatat
+                       |                                |          
+                       |                                |--5.44%--vfs_statx
+                       |                                |          |          
+                       |                                |           --5.22%--filename_lookup
+                       |                                |                     |          
+                       |                                |                      --4.93%--path_lookupat
+                       |                                |                                |          
+                       |                                |                                 --3.30%--link_path_walk
+                       |                                |                                           |          
+                       |                                |                                            --1.12%--may_lookup
+                       |                                |          
+                       |                                 --1.33%--getname_flags
+                       |                                           |          
+                       |                                            --1.28%--do_getname
+                       |          
+                       |--1.35%--__x64_sys_access
+                       |          |          
+                       |           --1.32%--do_faccessat
+                       |          
+                        --1.16%--__x64_sys_statx
+                                  |          
+                                   --1.02%--do_statx
+
+     0.05%  [.] g_object_set_valist                                         -      -            
+            |          
+             --6.23%--g_object_set_valist
+                       |          
+                       |--4.97%--0x710820ebab47
+                       |          |          
+                       |           --4.51%--nemo_icon_canvas_item_set_property
+                       |                     |          
+                       |                      --2.89%--atk_gobject_accessible_for_object
+                       |                                |          
+                       |                                 --2.55%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                       |                                           |          
+                       |                                            --1.75%--gtk_text_buffer_set_text
+                       |                                                      |          
+                       |                                                       --1.70%--gtk_text_buffer_get_bounds
+                       |          
+                        --1.08%--g_param_spec_pool_lookup
+
+     0.05%  [.] g_list_free_full                                            -      -            
+            |          
+             --1.59%--g_list_free_full
+                       g_list_foreach
+                       |          
+                        --1.57%--g_object_unref
+
+     0.05%  [.] display_pending_files                                       -      -            
+            |          
+             --1.59%--display_pending_files
+
+     0.05%  [.] vfs_statx                                                   -      -            
+            |          
+             --6.30%--vfs_statx
+                       |          
+                        --5.75%--filename_lookup
+                                  |          
+                                   --5.40%--path_lookupat
+                                             |          
+                                             |--3.46%--link_path_walk
+                                             |          |          
+                                             |           --1.14%--may_lookup
+                                             |          
+                                              --1.12%--lookup_fast
+                                                        |          
+                                                         --1.05%--__d_lookup_rcu
+
+     0.05%  [.] g_file_info_has_attribute                                   -      -            
+            |          
+             --1.24%--g_file_info_has_attribute
+
+     0.04%  [.] g_filename_to_uri                                           -      -            
+            |          
+             --1.24%--g_filename_to_uri
+
+     0.04%  [.] vfs_fstatat                                                 -      -            
+            |          
+             --6.94%--vfs_fstatat
+                       |          
+                       |--5.44%--vfs_statx
+                       |          |          
+                       |           --5.22%--filename_lookup
+                       |                     |          
+                       |                      --4.93%--path_lookupat
+                       |                                |          
+                       |                                 --3.30%--link_path_walk
+                       |                                           |          
+                       |                                            --1.12%--may_lookup
+                       |          
+                        --1.33%--getname_flags
+                                  |          
+                                   --1.28%--do_getname
+
+     0.04%  [.] nemo_icon_view_container_update_icon                        -      -            
+            |          
+             --5.79%--nemo_icon_view_container_update_icon
+                       |          
+                       |--4.09%--eel_canvas_item_set
+                       |          |          
+                       |           --4.06%--eel_canvas_item_set_valist
+                       |                     |          
+                       |                      --4.03%--g_object_set_valist
+                       |                                |          
+                       |                                 --2.93%--0x710820ebab47
+                       |                                           nemo_icon_canvas_item_set_property
+                       |                                           |          
+                       |                                            --2.13%--atk_gobject_accessible_for_object
+                       |                                                      |          
+                       |                                                       --1.85%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                       |                                                                 |          
+                       |                                                                  --1.47%--gtk_text_buffer_set_text
+                       |                                                                            |          
+                       |                                                                             --1.42%--gtk_text_buffer_get_bounds
+                       |          
+                        --1.18%--nemo_icon_view_container_get_icon_images
+
+     0.04%  [.] eel_canvas_item_set_valist                                  -      -            
+            |          
+             --5.11%--eel_canvas_item_set_valist
+                       |          
+                        --5.04%--g_object_set_valist
+                                  |          
+                                  |--3.86%--0x710820ebab47
+                                  |          nemo_icon_canvas_item_set_property
+                                  |          |          
+                                  |           --2.74%--atk_gobject_accessible_for_object
+                                  |                     |          
+                                  |                      --2.40%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                                  |                                |          
+                                  |                                 --1.75%--gtk_text_buffer_set_text
+                                  |                                           |          
+                                  |                                            --1.70%--gtk_text_buffer_get_bounds
+                                  |          
+                                   --1.02%--g_param_spec_pool_lookup
+
+     0.04%  [.] do_anonymous_page                                           -      -            
+     0.04%  [.] __x64_sys_newfstatat                                        -      -            
+            |          
+             --7.13%--__x64_sys_newfstatat
+                       |          
+                        --7.10%--__do_sys_newfstatat
+                                  |          
+                                   --6.94%--vfs_fstatat
+                                             |          
+                                             |--5.44%--vfs_statx
+                                             |          |          
+                                             |           --5.22%--filename_lookup
+                                             |                     |          
+                                             |                      --4.93%--path_lookupat
+                                             |                                |          
+                                             |                                 --3.30%--link_path_walk
+                                             |                                           |          
+                                             |                                            --1.12%--may_lookup
+                                             |          
+                                              --1.33%--getname_flags
+                                                        |          
+                                                         --1.28%--do_getname
+
+     0.03%  [.] eel_canvas_item_set                                         -      -            
+            |          
+             --5.07%--eel_canvas_item_set
+                       eel_canvas_item_set_valist
+                       |          
+                        --4.99%--g_object_set_valist
+                                  |          
+                                  |--3.81%--0x710820ebab47
+                                  |          nemo_icon_canvas_item_set_property
+                                  |          |          
+                                  |           --2.72%--atk_gobject_accessible_for_object
+                                  |                     |          
+                                  |                      --2.37%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                                  |                                |          
+                                  |                                 --1.74%--gtk_text_buffer_set_text
+                                  |                                           |          
+                                  |                                            --1.69%--gtk_text_buffer_get_bounds
+                                  |          
+                                   --1.02%--g_param_spec_pool_lookup
+
+     0.03%  [.] g_signal_emit_valist                                        -      -            
+            |          
+             --5.88%--g_signal_emit_valist
+                       |          
+                       |--3.19%--0x710820ec9b65
+                       |          |          
+                       |           --1.58%--0x710820ec7bc8
+                       |                     |          
+                       |                      --1.54%--g_closure_invoke
+                       |          
+                        --1.36%--0x710820ec9cc8
+
+     0.03%  [.] g_signal_emit                                               -      -            
+            |          
+             --5.82%--g_signal_emit
+                       g_signal_emit_valist
+                       |          
+                       |--3.12%--0x710820ec9b65
+                       |          |          
+                       |           --1.56%--0x710820ec7bc8
+                       |                     |          
+                       |                      --1.53%--g_closure_invoke
+                       |          
+                        --1.33%--0x710820ec9cc8
+
+     0.03%  [.] atk_gobject_accessible_for_object                           -      -            
+            |          
+             --3.28%--atk_gobject_accessible_for_object
+                       |          
+                        --2.92%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                                  |          
+                                   --1.85%--gtk_text_buffer_set_text
+                                             |          
+                                              --1.80%--gtk_text_buffer_get_bounds
+
+     0.03%  [.] nemo_icon_view_container_finish_adding_new_icons            -      -            
+            |          
+             --9.30%--nemo_icon_view_container_finish_adding_new_icons
+                       |          
+                       |--5.52%--nemo_icon_view_container_update_icon
+                       |          |          
+                       |          |--3.90%--eel_canvas_item_set
+                       |          |          |          
+                       |          |           --3.87%--eel_canvas_item_set_valist
+                       |          |                     |          
+                       |          |                      --3.84%--g_object_set_valist
+                       |          |                                |          
+                       |          |                                 --2.74%--0x710820ebab47
+                       |          |                                           nemo_icon_canvas_item_set_property
+                       |          |                                           |          
+                       |          |                                            --2.00%--atk_gobject_accessible_for_object
+                       |          |                                                      |          
+                       |          |                                                       --1.73%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                       |          |                                                                 |          
+                       |          |                                                                  --1.37%--gtk_text_buffer_set_text
+                       |          |                                                                            |          
+                       |          |                                                                             --1.32%--gtk_text_buffer_get_bounds
+                       |          |          
+                       |           --1.06%--nemo_icon_view_container_get_icon_images
+                       |          
+                       |--1.79%--nemo_icon_container_finish_adding_icon
+                       |          
+                        --1.16%--g_signal_emit
+                                  g_signal_emit_valist
+
+     0.03%  [.] g_cclosure_marshal_generic                                  -      -            
+            |          
+             --1.67%--g_cclosure_marshal_generic
+                       |          
+                        --1.65%--ffi_call
+                                  |          
+                                   --1.55%--0x71081f762d15
+                                             0x71081f767055
+                                             |          
+                                              --1.31%--nemo_icon_view_add_file
+                                                        |          
+                                                         --1.24%--nemo_icon_container_add
+
+     0.03%  [.] handle_pte_fault                                            -      -            
+            |          
+             --1.04%--handle_pte_fault
+                       |          
+                        --1.00%--do_anonymous_page
+
+     0.02%  [.] nemo_icon_container_add                                     -      -            
+            |
+            ---nemo_icon_container_add
+
+     0.02%  [.] do_user_addr_fault                                          -      -            
+            |          
+             --1.30%--do_user_addr_fault
+                       |          
+                        --1.16%--handle_mm_fault
+                                  |          
+                                   --1.12%--__handle_mm_fault
+                                             |          
+                                              --1.07%--handle_pte_fault
+                                                        |          
+                                                         --1.00%--do_anonymous_page
+
+     0.02%  [.] nemo_icon_canvas_item_get_bounds_for_layout                 -      -            
+            |          
+             --5.29%--nemo_icon_canvas_item_get_bounds_for_layout
+                       nemo_icon_canvas_item_ensure_bounds_up_to_date
+                       |          
+                        --5.11%--measure_label_text
+                                  |          
+                                   --3.46%--0x7108212610ad
+
+     0.02%  [.] nemo_icon_view_add_file                                     -      -            
+            |          
+             --1.30%--nemo_icon_view_add_file
+                       |          
+                        --1.24%--nemo_icon_container_add
+
+     0.02%  [.] g_file_test                                                 -      -            
+            |          
+             --8.66%--g_file_test
+                       |          
+                        --8.63%--__GI___fstatat64
+                                  |          
+                                   --7.97%--entry_SYSCALL_64_after_hwframe
+                                             |          
+                                              --7.51%--do_syscall_64
+                                                        |          
+                                                         --7.15%--x64_sys_call
+                                                                   |          
+                                                                    --7.14%--__x64_sys_newfstatat
+                                                                              |          
+                                                                               --7.09%--__do_sys_newfstatat
+                                                                                         |          
+                                                                                          --6.94%--vfs_fstatat
+                                                                                                    |          
+                                                                                                    |--5.44%--vfs_statx
+                                                                                                    |          |          
+                                                                                                    |           --5.22%--filename_lookup
+                                                                                                    |                     |          
+                                                                                                    |                      --4.93%--path_lookupat
+                                                                                                    |                                |          
+                                                                                                    |                                 --3.30%--link_path_walk
+                                                                                                    |                                           |          
+                                                                                                    |                                            --1.12%--may_lookup
+                                                                                                    |          
+                                                                                                     --1.33%--getname_flags
+                                                                                                               |          
+                                                                                                                --1.28%--do_getname
+
+     0.02%  [.] nemo_file_get_uri                                           -      -            
+            |
+            ---nemo_file_get_uri
+
+     0.01%  [.] eel_canvas_request_redraw                                   -      -            
+            |
+            ---eel_canvas_request_redraw
+               |          
+                --1.01%--0x71082134a188
+
+     0.01%  [.] pango_shape_item                                            -      -            
+            |          
+             --1.80%--pango_shape_item
+                       |          
+                        --1.63%--0x7108212715c7
+                                  |          
+                                   --1.09%--0x71082127093b
+                                             |          
+                                              --1.07%--hb_shape_full
+
+     0.01%  [.] gtk_text_buffer_get_bounds                                  -      -            
+            |          
+             --2.23%--gtk_text_buffer_get_bounds
+
+     0.01%  [.] hb_shape_full                                               -      -            
+            |
+            ---hb_shape_full
+               |          
+                --5.52%--hb_shape_plan_execute
+                          |          
+                           --3.90%--0x7108201bb26b
+                                     |          
+                                      --3.81%--0x7108201b788e
+                                                |          
+                                                 --3.45%--0x71082017601c
+
+     0.01%  [.] ffi_call                                                    -      -            
+            |          
+             --1.87%--ffi_call
+                       |          
+                        --1.79%--0x71081f762d15
+                                  0x71081f767055
+                                  |          
+                                   --1.31%--nemo_icon_view_add_file
+                                             |          
+                                              --1.24%--nemo_icon_container_add
+
+     0.01%  [.] handle_mm_fault                                             -      -            
+            |          
+             --1.14%--handle_mm_fault
+                       |          
+                        --1.12%--__handle_mm_fault
+                                  |          
+                                   --1.07%--handle_pte_fault
+                                             |          
+                                              --1.00%--do_anonymous_page
+
+     0.01%  [.] exc_page_fault                                              -      -            
+            |          
+             --1.36%--exc_page_fault
+                       |          
+                        --1.33%--do_user_addr_fault
+                                  |          
+                                   --1.16%--handle_mm_fault
+                                             |          
+                                              --1.12%--__handle_mm_fault
+                                                        |          
+                                                         --1.07%--handle_pte_fault
+                                                                   |          
+                                                                    --1.00%--do_anonymous_page
+
+     0.01%  [.] g_main_context_iteration                                    -      -            
+            |          
+             --35.83%--g_main_context_iteration
+                       |          
+                       |--31.79%--0x710820d9d256
+                       |          |          
+                       |           --31.55%--0x710820d9bc1a
+                       |                     |          
+                       |                     |--12.60%--redo_layout_callback
+                       |                     |          redo_layout_internal
+                       |                     |          |          
+                       |                     |          |--7.16%--nemo_icon_view_container_finish_adding_new_icons
+                       |                     |          |          |          
+                       |                     |          |          |--4.11%--nemo_icon_view_container_update_icon
+                       |                     |          |          |          |          
+                       |                     |          |          |          |--2.49%--eel_canvas_item_set
+                       |                     |          |          |          |          |          
+                       |                     |          |          |          |           --2.46%--eel_canvas_item_set_valist
+                       |                     |          |          |          |                     |          
+                       |                     |          |          |          |                      --2.43%--g_object_set_valist
+                       |                     |          |          |          |                                |          
+                       |                     |          |          |          |                                 --1.33%--0x710820ebab47
+                       |                     |          |          |          |                                           nemo_icon_canvas_item_set_property
+                       |                     |          |          |          |          
+                       |                     |          |          |           --1.06%--nemo_icon_view_container_get_icon_images
+                       |                     |          |          |          
+                       |                     |          |           --1.79%--nemo_icon_container_finish_adding_icon
+                       |                     |          |          
+                       |                     |          |--3.06%--nemo_icon_container_sort_icons
+                       |                     |          |          |          
+                       |                     |          |          |--1.28%--0x710820d90e24
+                       |                     |          |          |          
+                       |                     |          |           --1.23%--0x710820d90e13
+                       |                     |          |          
+                       |                     |           --2.16%--nemo_icon_view_container_lay_down_icons
+                       |                     |                     |          
+                       |                     |                      --1.82%--nemo_icon_canvas_item_get_bounds_for_layout
+                       |                     |                                |          
+                       |                     |                                 --1.80%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                       |                     |                                           |          
+                       |                     |                                            --1.62%--measure_label_text
+                       |                     |          
+                       |                     |--10.05%--dequeue_pending_idle_callback
+                       |                     |          |          
+                       |                     |          |--6.84%--nemo_file_new_from_info
+                       |                     |          |          |          
+                       |                     |          |           --6.24%--update_info_internal
+                       |                     |          |                     |          
+                       |                     |          |                     |--1.28%--g_file_info_has_attribute
+                       |                     |          |                     |          
+                       |                     |          |                      --1.22%--update_links_if_target
+                       |                     |          |                                get_link_files
+                       |                     |          |                                |          
+                       |                     |          |                                 --1.14%--nemo_file_get_uri
+                       |                     |          |          
+                       |                     |           --1.57%--g_list_free_full
+                       |                     |                     g_list_foreach
+                       |                     |                     g_object_unref
+                       |                     |          
+                       |                     |--3.89%--favorite_check_callback
+                       |                     |          |          
+                       |                     |           --2.74%--nemo_directory_async_state_changed
+                       |                     |                     |          
+                       |                     |                      --1.85%--is_needy
+                       |                     |                                |          
+                       |                     |                                 --1.69%--should_get_directory_count_now
+                       |                     |                                           |          
+                       |                     |                                            --1.62%--nemo_file_should_show_directory_item_count
+                       |                     |                                                      |          
+                       |                     |                                                       --1.61%--nemo_file_get_filesystem_use_preview
+                       |                     |                                                                 |          
+                       |                     |                                                                  --1.59%--nemo_directory_get_corresponding_file
+                       |                     |                                                                            nemo_directory_get_existing_corresponding_file
+                       |                     |                                                                            |          
+                       |                     |                                                                             --1.39%--nemo_file_get_existing_by_uri
+                       |                     |          
+                       |                     |--2.40%--0x710820d9da70
+                       |                     |          |          
+                       |                     |           --1.23%--display_pending_callback
+                       |                     |                     display_pending_files
+                       |                     |          
+                       |                      --2.02%--idle_handler
+                       |                                do_update
+                       |                                |          
+                       |                                 --1.62%--eel_canvas_item_invoke_update
+                       |                                           eel_canvas_group_update
+                       |                                           |          
+                       |                                            --1.41%--eel_canvas_item_invoke_update
+                       |                                                      |          
+                       |                                                       --1.30%--nemo_icon_canvas_item_update
+                       |                                                                 |          
+                       |                                                                  --1.02%--eel_canvas_request_redraw
+                       |          
+                       |--1.68%--0x710820d9d08e
+                       |          
+                        --1.66%--0x710820d9d110
+
+     0.01%  [.] process_new_files                                           -      -            
+            |
+            ---process_new_files
+
+     0.01%  [.] g_themed_icon_new_from_names                                -      -            
+            |          
+             --2.10%--g_themed_icon_new_from_names
+                       |          
+                        --2.00%--g_object_new
+                                  |          
+                                   --1.98%--g_object_new_valist
+                                             |          
+                                              --1.26%--0x710820ebb579
+
+     0.01%  [.] favorite_check_callback                                     -      -            
+            |          
+             --3.89%--favorite_check_callback
+                       |          
+                        --2.75%--nemo_directory_async_state_changed
+                                  |          
+                                   --1.85%--is_needy
+                                             |          
+                                              --1.69%--should_get_directory_count_now
+                                                        |          
+                                                         --1.62%--nemo_file_should_show_directory_item_count
+                                                                   |          
+                                                                    --1.61%--nemo_file_get_filesystem_use_preview
+                                                                              |          
+                                                                               --1.59%--nemo_directory_get_corresponding_file
+                                                                                         nemo_directory_get_existing_corresponding_file
+                                                                                         |          
+                                                                                          --1.39%--nemo_file_get_existing_by_uri
+
+     0.01%  [.] g_application_run                                           -      -            
+            |          
+             --35.60%--g_application_run
+                       |          
+                        --35.59%--g_main_context_iteration
+                                  |          
+                                  |--31.55%--0x710820d9d256
+                                  |          |          
+                                  |           --31.32%--0x710820d9bc1a
+                                  |                     |          
+                                  |                     |--12.38%--redo_layout_callback
+                                  |                     |          redo_layout_internal
+                                  |                     |          |          
+                                  |                     |          |--7.00%--nemo_icon_view_container_finish_adding_new_icons
+                                  |                     |          |          |          
+                                  |                     |          |          |--4.04%--nemo_icon_view_container_update_icon
+                                  |                     |          |          |          |          
+                                  |                     |          |          |          |--2.41%--eel_canvas_item_set
+                                  |                     |          |          |          |          |          
+                                  |                     |          |          |          |           --2.39%--eel_canvas_item_set_valist
+                                  |                     |          |          |          |                     |          
+                                  |                     |          |          |          |                      --2.35%--g_object_set_valist
+                                  |                     |          |          |          |                                |          
+                                  |                     |          |          |          |                                 --1.26%--0x710820ebab47
+                                  |                     |          |          |          |                                           nemo_icon_canvas_item_set_property
+                                  |                     |          |          |          |          
+                                  |                     |          |          |           --1.06%--nemo_icon_view_container_get_icon_images
+                                  |                     |          |          |          
+                                  |                     |          |           --1.79%--nemo_icon_container_finish_adding_icon
+                                  |                     |          |          
+                                  |                     |          |--3.01%--nemo_icon_container_sort_icons
+                                  |                     |          |          |          
+                                  |                     |          |          |--1.27%--0x710820d90e24
+                                  |                     |          |          |          
+                                  |                     |          |           --1.19%--0x710820d90e13
+                                  |                     |          |          
+                                  |                     |           --2.16%--nemo_icon_view_container_lay_down_icons
+                                  |                     |                     |          
+                                  |                     |                      --1.82%--nemo_icon_canvas_item_get_bounds_for_layout
+                                  |                     |                                |          
+                                  |                     |                                 --1.80%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                                  |                     |                                           |          
+                                  |                     |                                            --1.62%--measure_label_text
+                                  |                     |          
+                                  |                     |--10.04%--dequeue_pending_idle_callback
+                                  |                     |          |          
+                                  |                     |          |--6.84%--nemo_file_new_from_info
+                                  |                     |          |          |          
+                                  |                     |          |           --6.24%--update_info_internal
+                                  |                     |          |                     |          
+                                  |                     |          |                     |--1.28%--g_file_info_has_attribute
+                                  |                     |          |                     |          
+                                  |                     |          |                      --1.22%--update_links_if_target
+                                  |                     |          |                                get_link_files
+                                  |                     |          |                                |          
+                                  |                     |          |                                 --1.14%--nemo_file_get_uri
+                                  |                     |          |          
+                                  |                     |           --1.57%--g_list_free_full
+                                  |                     |                     g_list_foreach
+                                  |                     |                     g_object_unref
+                                  |                     |          
+                                  |                     |--3.89%--favorite_check_callback
+                                  |                     |          |          
+                                  |                     |           --2.74%--nemo_directory_async_state_changed
+                                  |                     |                     |          
+                                  |                     |                      --1.85%--is_needy
+                                  |                     |                                |          
+                                  |                     |                                 --1.69%--should_get_directory_count_now
+                                  |                     |                                           |          
+                                  |                     |                                            --1.62%--nemo_file_should_show_directory_item_count
+                                  |                     |                                                      |          
+                                  |                     |                                                       --1.61%--nemo_file_get_filesystem_use_preview
+                                  |                     |                                                                 |          
+                                  |                     |                                                                  --1.59%--nemo_directory_get_corresponding_file
+                                  |                     |                                                                            nemo_directory_get_existing_corresponding_file
+                                  |                     |                                                                            |          
+                                  |                     |                                                                             --1.39%--nemo_file_get_existing_by_uri
+                                  |                     |          
+                                  |                     |--2.39%--0x710820d9da70
+                                  |                     |          |          
+                                  |                     |           --1.23%--display_pending_callback
+                                  |                     |                     display_pending_files
+                                  |                     |          
+                                  |                      --2.02%--idle_handler
+                                  |                                do_update
+                                  |                                |          
+                                  |                                 --1.62%--eel_canvas_item_invoke_update
+                                  |                                           eel_canvas_group_update
+                                  |                                           |          
+                                  |                                            --1.41%--eel_canvas_item_invoke_update
+                                  |                                                      |          
+                                  |                                                       --1.30%--nemo_icon_canvas_item_update
+                                  |                                                                 |          
+                                  |                                                                  --1.02%--eel_canvas_request_redraw
+                                  |          
+                                  |--1.68%--0x710820d9d08e
+                                  |          
+                                   --1.66%--0x710820d9d110
+
+     0.01%  [.] __x64_sys_statx                                             -      -            
+            |          
+             --1.15%--__x64_sys_statx
+                       |          
+                        --1.02%--do_statx
+
+     0.00%  [.] getname_flags                                               -      -            
+            |          
+             --1.42%--getname_flags
+                       |          
+                        --1.37%--do_getname
+
+     0.00%  [.] __GI___clone3                                               -      -            
+            |
+            ---__GI___clone3
+               |          
+                --1.57%--start_thread
+                          |          
+                           --1.54%--0x710820dd2478
+                                     |          
+                                      --1.23%--0x710820dd36b1
+                                                |          
+                                                 --1.15%--0x710820fb4f0d
+                                                           |          
+                                                            --1.05%--0x710820f6d593
+
+     0.00%  [.] __libc_start_call_main                                      -      -            
+            |
+            ---__libc_start_call_main
+               main
+               g_application_run
+               |          
+                --35.05%--g_main_context_iteration
+                          |          
+                          |--31.02%--0x710820d9d256
+                          |          |          
+                          |           --30.78%--0x710820d9bc1a
+                          |                     |          
+                          |                     |--12.01%--redo_layout_callback
+                          |                     |          redo_layout_internal
+                          |                     |          |          
+                          |                     |          |--6.73%--nemo_icon_view_container_finish_adding_new_icons
+                          |                     |          |          |          
+                          |                     |          |          |--3.82%--nemo_icon_view_container_update_icon
+                          |                     |          |          |          |          
+                          |                     |          |          |          |--2.20%--eel_canvas_item_set
+                          |                     |          |          |          |          |          
+                          |                     |          |          |          |           --2.17%--eel_canvas_item_set_valist
+                          |                     |          |          |          |                     |          
+                          |                     |          |          |          |                      --2.13%--g_object_set_valist
+                          |                     |          |          |          |                                |          
+                          |                     |          |          |          |                                 --1.04%--0x710820ebab47
+                          |                     |          |          |          |                                           nemo_icon_canvas_item_set_property
+                          |                     |          |          |          |          
+                          |                     |          |          |           --1.06%--nemo_icon_view_container_get_icon_images
+                          |                     |          |          |          
+                          |                     |          |           --1.79%--nemo_icon_container_finish_adding_icon
+                          |                     |          |          
+                          |                     |          |--2.90%--nemo_icon_container_sort_icons
+                          |                     |          |          |          
+                          |                     |          |          |--1.20%--0x710820d90e24
+                          |                     |          |          |          
+                          |                     |          |           --1.14%--0x710820d90e13
+                          |                     |          |          
+                          |                     |           --2.16%--nemo_icon_view_container_lay_down_icons
+                          |                     |                     |          
+                          |                     |                      --1.82%--nemo_icon_canvas_item_get_bounds_for_layout
+                          |                     |                                |          
+                          |                     |                                 --1.80%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                          |                     |                                           |          
+                          |                     |                                            --1.62%--measure_label_text
+                          |                     |          
+                          |                     |--9.98%--dequeue_pending_idle_callback
+                          |                     |          |          
+                          |                     |          |--6.84%--nemo_file_new_from_info
+                          |                     |          |          |          
+                          |                     |          |           --6.24%--update_info_internal
+                          |                     |          |                     |          
+                          |                     |          |                     |--1.28%--g_file_info_has_attribute
+                          |                     |          |                     |          
+                          |                     |          |                      --1.22%--update_links_if_target
+                          |                     |          |                                get_link_files
+                          |                     |          |                                |          
+                          |                     |          |                                 --1.14%--nemo_file_get_uri
+                          |                     |          |          
+                          |                     |           --1.57%--g_list_free_full
+                          |                     |                     g_list_foreach
+                          |                     |                     g_object_unref
+                          |                     |          
+                          |                     |--3.89%--favorite_check_callback
+                          |                     |          |          
+                          |                     |           --2.74%--nemo_directory_async_state_changed
+                          |                     |                     |          
+                          |                     |                      --1.85%--is_needy
+                          |                     |                                |          
+                          |                     |                                 --1.69%--should_get_directory_count_now
+                          |                     |                                           |          
+                          |                     |                                            --1.62%--nemo_file_should_show_directory_item_count
+                          |                     |                                                      |          
+                          |                     |                                                       --1.61%--nemo_file_get_filesystem_use_preview
+                          |                     |                                                                 |          
+                          |                     |                                                                  --1.59%--nemo_directory_get_corresponding_file
+                          |                     |                                                                            nemo_directory_get_existing_corresponding_file
+                          |                     |                                                                            |          
+                          |                     |                                                                             --1.39%--nemo_file_get_existing_by_uri
+                          |                     |          
+                          |                     |--2.30%--0x710820d9da70
+                          |                     |          |          
+                          |                     |           --1.14%--display_pending_callback
+                          |                     |                     display_pending_files
+                          |                     |          
+                          |                      --2.02%--idle_handler
+                          |                                do_update
+                          |                                |          
+                          |                                 --1.62%--eel_canvas_item_invoke_update
+                          |                                           eel_canvas_group_update
+                          |                                           |          
+                          |                                            --1.41%--eel_canvas_item_invoke_update
+                          |                                                      |          
+                          |                                                       --1.30%--nemo_icon_canvas_item_update
+                          |                                                                 |          
+                          |                                                                  --1.02%--eel_canvas_request_redraw
+                          |          
+                          |--1.68%--0x710820d9d08e
+                          |          
+                           --1.66%--0x710820d9d110
+
+     0.00%  [.] __libc_start_main@@GLIBC_2.34                               -      -            
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               g_application_run
+               |          
+                --34.26%--g_main_context_iteration
+                          |          
+                          |--30.22%--0x710820d9d256
+                          |          |          
+                          |           --29.99%--0x710820d9bc1a
+                          |                     |          
+                          |                     |--11.39%--redo_layout_callback
+                          |                     |          redo_layout_internal
+                          |                     |          |          
+                          |                     |          |--6.34%--nemo_icon_view_container_finish_adding_new_icons
+                          |                     |          |          |          
+                          |                     |          |          |--3.49%--nemo_icon_view_container_update_icon
+                          |                     |          |          |          |          
+                          |                     |          |          |          |--1.87%--eel_canvas_item_set
+                          |                     |          |          |          |          |          
+                          |                     |          |          |          |           --1.84%--eel_canvas_item_set_valist
+                          |                     |          |          |          |                     |          
+                          |                     |          |          |          |                      --1.80%--g_object_set_valist
+                          |                     |          |          |          |          
+                          |                     |          |          |           --1.06%--nemo_icon_view_container_get_icon_images
+                          |                     |          |          |          
+                          |                     |          |           --1.79%--nemo_icon_container_finish_adding_icon
+                          |                     |          |          
+                          |                     |          |--2.73%--nemo_icon_container_sort_icons
+                          |                     |          |          |          
+                          |                     |          |          |--1.14%--0x710820d90e24
+                          |                     |          |          |          
+                          |                     |          |           --1.04%--0x710820d90e13
+                          |                     |          |          
+                          |                     |           --2.09%--nemo_icon_view_container_lay_down_icons
+                          |                     |                     |          
+                          |                     |                      --1.76%--nemo_icon_canvas_item_get_bounds_for_layout
+                          |                     |                                |          
+                          |                     |                                 --1.73%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                          |                     |                                           |          
+                          |                     |                                            --1.56%--measure_label_text
+                          |                     |          
+                          |                     |--9.88%--dequeue_pending_idle_callback
+                          |                     |          |          
+                          |                     |          |--6.77%--nemo_file_new_from_info
+                          |                     |          |          |          
+                          |                     |          |           --6.16%--update_info_internal
+                          |                     |          |                     |          
+                          |                     |          |                     |--1.28%--g_file_info_has_attribute
+                          |                     |          |                     |          
+                          |                     |          |                      --1.15%--update_links_if_target
+                          |                     |          |                                get_link_files
+                          |                     |          |                                |          
+                          |                     |          |                                 --1.06%--nemo_file_get_uri
+                          |                     |          |          
+                          |                     |           --1.57%--g_list_free_full
+                          |                     |                     g_list_foreach
+                          |                     |                     g_object_unref
+                          |                     |          
+                          |                     |--3.86%--favorite_check_callback
+                          |                     |          |          
+                          |                     |           --2.70%--nemo_directory_async_state_changed
+                          |                     |                     |          
+                          |                     |                      --1.82%--is_needy
+                          |                     |                                |          
+                          |                     |                                 --1.65%--should_get_directory_count_now
+                          |                     |                                           |          
+                          |                     |                                            --1.59%--nemo_file_should_show_directory_item_count
+                          |                     |                                                      |          
+                          |                     |                                                       --1.58%--nemo_file_get_filesystem_use_preview
+                          |                     |                                                                 |          
+                          |                     |                                                                  --1.56%--nemo_directory_get_corresponding_file
+                          |                     |                                                                            nemo_directory_get_existing_corresponding_file
+                          |                     |                                                                            |          
+                          |                     |                                                                             --1.35%--nemo_file_get_existing_by_uri
+                          |                     |          
+                          |                     |--2.25%--0x710820d9da70
+                          |                     |          |          
+                          |                     |           --1.10%--display_pending_callback
+                          |                     |                     display_pending_files
+                          |                     |          
+                          |                      --2.02%--idle_handler
+                          |                                do_update
+                          |                                |          
+                          |                                 --1.62%--eel_canvas_item_invoke_update
+                          |                                           eel_canvas_group_update
+                          |                                           |          
+                          |                                            --1.41%--eel_canvas_item_invoke_update
+                          |                                                      |          
+                          |                                                       --1.30%--nemo_icon_canvas_item_update
+                          |                                                                 |          
+                          |                                                                  --1.02%--eel_canvas_request_redraw
+                          |          
+                          |--1.68%--0x710820d9d08e
+                          |          
+                           --1.66%--0x710820d9d110
+
+     0.00%  [.] __x64_sys_access                                            -      -            
+            |
+            ---__x64_sys_access
+               |          
+                --1.32%--do_faccessat
+
+     0.00%  [.] _start                                                      -      -            
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               g_application_run
+               |          
+                --33.82%--g_main_context_iteration
+                          |          
+                          |--29.78%--0x710820d9d256
+                          |          |          
+                          |           --29.54%--0x710820d9bc1a
+                          |                     |          
+                          |                     |--11.12%--redo_layout_callback
+                          |                     |          redo_layout_internal
+                          |                     |          |          
+                          |                     |          |--6.24%--nemo_icon_view_container_finish_adding_new_icons
+                          |                     |          |          |          
+                          |                     |          |          |--3.42%--nemo_icon_view_container_update_icon
+                          |                     |          |          |          |          
+                          |                     |          |          |          |--1.79%--eel_canvas_item_set
+                          |                     |          |          |          |          |          
+                          |                     |          |          |          |           --1.77%--eel_canvas_item_set_valist
+                          |                     |          |          |          |                     |          
+                          |                     |          |          |          |                      --1.73%--g_object_set_valist
+                          |                     |          |          |          |          
+                          |                     |          |          |           --1.06%--nemo_icon_view_container_get_icon_images
+                          |                     |          |          |          
+                          |                     |          |           --1.79%--nemo_icon_container_finish_adding_icon
+                          |                     |          |          
+                          |                     |          |--2.70%--nemo_icon_container_sort_icons
+                          |                     |          |          |          
+                          |                     |          |          |--1.13%--0x710820d90e24
+                          |                     |          |          |          
+                          |                     |          |           --1.01%--0x710820d90e13
+                          |                     |          |          
+                          |                     |           --1.97%--nemo_icon_view_container_lay_down_icons
+                          |                     |                     |          
+                          |                     |                      --1.63%--nemo_icon_canvas_item_get_bounds_for_layout
+                          |                     |                                |          
+                          |                     |                                 --1.61%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                          |                     |                                           |          
+                          |                     |                                            --1.43%--measure_label_text
+                          |                     |          
+                          |                     |--9.76%--dequeue_pending_idle_callback
+                          |                     |          |          
+                          |                     |          |--6.65%--nemo_file_new_from_info
+                          |                     |          |          |          
+                          |                     |          |           --6.08%--update_info_internal
+                          |                     |          |                     |          
+                          |                     |          |                     |--1.28%--g_file_info_has_attribute
+                          |                     |          |                     |          
+                          |                     |          |                      --1.06%--update_links_if_target
+                          |                     |          |                                get_link_files
+                          |                     |          |          
+                          |                     |           --1.57%--g_list_free_full
+                          |                     |                     g_list_foreach
+                          |                     |                     g_object_unref
+                          |                     |          
+                          |                     |--3.82%--favorite_check_callback
+                          |                     |          |          
+                          |                     |           --2.67%--nemo_directory_async_state_changed
+                          |                     |                     |          
+                          |                     |                      --1.79%--is_needy
+                          |                     |                                |          
+                          |                     |                                 --1.62%--should_get_directory_count_now
+                          |                     |                                           |          
+                          |                     |                                            --1.56%--nemo_file_should_show_directory_item_count
+                          |                     |                                                      |          
+                          |                     |                                                       --1.55%--nemo_file_get_filesystem_use_preview
+                          |                     |                                                                 |          
+                          |                     |                                                                  --1.52%--nemo_directory_get_corresponding_file
+                          |                     |                                                                            nemo_directory_get_existing_corresponding_file
+                          |                     |                                                                            |          
+                          |                     |                                                                             --1.32%--nemo_file_get_existing_by_uri
+                          |                     |          
+                          |                     |--2.23%--0x710820d9da70
+                          |                     |          |          
+                          |                     |           --1.09%--display_pending_callback
+                          |                     |                     display_pending_files
+                          |                     |          
+                          |                      --2.02%--idle_handler
+                          |                                do_update
+                          |                                |          
+                          |                                 --1.62%--eel_canvas_item_invoke_update
+                          |                                           eel_canvas_group_update
+                          |                                           |          
+                          |                                            --1.41%--eel_canvas_item_invoke_update
+                          |                                                      |          
+                          |                                                       --1.30%--nemo_icon_canvas_item_update
+                          |                                                                 |          
+                          |                                                                  --1.02%--eel_canvas_request_redraw
+                          |          
+                          |--1.68%--0x710820d9d08e
+                          |          
+                           --1.66%--0x710820d9d110
+
+     0.00%  [.] asm_exc_page_fault                                          -      -            
+            |
+            ---asm_exc_page_fault
+               |          
+                --1.37%--exc_page_fault
+                          |          
+                           --1.33%--do_user_addr_fault
+                                     |          
+                                      --1.16%--handle_mm_fault
+                                                |          
+                                                 --1.12%--__handle_mm_fault
+                                                           |          
+                                                            --1.07%--handle_pte_fault
+                                                                      |          
+                                                                       --1.00%--do_anonymous_page
+
+     0.00%  [.] display_pending_callback                                    -      -            
+            |
+            ---display_pending_callback
+               display_pending_files
+
+     0.00%  [.] do_statx                                                    -      -            
+            |
+            ---do_statx
+
+     0.00%  [.] do_update                                                   -      -            
+            |
+            ---do_update
+               |          
+                --1.62%--eel_canvas_item_invoke_update
+                          eel_canvas_group_update
+                          |          
+                           --1.41%--eel_canvas_item_invoke_update
+                                     |          
+                                      --1.30%--nemo_icon_canvas_item_update
+                                                |          
+                                                 --1.02%--eel_canvas_request_redraw
+
+     0.00%  [.] g_object_notify                                             -      -            
+            |
+            ---g_object_notify
+
+     0.00%  [.] get_link_files                                              -      -            
+            |
+            ---get_link_files
+               |          
+                --1.15%--nemo_file_get_uri
+
+     0.00%  [.] gtk_text_buffer_set_text                                    -      -            
+            |
+            ---gtk_text_buffer_set_text
+               |          
+                --2.01%--gtk_text_buffer_get_bounds
+
+     0.00%  [.] idle_handler                                                -      -            
+            |
+            ---idle_handler
+               do_update
+               |          
+                --1.62%--eel_canvas_item_invoke_update
+                          eel_canvas_group_update
+                          |          
+                           --1.41%--eel_canvas_item_invoke_update
+                                     |          
+                                      --1.30%--nemo_icon_canvas_item_update
+                                                |          
+                                                 --1.02%--eel_canvas_request_redraw
+
+     0.00%  [.] main                                                        -      -            
+            |
+            ---main
+               g_application_run
+               |          
+                --35.18%--g_main_context_iteration
+                          |          
+                          |--31.14%--0x710820d9d256
+                          |          |          
+                          |           --30.90%--0x710820d9bc1a
+                          |                     |          
+                          |                     |--12.09%--redo_layout_callback
+                          |                     |          redo_layout_internal
+                          |                     |          |          
+                          |                     |          |--6.80%--nemo_icon_view_container_finish_adding_new_icons
+                          |                     |          |          |          
+                          |                     |          |          |--3.90%--nemo_icon_view_container_update_icon
+                          |                     |          |          |          |          
+                          |                     |          |          |          |--2.27%--eel_canvas_item_set
+                          |                     |          |          |          |          |          
+                          |                     |          |          |          |           --2.25%--eel_canvas_item_set_valist
+                          |                     |          |          |          |                     |          
+                          |                     |          |          |          |                      --2.21%--g_object_set_valist
+                          |                     |          |          |          |                                |          
+                          |                     |          |          |          |                                 --1.12%--0x710820ebab47
+                          |                     |          |          |          |                                           nemo_icon_canvas_item_set_property
+                          |                     |          |          |          |          
+                          |                     |          |          |           --1.06%--nemo_icon_view_container_get_icon_images
+                          |                     |          |          |          
+                          |                     |          |           --1.79%--nemo_icon_container_finish_adding_icon
+                          |                     |          |          
+                          |                     |          |--2.91%--nemo_icon_container_sort_icons
+                          |                     |          |          |          
+                          |                     |          |          |--1.22%--0x710820d90e24
+                          |                     |          |          |          
+                          |                     |          |           --1.14%--0x710820d90e13
+                          |                     |          |          
+                          |                     |           --2.16%--nemo_icon_view_container_lay_down_icons
+                          |                     |                     |          
+                          |                     |                      --1.82%--nemo_icon_canvas_item_get_bounds_for_layout
+                          |                     |                                |          
+                          |                     |                                 --1.80%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                          |                     |                                           |          
+                          |                     |                                            --1.62%--measure_label_text
+                          |                     |          
+                          |                     |--9.98%--dequeue_pending_idle_callback
+                          |                     |          |          
+                          |                     |          |--6.84%--nemo_file_new_from_info
+                          |                     |          |          |          
+                          |                     |          |           --6.24%--update_info_internal
+                          |                     |          |                     |          
+                          |                     |          |                     |--1.28%--g_file_info_has_attribute
+                          |                     |          |                     |          
+                          |                     |          |                      --1.22%--update_links_if_target
+                          |                     |          |                                get_link_files
+                          |                     |          |                                |          
+                          |                     |          |                                 --1.14%--nemo_file_get_uri
+                          |                     |          |          
+                          |                     |           --1.57%--g_list_free_full
+                          |                     |                     g_list_foreach
+                          |                     |                     g_object_unref
+                          |                     |          
+                          |                     |--3.89%--favorite_check_callback
+                          |                     |          |          
+                          |                     |           --2.74%--nemo_directory_async_state_changed
+                          |                     |                     |          
+                          |                     |                      --1.85%--is_needy
+                          |                     |                                |          
+                          |                     |                                 --1.69%--should_get_directory_count_now
+                          |                     |                                           |          
+                          |                     |                                            --1.62%--nemo_file_should_show_directory_item_count
+                          |                     |                                                      |          
+                          |                     |                                                       --1.61%--nemo_file_get_filesystem_use_preview
+                          |                     |                                                                 |          
+                          |                     |                                                                  --1.59%--nemo_directory_get_corresponding_file
+                          |                     |                                                                            nemo_directory_get_existing_corresponding_file
+                          |                     |                                                                            |          
+                          |                     |                                                                             --1.39%--nemo_file_get_existing_by_uri
+                          |                     |          
+                          |                     |--2.34%--0x710820d9da70
+                          |                     |          |          
+                          |                     |           --1.18%--display_pending_callback
+                          |                     |                     display_pending_files
+                          |                     |          
+                          |                      --2.02%--idle_handler
+                          |                                do_update
+                          |                                |          
+                          |                                 --1.62%--eel_canvas_item_invoke_update
+                          |                                           eel_canvas_group_update
+                          |                                           |          
+                          |                                            --1.41%--eel_canvas_item_invoke_update
+                          |                                                      |          
+                          |                                                       --1.30%--nemo_icon_canvas_item_update
+                          |                                                                 |          
+                          |                                                                  --1.02%--eel_canvas_request_redraw
+                          |          
+                          |--1.68%--0x710820d9d08e
+                          |          
+                           --1.66%--0x710820d9d110
+
+     0.00%  [.] nemo_directory_get_corresponding_file                       -      -            
+            |
+            ---nemo_directory_get_corresponding_file
+               nemo_directory_get_existing_corresponding_file
+               |          
+                --1.52%--nemo_file_get_existing_by_uri
+
+     0.00%  [.] nemo_directory_get_existing_corresponding_file              -      -            
+            |
+            ---nemo_directory_get_existing_corresponding_file
+               |          
+                --1.52%--nemo_file_get_existing_by_uri
+
+     0.00%  [.] nemo_file_get_existing_by_uri                               -      -            
+            |
+            ---nemo_file_get_existing_by_uri
+
+     0.00%  [.] nemo_file_get_filesystem_use_preview                        -      -            
+            |
+            ---nemo_file_get_filesystem_use_preview
+               |          
+                --1.70%--nemo_directory_get_corresponding_file
+                          nemo_directory_get_existing_corresponding_file
+                          |          
+                           --1.50%--nemo_file_get_existing_by_uri
+
+     0.00%  [.] nemo_file_new_from_info                                     -      -            
+            |
+            ---nemo_file_new_from_info
+               |          
+                --6.24%--update_info_internal
+                          |          
+                          |--1.28%--g_file_info_has_attribute
+                          |          
+                           --1.22%--update_links_if_target
+                                     get_link_files
+                                     |          
+                                      --1.14%--nemo_file_get_uri
+
+     0.00%  [.] nemo_file_should_show_directory_item_count                  -      -            
+            |
+            ---nemo_file_should_show_directory_item_count
+               |          
+                --1.68%--nemo_file_get_filesystem_use_preview
+                          |          
+                           --1.66%--nemo_directory_get_corresponding_file
+                                     nemo_directory_get_existing_corresponding_file
+                                     |          
+                                      --1.45%--nemo_file_get_existing_by_uri
+
+     0.00%  [.] nemo_icon_canvas_item_accessible_factory_create_accessible  -      -            
+            |
+            ---nemo_icon_canvas_item_accessible_factory_create_accessible
+               |          
+                --1.85%--gtk_text_buffer_set_text
+                          |          
+                           --1.80%--gtk_text_buffer_get_bounds
+
+     0.00%  [.] nemo_icon_canvas_item_update                                -      -            
+            |
+            ---nemo_icon_canvas_item_update
+               |          
+                --1.02%--eel_canvas_request_redraw
+
+     0.00%  [.] nemo_icon_container_finish_adding_icon                      -      -            
+            |
+            ---nemo_icon_container_finish_adding_icon
+
+     0.00%  [.] nemo_icon_container_get_selection                           -      -            
+            |
+            ---nemo_icon_container_get_selection
+               nemo_icon_container_update_selection
+               nemo_icon_container_get_real_selection
+
+     0.00%  [.] nemo_icon_container_sort_icons                              -      -            
+            |
+            ---nemo_icon_container_sort_icons
+               |          
+               |--1.64%--0x710820d90e24
+               |          
+                --1.49%--0x710820d90e13
+
+     0.00%  [.] nemo_icon_container_update_selection                        -      -            
+            |
+            ---nemo_icon_container_update_selection
+               nemo_icon_container_get_real_selection
+
+     0.00%  [.] nemo_icon_view_container_get_icon_images                    -      -            
+            |
+            ---nemo_icon_view_container_get_icon_images
+
+     0.00%  [.] nemo_icon_view_get_selection                                -      -            
+            |
+            ---nemo_icon_view_get_selection
+               nemo_icon_container_get_selection
+               nemo_icon_container_update_selection
+               nemo_icon_container_get_real_selection
+
+     0.00%  [.] redo_layout_callback                                        -      -            
+            |
+            ---redo_layout_callback
+               redo_layout_internal
+               |          
+               |--8.53%--nemo_icon_view_container_finish_adding_new_icons
+               |          |          
+               |          |--5.03%--nemo_icon_view_container_update_icon
+               |          |          |          
+               |          |          |--3.40%--eel_canvas_item_set
+               |          |          |          |          
+               |          |          |           --3.38%--eel_canvas_item_set_valist
+               |          |          |                     |          
+               |          |          |                      --3.34%--g_object_set_valist
+               |          |          |                                |          
+               |          |          |                                 --2.25%--0x710820ebab47
+               |          |          |                                           nemo_icon_canvas_item_set_property
+               |          |          |                                           |          
+               |          |          |                                            --1.75%--atk_gobject_accessible_for_object
+               |          |          |                                                      |          
+               |          |          |                                                       --1.47%--nemo_icon_canvas_item_accessible_factory_create_accessible
+               |          |          |                                                                 |          
+               |          |          |                                                                  --1.13%--gtk_text_buffer_set_text
+               |          |          |                                                                            |          
+               |          |          |                                                                             --1.08%--gtk_text_buffer_get_bounds
+               |          |          |          
+               |          |           --1.06%--nemo_icon_view_container_get_icon_images
+               |          |          
+               |           --1.79%--nemo_icon_container_finish_adding_icon
+               |          
+               |--3.55%--nemo_icon_container_sort_icons
+               |          |          
+               |          |--1.57%--0x710820d90e24
+               |          |          
+               |           --1.43%--0x710820d90e13
+               |          
+                --2.52%--nemo_icon_view_container_lay_down_icons
+                          |          
+                           --2.18%--nemo_icon_canvas_item_get_bounds_for_layout
+                                     |          
+                                      --2.16%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                                                |          
+                                                 --1.98%--measure_label_text
+
+     0.00%  [.] redo_layout_internal                                        -      -            
+            |
+            ---redo_layout_internal
+               |          
+               |--8.84%--nemo_icon_view_container_finish_adding_new_icons
+               |          |          
+               |          |--5.20%--nemo_icon_view_container_update_icon
+               |          |          |          
+               |          |          |--3.58%--eel_canvas_item_set
+               |          |          |          |          
+               |          |          |           --3.56%--eel_canvas_item_set_valist
+               |          |          |                     |          
+               |          |          |                      --3.52%--g_object_set_valist
+               |          |          |                                |          
+               |          |          |                                 --2.42%--0x710820ebab47
+               |          |          |                                           nemo_icon_canvas_item_set_property
+               |          |          |                                           |          
+               |          |          |                                            --1.84%--atk_gobject_accessible_for_object
+               |          |          |                                                      |          
+               |          |          |                                                       --1.56%--nemo_icon_canvas_item_accessible_factory_create_accessible
+               |          |          |                                                                 |          
+               |          |          |                                                                  --1.21%--gtk_text_buffer_set_text
+               |          |          |                                                                            |          
+               |          |          |                                                                             --1.15%--gtk_text_buffer_get_bounds
+               |          |          |          
+               |          |           --1.06%--nemo_icon_view_container_get_icon_images
+               |          |          
+               |           --1.79%--nemo_icon_container_finish_adding_icon
+               |          
+               |--3.66%--nemo_icon_container_sort_icons
+               |          |          
+               |          |--1.62%--0x710820d90e24
+               |          |          
+               |           --1.49%--0x710820d90e13
+               |          
+                --2.77%--nemo_icon_view_container_lay_down_icons
+                          |          
+                           --2.43%--nemo_icon_canvas_item_get_bounds_for_layout
+                                     |          
+                                      --2.41%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                                                |          
+                                                 --2.23%--measure_label_text
+
+     0.00%  [.] should_get_directory_count_now                              -      -            
+            |
+            ---should_get_directory_count_now
+               |          
+                --1.69%--nemo_file_should_show_directory_item_count
+                          |          
+                           --1.68%--nemo_file_get_filesystem_use_preview
+                                     |          
+                                      --1.66%--nemo_directory_get_corresponding_file
+                                                nemo_directory_get_existing_corresponding_file
+                                                |          
+                                                 --1.45%--nemo_file_get_existing_by_uri
+
+     0.00%  [.] start_thread                                                -      -            
+            |
+            ---start_thread
+               |          
+                --1.56%--0x710820dd2478
+                          |          
+                           --1.24%--0x710820dd36b1
+                                     |          
+                                      --1.16%--0x710820fb4f0d
+                                                |          
+                                                 --1.06%--0x710820f6d593
+
+     0.00%  [.] statx                                                       -      -            
+            |
+            ---statx
+               |          
+                --1.23%--entry_SYSCALL_64_after_hwframe
+                          |          
+                           --1.20%--do_syscall_64
+                                     |          
+                                      --1.16%--x64_sys_call
+                                                __x64_sys_statx
+                                                |          
+                                                 --1.02%--do_statx
+
+     0.00%  [.] update_links_if_target                                      -      -            
+            |
+            ---update_links_if_target
+               get_link_files
+               |          
+                --1.14%--nemo_file_get_uri
+
+     0.00%  [.] 0x000071081ecbaf18                                          -      -            
+            |
+            ---0x71081ecbaf18
+               |          
+                --3.10%--0x71081ecc4c0f
+                          |          
+                           --2.51%--0x71081ecc4a23
+                                     |          
+                                      --2.10%--0x71081ecc2074
+
+     0.00%  [.] 0x000071081ecc2074                                          -      -            
+            |
+            ---0x71081ecc2074
+
+     0.00%  [.] 0x000071081ecc4a23                                          -      -            
+            |
+            ---0x71081ecc4a23
+               |          
+                --2.10%--0x71081ecc2074
+
+     0.00%  [.] 0x000071081ecc4c0f                                          -      -            
+            |
+            ---0x71081ecc4c0f
+               |          
+                --2.51%--0x71081ecc4a23
+                          |          
+                           --2.10%--0x71081ecc2074
+
+     0.00%  [.] 0x000071082017601c                                          -      -            
+            |
+            ---0x71082017601c
+
+     0.00%  [.] 0x00007108201b788e                                          -      -            
+            |
+            ---0x7108201b788e
+               |          
+                --3.50%--0x71082017601c
+
+     0.00%  [.] 0x00007108201bb26b                                          -      -            
+            |
+            ---0x7108201bb26b
+               |          
+                --3.86%--0x7108201b788e
+                          |          
+                           --3.50%--0x71082017601c
+
+     0.00%  [.] 0x0000710820d90e13                                          -      -            
+            |
+            ---0x710820d90e13
+               |          
+               |--1.68%--0x710820d90e24
+               |          
+                --1.49%--0x710820d90e13
+
+     0.00%  [.] 0x0000710820d90e24                                          -      -            
+            |
+            ---0x710820d90e24
+               |          
+               |--1.81%--0x710820d90e24
+               |          
+                --1.49%--0x710820d90e13
+
+     0.00%  [.] 0x0000710820d90e74                                          -      -            
+            |
+            ---0x710820d90e74
+               |          
+                --3.28%--nemo_icon_view_compare_files
+                          |          
+                           --2.95%--nemo_file_compare_for_sort
+                                     |          
+                                      --1.62%--nemo_file_compare_for_sort_internal
+                                                |          
+                                                 --1.01%--nemo_file_get_is_favorite
+
+     0.00%  [.] 0x0000710820d9bc1a                                          -      -            
+            |
+            ---0x710820d9bc1a
+               |          
+               |--14.68%--redo_layout_callback
+               |          redo_layout_internal
+               |          |          
+               |          |--8.44%--nemo_icon_view_container_finish_adding_new_icons
+               |          |          |          
+               |          |          |--5.00%--nemo_icon_view_container_update_icon
+               |          |          |          |          
+               |          |          |          |--3.38%--eel_canvas_item_set
+               |          |          |          |          |          
+               |          |          |          |           --3.35%--eel_canvas_item_set_valist
+               |          |          |          |                     |          
+               |          |          |          |                      --3.31%--g_object_set_valist
+               |          |          |          |                                |          
+               |          |          |          |                                 --2.22%--0x710820ebab47
+               |          |          |          |                                           nemo_icon_canvas_item_set_property
+               |          |          |          |                                           |          
+               |          |          |          |                                            --1.72%--atk_gobject_accessible_for_object
+               |          |          |          |                                                      |          
+               |          |          |          |                                                       --1.45%--nemo_icon_canvas_item_accessible_factory_create_accessible
+               |          |          |          |                                                                 |          
+               |          |          |          |                                                                  --1.12%--gtk_text_buffer_set_text
+               |          |          |          |                                                                            |          
+               |          |          |          |                                                                             --1.07%--gtk_text_buffer_get_bounds
+               |          |          |          |          
+               |          |          |           --1.06%--nemo_icon_view_container_get_icon_images
+               |          |          |          
+               |          |           --1.79%--nemo_icon_container_finish_adding_icon
+               |          |          
+               |          |--3.51%--nemo_icon_container_sort_icons
+               |          |          |          
+               |          |          |--1.54%--0x710820d90e24
+               |          |          |          
+               |          |           --1.42%--0x710820d90e13
+               |          |          
+               |           --2.51%--nemo_icon_view_container_lay_down_icons
+               |                     |          
+               |                      --2.17%--nemo_icon_canvas_item_get_bounds_for_layout
+               |                                |          
+               |                                 --2.15%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+               |                                           |          
+               |                                            --1.97%--measure_label_text
+               |          
+               |--10.16%--dequeue_pending_idle_callback
+               |          |          
+               |          |--6.84%--nemo_file_new_from_info
+               |          |          |          
+               |          |           --6.24%--update_info_internal
+               |          |                     |          
+               |          |                     |--1.28%--g_file_info_has_attribute
+               |          |                     |          
+               |          |                      --1.22%--update_links_if_target
+               |          |                                get_link_files
+               |          |                                |          
+               |          |                                 --1.14%--nemo_file_get_uri
+               |          |          
+               |           --1.57%--g_list_free_full
+               |                     g_list_foreach
+               |                     g_object_unref
+               |          
+               |--3.90%--favorite_check_callback
+               |          |          
+               |           --2.75%--nemo_directory_async_state_changed
+               |                     |          
+               |                      --1.85%--is_needy
+               |                                |          
+               |                                 --1.69%--should_get_directory_count_now
+               |                                           |          
+               |                                            --1.62%--nemo_file_should_show_directory_item_count
+               |                                                      |          
+               |                                                       --1.61%--nemo_file_get_filesystem_use_preview
+               |                                                                 |          
+               |                                                                  --1.59%--nemo_directory_get_corresponding_file
+               |                                                                            nemo_directory_get_existing_corresponding_file
+               |                                                                            |          
+               |                                                                             --1.39%--nemo_file_get_existing_by_uri
+               |          
+               |--2.63%--0x710820d9da70
+               |          |          
+               |           --1.37%--display_pending_callback
+               |                     display_pending_files
+               |          
+                --2.02%--idle_handler
+                          do_update
+                          |          
+                           --1.62%--eel_canvas_item_invoke_update
+                                     eel_canvas_group_update
+                                     |          
+                                      --1.41%--eel_canvas_item_invoke_update
+                                                |          
+                                                 --1.30%--nemo_icon_canvas_item_update
+                                                           |          
+                                                            --1.02%--eel_canvas_request_redraw
+
+     0.00%  [.] 0x0000710820d9d08e                                          -      -            
+            |
+            ---0x710820d9d08e
+
+     0.00%  [.] 0x0000710820d9d110                                          -      -            
+            |
+            ---0x710820d9d110
+
+     0.00%  [.] 0x0000710820d9d256                                          -      -            
+            |
+            ---0x710820d9d256
+               |          
+                --33.33%--0x710820d9bc1a
+                          |          
+                          |--13.69%--redo_layout_callback
+                          |          redo_layout_internal
+                          |          |          
+                          |          |--8.00%--nemo_icon_view_container_finish_adding_new_icons
+                          |          |          |          
+                          |          |          |--4.58%--nemo_icon_view_container_update_icon
+                          |          |          |          |          
+                          |          |          |          |--2.96%--eel_canvas_item_set
+                          |          |          |          |          |          
+                          |          |          |          |           --2.93%--eel_canvas_item_set_valist
+                          |          |          |          |                     |          
+                          |          |          |          |                      --2.90%--g_object_set_valist
+                          |          |          |          |                                |          
+                          |          |          |          |                                 --1.80%--0x710820ebab47
+                          |          |          |          |                                           nemo_icon_canvas_item_set_property
+                          |          |          |          |                                           |          
+                          |          |          |          |                                            --1.32%--atk_gobject_accessible_for_object
+                          |          |          |          |                                                      |          
+                          |          |          |          |                                                       --1.04%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                          |          |          |          |          
+                          |          |          |           --1.06%--nemo_icon_view_container_get_icon_images
+                          |          |          |          
+                          |          |           --1.79%--nemo_icon_container_finish_adding_icon
+                          |          |          
+                          |          |--3.28%--nemo_icon_container_sort_icons
+                          |          |          |          
+                          |          |          |--1.44%--0x710820d90e24
+                          |          |          |          
+                          |          |           --1.28%--0x710820d90e13
+                          |          |          
+                          |           --2.19%--nemo_icon_view_container_lay_down_icons
+                          |                     |          
+                          |                      --1.86%--nemo_icon_canvas_item_get_bounds_for_layout
+                          |                                |          
+                          |                                 --1.83%--nemo_icon_canvas_item_ensure_bounds_up_to_date
+                          |                                           |          
+                          |                                            --1.66%--measure_label_text
+                          |          
+                          |--10.16%--dequeue_pending_idle_callback
+                          |          |          
+                          |          |--6.84%--nemo_file_new_from_info
+                          |          |          |          
+                          |          |           --6.24%--update_info_internal
+                          |          |                     |          
+                          |          |                     |--1.28%--g_file_info_has_attribute
+                          |          |                     |          
+                          |          |                      --1.22%--update_links_if_target
+                          |          |                                get_link_files
+                          |          |                                |          
+                          |          |                                 --1.14%--nemo_file_get_uri
+                          |          |          
+                          |           --1.57%--g_list_free_full
+                          |                     g_list_foreach
+                          |                     g_object_unref
+                          |          
+                          |--3.90%--favorite_check_callback
+                          |          |          
+                          |           --2.75%--nemo_directory_async_state_changed
+                          |                     |          
+                          |                      --1.85%--is_needy
+                          |                                |          
+                          |                                 --1.69%--should_get_directory_count_now
+                          |                                           |          
+                          |                                            --1.62%--nemo_file_should_show_directory_item_count
+                          |                                                      |          
+                          |                                                       --1.61%--nemo_file_get_filesystem_use_preview
+                          |                                                                 |          
+                          |                                                                  --1.59%--nemo_directory_get_corresponding_file
+                          |                                                                            nemo_directory_get_existing_corresponding_file
+                          |                                                                            |          
+                          |                                                                             --1.39%--nemo_file_get_existing_by_uri
+                          |          
+                          |--2.42%--0x710820d9da70
+                          |          |          
+                          |           --1.23%--display_pending_callback
+                          |                     display_pending_files
+                          |          
+                           --2.02%--idle_handler
+                                     do_update
+                                     |          
+                                      --1.62%--eel_canvas_item_invoke_update
+                                                eel_canvas_group_update
+                                                |          
+                                                 --1.41%--eel_canvas_item_invoke_update
+                                                           |          
+                                                            --1.30%--nemo_icon_canvas_item_update
+                                                                      |          
+                                                                       --1.02%--eel_canvas_request_redraw
+
+     0.00%  [.] 0x0000710820d9da70                                          -      -            
+            |
+            ---0x710820d9da70
+               |          
+                --1.41%--display_pending_callback
+                          display_pending_files
+
+     0.00%  [.] 0x0000710820dd2478                                          -      -            
+            |
+            ---0x710820dd2478
+               |          
+                --1.24%--0x710820dd36b1
+                          |          
+                           --1.16%--0x710820fb4f0d
+                                     |          
+                                      --1.06%--0x710820f6d593
+
+     0.00%  [.] 0x0000710820dd36b1                                          -      -            
+            |
+            ---0x710820dd36b1
+               |          
+                --1.16%--0x710820fb4f0d
+                          |          
+                           --1.06%--0x710820f6d593
+
+     0.00%  [.] 0x0000710820eb58d4                                          -      -            
+            |
+            ---0x710820eb58d4
+               |          
+                --1.17%--g_hash_table_lookup
+
+     0.00%  [.] 0x0000710820eb5cd3                                          -      -            
+            |
+            ---0x710820eb5cd3
+               g_signal_emit
+               g_signal_emit_valist
+               |          
+                --1.02%--0x710820ec9b65
+
+     0.00%  [.] 0x0000710820ebab47                                          -      -            
+            |
+            ---0x710820ebab47
+               |          
+                --4.68%--nemo_icon_canvas_item_set_property
+                          |          
+                           --2.98%--atk_gobject_accessible_for_object
+                                     |          
+                                      --2.64%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                                                |          
+                                                 --1.75%--gtk_text_buffer_set_text
+                                                           |          
+                                                            --1.70%--gtk_text_buffer_get_bounds
+
+     0.00%  [.] 0x0000710820ebb3e3                                          -      -            
+            |
+            ---0x710820ebb3e3
+               |          
+                --1.88%--g_type_create_instance
+
+     0.00%  [.] 0x0000710820ebb579                                          -      -            
+            |
+            ---0x710820ebb579
+
+     0.00%  [.] 0x0000710820ec7bc8                                          -      -            
+            |
+            ---0x710820ec7bc8
+               |          
+                --1.62%--g_closure_invoke
+
+     0.00%  [.] 0x0000710820ec80c0                                          -      -            
+            |
+            ---0x710820ec80c0
+               |          
+                --2.10%--g_closure_invoke
+                          |          
+                           --1.51%--g_cclosure_marshal_generic
+                                     |          
+                                      --1.46%--ffi_call
+                                                |          
+                                                 --1.36%--0x71081f762d15
+                                                           0x71081f767055
+                                                           |          
+                                                            --1.13%--nemo_icon_view_add_file
+                                                                      |          
+                                                                       --1.07%--nemo_icon_container_add
+
+     0.00%  [.] 0x0000710820ec9b65                                          -      -            
+            |
+            ---0x710820ec9b65
+               |          
+               |--1.65%--0x710820ec7bc8
+               |          |          
+               |           --1.61%--g_closure_invoke
+               |          
+                --1.33%--0x710820ec80c0
+                          |          
+                           --1.30%--g_closure_invoke
+
+     0.00%  [.] 0x0000710820ec9cc8                                          -      -            
+            |
+            ---0x710820ec9cc8
+
+     0.00%  [.] 0x0000710820f6277d                                          -      -            
+            |
+            ---0x710820f6277d
+               |          
+                --1.03%--g_hash_table_lookup
+
+     0.00%  [.] 0x0000710820f6439b                                          -      -            
+            |
+            ---0x710820f6439b
+               |          
+                --1.35%--g_array_insert_vals
+
+     0.00%  [.] 0x0000710820f6d593                                          -      -            
+            |
+            ---0x710820f6d593
+
+     0.00%  [.] 0x0000710820fb4f0d                                          -      -            
+            |
+            ---0x710820fb4f0d
+               |          
+                --1.06%--0x710820f6d593
+
+     0.00%  [.] 0x0000710820fcd52f                                          -      -            
+            |
+            ---0x710820fcd52f
+               g_themed_icon_new_from_names
+               |          
+                --1.91%--g_object_new
+                          |          
+                           --1.88%--g_object_new_valist
+                                     |          
+                                      --1.17%--0x710820ebb579
+
+     0.00%  [.] 0x000071082103ec95                                          -      -            
+            |
+            ---0x71082103ec95
+               g_file_test
+               |          
+                --3.40%--__GI___fstatat64
+                          |          
+                           --3.15%--entry_SYSCALL_64_after_hwframe
+                                     |          
+                                      --3.00%--do_syscall_64
+                                                |          
+                                                 --2.84%--x64_sys_call
+                                                           __x64_sys_newfstatat
+                                                           |          
+                                                            --2.83%--__do_sys_newfstatat
+                                                                      |          
+                                                                       --2.74%--vfs_fstatat
+                                                                                 |          
+                                                                                  --2.30%--vfs_statx
+                                                                                            |          
+                                                                                             --2.15%--filename_lookup
+                                                                                                       |          
+                                                                                                        --2.04%--path_lookupat
+                                                                                                                  |          
+                                                                                                                   --1.17%--link_path_walk
+
+     0.00%  [.] 0x000071082103ed73                                          -      -            
+            |
+            ---0x71082103ed73
+               g_file_test
+               __GI___fstatat64
+               |          
+                --1.99%--entry_SYSCALL_64_after_hwframe
+                          |          
+                           --1.84%--do_syscall_64
+                                     |          
+                                      --1.73%--x64_sys_call
+                                                |          
+                                                 --1.72%--__x64_sys_newfstatat
+                                                           |          
+                                                            --1.71%--__do_sys_newfstatat
+                                                                      |          
+                                                                       --1.68%--vfs_fstatat
+                                                                                 |          
+                                                                                  --1.24%--vfs_statx
+                                                                                            |          
+                                                                                             --1.19%--filename_lookup
+                                                                                                       |          
+                                                                                                        --1.13%--path_lookupat
+
+     0.00%  [.] 0x000071082103edbb                                          -      -            
+            |
+            ---0x71082103edbb
+               g_file_test
+               |          
+                --3.01%--__GI___fstatat64
+                          |          
+                           --2.83%--entry_SYSCALL_64_after_hwframe
+                                     |          
+                                      --2.67%--do_syscall_64
+                                                |          
+                                                 --2.58%--x64_sys_call
+                                                           __x64_sys_newfstatat
+                                                           |          
+                                                            --2.55%--__do_sys_newfstatat
+                                                                      |          
+                                                                       --2.52%--vfs_fstatat
+                                                                                 |          
+                                                                                  --1.90%--vfs_statx
+                                                                                            |          
+                                                                                             --1.88%--filename_lookup
+                                                                                                       |          
+                                                                                                        --1.76%--path_lookupat
+                                                                                                                  |          
+                                                                                                                   --1.25%--link_path_walk
+
+     0.00%  [.] 0x00007108210439c5                                          -      -            
+            |
+            ---0x7108210439c5
+               statx
+               |          
+                --1.23%--entry_SYSCALL_64_after_hwframe
+                          |          
+                           --1.20%--do_syscall_64
+                                     |          
+                                      --1.16%--x64_sys_call
+                                                __x64_sys_statx
+                                                |          
+                                                 --1.02%--do_statx
+
+     0.00%  [.] 0x0000710821043b05                                          -      -            
+            |
+            ---0x710821043b05
+
+     0.00%  [.] 0x0000710821043e49                                          -      -            
+            |
+            ---0x710821043e49
+               |          
+                --3.43%--0x71082103ec95
+                          g_file_test
+                          |          
+                           --3.40%--__GI___fstatat64
+                                     |          
+                                      --3.15%--entry_SYSCALL_64_after_hwframe
+                                                |          
+                                                 --3.00%--do_syscall_64
+                                                           |          
+                                                            --2.84%--x64_sys_call
+                                                                      __x64_sys_newfstatat
+                                                                      |          
+                                                                       --2.83%--__do_sys_newfstatat
+                                                                                 |          
+                                                                                  --2.74%--vfs_fstatat
+                                                                                            |          
+                                                                                             --2.30%--vfs_statx
+                                                                                                       |          
+                                                                                                        --2.15%--filename_lookup
+                                                                                                                  |          
+                                                                                                                   --2.04%--path_lookupat
+                                                                                                                             |          
+                                                                                                                              --1.17%--link_path_walk
+
+     0.00%  [.] 0x0000710821043e82                                          -      -            
+            |
+            ---0x710821043e82
+
+     0.00%  [.] 0x0000710821043eb9                                          -      -            
+            |
+            ---0x710821043eb9
+
+     0.00%  [.] 0x0000710821043ef0                                          -      -            
+            |
+            ---0x710821043ef0
+
+     0.00%  [.] 0x0000710821043f2a                                          -      -            
+            |
+            ---0x710821043f2a
+
+     0.00%  [.] 0x0000710821043f68                                          -      -            
+            |
+            ---0x710821043f68
+               |          
+                --3.36%--0x71081ecbaf18
+                          |          
+                           --3.10%--0x71081ecc4c0f
+                                     |          
+                                      --2.51%--0x71081ecc4a23
+                                                |          
+                                                 --2.10%--0x71081ecc2074
+
+     0.00%  [.] 0x000071082104494f                                          -      -            
+            |
+            ---0x71082104494f
+               |          
+                --1.23%--0x710820fcd52f
+                          g_themed_icon_new_from_names
+                          |          
+                           --1.15%--g_object_new
+                                     |          
+                                      --1.13%--g_object_new_valist
+
+     0.00%  [.] 0x000071082104495f                                          -      -            
+            |
+            ---0x71082104495f
+
+     0.00%  [.] 0x00007108212598b2                                          -      -            
+            |
+            ---0x7108212598b2
+               pango_shape_item
+               |          
+                --1.16%--0x7108212715c7
+
+     0.00%  [.] 0x00007108212610ad                                          -      -            
+            |
+            ---0x7108212610ad
+
+     0.00%  [.] 0x00007108212610ad                                          -      -            
+            |
+            ---0x7108212610ad
+
+     0.00%  [.] 0x000071082127093b                                          -      -            
+            |
+            ---0x71082127093b
+               |          
+                --1.35%--hb_shape_full
+                          |          
+                           --1.17%--hb_shape_plan_execute
+
+     0.00%  [.] 0x00007108212715c7                                          -      -            
+            |
+            ---0x7108212715c7
+
+     0.00%  [.] 0x000071082134a188                                          -      -            
+            |
+            ---0x71082134a188
+
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#
