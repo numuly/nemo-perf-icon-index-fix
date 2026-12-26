@@ -124,4 +124,4 @@ Not claimed:
 Notes:
 - Earlier same-day measurements were noisy (original 100k ranged 11s–55s across batches) due to uncontrolled machine state; those are superseded by this controlled run.
 - A bad 10k batch (wrong dir, opened /home/mint) and a bad perf-stat batch (wrong dir) were discarded.
-- Patch scope narrowed after review: batch index map is used only in `accessible_icon_added_cb`; `accessible_icon_removed_cb` keeps the original `g_list_index()` because removal happens after the icon is detached from `details->icons` (map may be stale). Quick 100k post-narrowing perf check: no `g_list_index` in top samples (`/tmp/opencode/nemo-100k-after-fixcheck.data`).
+- Patch scope narrowed after review: batch index map is used only in `accessible_icon_added_cb`; `accessible_icon_removed_cb` keeps the original `g_list_index()` because removal happens after the icon is detached from `details->icons` (map may be stale). Map is built from batch order only (`index = B-1-i`, O(B), no full `details->icons` scan). Quick 100k post-narrowing perf check: no `g_list_index` in top samples (`/tmp/opencode/nemo-100k-after-fixcheck.data`).

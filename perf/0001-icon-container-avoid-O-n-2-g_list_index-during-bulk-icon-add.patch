@@ -1,4 +1,4 @@
-From 6537f2a4606b2ef88d0939dcc937a4ec3012cc01 Mon Sep 17 00:00:00 2001
+From 6a90de564a1da7bae2a46e515885d36af8cb9f11 Mon Sep 17 00:00:00 2001
 From: OpenCode <opencode@local>
 Date: Sat, 26 Dec 2026 20:24:26 +0800
 Subject: [PATCH] icon-container: avoid O(n^2) g_list_index during bulk icon
@@ -12,13 +12,13 @@ icon is not found, preserving existing behavior outside bulk loads.
 
 Co-authored-by: OpenCode <opencode@local>
 ---
- libnemo-private/nemo-icon-container.c | 51 ++++++++++++++++++++++++++-
- libnemo-private/nemo-icon-private.h   |  4 +++
- src/nemo-icon-view-container.c        |  2 ++
- 3 files changed, 56 insertions(+), 1 deletion(-)
+ libnemo-private/nemo-icon-container.c | 30 ++++++++++++++++++++++++++-
+ libnemo-private/nemo-icon-private.h   |  3 +++
+ src/nemo-icon-view-container.c        | 15 ++++++++++++++
+ 3 files changed, 47 insertions(+), 1 deletion(-)
 
 diff --git a/libnemo-private/nemo-icon-container.c b/libnemo-private/nemo-icon-container.c
-index 73f4a0a..b1670e9 100644
+index 73f4a0a..7977276 100644
 --- a/libnemo-private/nemo-icon-container.c
 +++ b/libnemo-private/nemo-icon-container.c
 @@ -2851,6 +2851,10 @@ finalize (GObject *object)
@@ -70,31 +70,10 @@ index 73f4a0a..b1670e9 100644
  		index = g_list_index (container->details->icons, icon);
  
  		g_signal_emit_by_name (atk_parent, "children_changed::remove",
-@@ -8283,6 +8302,36 @@ nemo_icon_container_icon_raise (NemoIconContainer *container, NemoIcon *icon)
+@@ -8283,6 +8302,15 @@ nemo_icon_container_icon_raise (NemoIconContainer *container, NemoIcon *icon)
      eel_canvas_item_send_behind (item, band);
  }
  
-+void
-+nemo_icon_container_prepare_icon_index_map (NemoIconContainer *container)
-+{
-+	GHashTable *map;
-+	GList *l;
-+	guint index;
-+
-+	if (container->details->icon_index_map != NULL) {
-+		g_hash_table_destroy (container->details->icon_index_map);
-+	}
-+
-+	map = g_hash_table_new (g_direct_hash, g_direct_equal);
-+	index = 0;
-+	for (l = container->details->icons; l != NULL; l = l->next) {
-+		g_hash_table_insert (map, l->data, GUINT_TO_POINTER (index + 1));
-+		index++;
-+	}
-+
-+	container->details->icon_index_map = map;
-+}
-+
 +void
 +nemo_icon_container_clear_icon_index_map (NemoIconContainer *container)
 +{
@@ -108,7 +87,7 @@ index 73f4a0a..b1670e9 100644
  nemo_icon_container_finish_adding_icon (NemoIconContainer *container,
              NemoIcon *icon)
 diff --git a/libnemo-private/nemo-icon-private.h b/libnemo-private/nemo-icon-private.h
-index 849889b..33cdab5 100644
+index 849889b..83d905d 100644
 --- a/libnemo-private/nemo-icon-private.h
 +++ b/libnemo-private/nemo-icon-private.h
 @@ -130,6 +130,8 @@ struct NemoIconContainerDetails {
@@ -120,28 +99,47 @@ index 849889b..33cdab5 100644
  
  	/* Current icon for keyboard navigation. */
  	NemoIcon *keyboard_focus;
-@@ -378,6 +380,8 @@ void          nemo_icon_container_icon_raise                  (NemoIconContainer
+@@ -378,6 +380,7 @@ void          nemo_icon_container_icon_raise                  (NemoIconContainer
                                                                 NemoIcon *icon);
  void          nemo_icon_container_finish_adding_icon                (NemoIconContainer *container,
                                                                       NemoIcon           *icon);
-+void          nemo_icon_container_prepare_icon_index_map            (NemoIconContainer *container);
 +void          nemo_icon_container_clear_icon_index_map              (NemoIconContainer *container);
  gboolean      nemo_icon_container_icon_is_positioned (const NemoIcon *icon);
  void          nemo_icon_container_sort_icons (NemoIconContainer *container,
                                                GList            **icons);
 diff --git a/src/nemo-icon-view-container.c b/src/nemo-icon-view-container.c
-index 78bb244..737e82a 100644
+index 78bb244..8207240 100644
 --- a/src/nemo-icon-view-container.c
 +++ b/src/nemo-icon-view-container.c
-@@ -1778,6 +1778,7 @@ nemo_icon_view_container_finish_adding_new_icons (NemoIconContainer *container)
+@@ -1769,6 +1769,8 @@ nemo_icon_view_container_finish_adding_new_icons (NemoIconContainer *container)
+     NemoIcon *icon;
+     double bottom;
+     gint current_monitor;
++    GHashTable *icon_index_map;
++    guint remaining;
+ 
+     new_icons = container->details->new_icons;
+     container->details->new_icons = NULL;
+@@ -1778,6 +1780,18 @@ nemo_icon_view_container_finish_adding_new_icons (NemoIconContainer *container)
      /* Position most icons (not unpositioned manual-layout icons). */
      new_icons = g_list_reverse (new_icons);
      no_position_icons = semi_position_icons = NULL;
-+    nemo_icon_container_prepare_icon_index_map (container);
++    /* Batch icons are at the head of details->icons in reverse order here;
++     * index = batch_size - 1 - position_in_new_icons. Build only B entries. */
++    icon_index_map = g_hash_table_new (g_direct_hash, g_direct_equal);
++    remaining = g_list_length (new_icons);
++    for (p = new_icons; p != NULL; p = p->next) {
++        g_hash_table_insert (icon_index_map, p->data, GUINT_TO_POINTER (remaining));
++        remaining--;
++    }
++    if (container->details->icon_index_map != NULL) {
++        g_hash_table_destroy (container->details->icon_index_map);
++    }
++    container->details->icon_index_map = icon_index_map;
      for (p = new_icons; p != NULL; p = p->next) {
          icon = p->data;
          nemo_icon_container_update_icon (container, icon);
-@@ -1790,6 +1791,7 @@ nemo_icon_view_container_finish_adding_new_icons (NemoIconContainer *container)
+@@ -1790,6 +1804,7 @@ nemo_icon_view_container_finish_adding_new_icons (NemoIconContainer *container)
  
          nemo_icon_container_finish_adding_icon (container, icon);
      }

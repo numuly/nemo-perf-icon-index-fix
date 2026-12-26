@@ -17,9 +17,15 @@
 `NemoIconContainer` keeps icons in a GList (`details->icons`). During bulk add,
 `nemo_icon_view_container_finish_adding_new_icons()` emits `icon_added` per icon;
 the accessible callback computed the child index with `g_list_index()` (O(n) per icon,
-O(n^2) per batch). The patch builds a temporary `icon -> index+1` hash map once per
-bulk batch and uses O(1) lookup in the accessible `icon_added` callback. It falls back
-to `g_list_index()` when no batch map is active or an icon is missing.
+O(n^2) per batch).
+
+The patch builds a temporary `icon -> index+1` map for the *current batch only* (O(B))
+using the existing batch order: after `new_icons` is reversed, the icon at position `i`
+has list index `B-1-i` in `details->icons` (new icons occupy the head in reverse order;
+sorting happens later in `redo_layout_internal()`). The `icon_added` callback does an
+O(1) lookup and falls back to `g_list_index()` when no batch map is active or an icon
+is missing.
+
 The `icon_removed` callback keeps the original `g_list_index()` because removal happens
 after the icon is detached from `details->icons` (batch map may be stale), and removal
 was not the profiled hotspot.
