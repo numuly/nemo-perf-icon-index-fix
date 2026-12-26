@@ -1,11 +1,15 @@
 # A/B results (NEMO_BENCHMARK_LOADING=1)
 
 Date: 2026-12-27 (stable machine, no background load)
-Machine: Linux Mint 27, Nemo 6.8.7+mint27, x86_64, Cinnamon/X11 session
+Machine: Linux Mint 27, Nemo 6.8.7+mint27, x86_64, Cinnamon/X11 session.
+CPU: 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz; kernel 7.0.0-56-generic; CPU governor: powersave.
+Filesystem (test dir): tmpfs (`findmnt -T /tmp/opencode/nemo-bench/100k-empty` -> `/tmp tmpfs rw,nosuid,nodev,nr_inodes=1048576,inode64,usrquota`).
 Method: for each run quit nemo, start fresh `nemo <dir>` with `NEMO_BENCHMARK_LOADING=1`, record the
 `Folder load time ... First render ...` line and `VmHWM` from `/proc/<nemo-pid>/status` after load.
 Original/patched alternated per run (swap on /usr via backup tar / `ninja install`, then fresh process).
-Workload: local tmpfs/ext4 dir with N empty files (`f_0`..), icon view, no thumbnails.
+Workload: local tmpfs dir with N empty files (`f_0`..), icon view, no thumbnails.
+
+Timing definition (from `src/nemo-view.c`): `load_timer` starts at load begin; `first_render_elapsed` is recorded when the first batch of files is added for display; `Folder load time` is printed at `END_LOADING` (not "all background work finished").
 
 "Original" = stock 6.8.7+mint27 files restored from backup. "Patched" = this commit.
 
@@ -120,3 +124,4 @@ Not claimed:
 Notes:
 - Earlier same-day measurements were noisy (original 100k ranged 11s–55s across batches) due to uncontrolled machine state; those are superseded by this controlled run.
 - A bad 10k batch (wrong dir, opened /home/mint) and a bad perf-stat batch (wrong dir) were discarded.
+- Patch scope narrowed after review: batch index map is used only in `accessible_icon_added_cb`; `accessible_icon_removed_cb` keeps the original `g_list_index()` because removal happens after the icon is detached from `details->icons` (map may be stale). Quick 100k post-narrowing perf check: no `g_list_index` in top samples (`/tmp/opencode/nemo-100k-after-fixcheck.data`).

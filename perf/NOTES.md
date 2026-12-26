@@ -18,9 +18,11 @@
 `nemo_icon_view_container_finish_adding_new_icons()` emits `icon_added` per icon;
 the accessible callback computed the child index with `g_list_index()` (O(n) per icon,
 O(n^2) per batch). The patch builds a temporary `icon -> index+1` hash map once per
-bulk batch and uses O(1) lookup in the accessible add/remove callbacks. It falls back
-to `g_list_index()` when no batch map is active or an icon is missing, preserving
-behavior outside bulk loads.
+bulk batch and uses O(1) lookup in the accessible `icon_added` callback. It falls back
+to `g_list_index()` when no batch map is active or an icon is missing.
+The `icon_removed` callback keeps the original `g_list_index()` because removal happens
+after the icon is detached from `details->icons` (batch map may be stale), and removal
+was not the profiled hotspot.
 
 ## Not measured / risk
 - No before/after 100k wall-clock median (5-run) yet; no cold/hot cache split.

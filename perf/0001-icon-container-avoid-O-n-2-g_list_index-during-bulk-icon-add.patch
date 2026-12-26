@@ -1,4 +1,4 @@
-From 00c88f651aea9fb6b463942fdcb600c31a5cbc93 Mon Sep 17 00:00:00 2001
+From 6537f2a4606b2ef88d0939dcc937a4ec3012cc01 Mon Sep 17 00:00:00 2001
 From: OpenCode <opencode@local>
 Date: Sat, 26 Dec 2026 20:24:26 +0800
 Subject: [PATCH] icon-container: avoid O(n^2) g_list_index during bulk icon
@@ -12,13 +12,13 @@ icon is not found, preserving existing behavior outside bulk loads.
 
 Co-authored-by: OpenCode <opencode@local>
 ---
- libnemo-private/nemo-icon-container.c | 60 ++++++++++++++++++++++++++-
- libnemo-private/nemo-icon-private.h   |  4 ++
- src/nemo-icon-view-container.c        |  2 +
- 3 files changed, 64 insertions(+), 2 deletions(-)
+ libnemo-private/nemo-icon-container.c | 51 ++++++++++++++++++++++++++-
+ libnemo-private/nemo-icon-private.h   |  4 +++
+ src/nemo-icon-view-container.c        |  2 ++
+ 3 files changed, 56 insertions(+), 1 deletion(-)
 
 diff --git a/libnemo-private/nemo-icon-container.c b/libnemo-private/nemo-icon-container.c
-index 73f4a0a..6726298 100644
+index 73f4a0a..b1670e9 100644
 --- a/libnemo-private/nemo-icon-container.c
 +++ b/libnemo-private/nemo-icon-container.c
 @@ -2851,6 +2851,10 @@ finalize (GObject *object)
@@ -61,25 +61,16 @@ index 73f4a0a..6726298 100644
  
  		g_signal_emit_by_name (atk_parent, "children_changed::add",
  				       index, atk_child, NULL);
-@@ -7748,7 +7765,16 @@ nemo_icon_container_accessible_icon_removed_cb (NemoIconContainer *container,
+@@ -7748,6 +7765,8 @@ nemo_icon_container_accessible_icon_removed_cb (NemoIconContainer *container,
  		atk_parent = ATK_OBJECT (data);
  		atk_child = atk_gobject_accessible_for_object
  			(G_OBJECT (icon->item));
--		index = g_list_index (container->details->icons, icon);
-+		index = -1;
-+		if (container->details->icon_index_map != NULL) {
-+			gpointer val = g_hash_table_lookup (container->details->icon_index_map, icon);
-+			if (val != NULL) {
-+				index = (int) GPOINTER_TO_UINT (val) - 1;
-+			}
-+		}
-+		if (index < 0) {
-+			index = g_list_index (container->details->icons, icon);
-+		}
++		/* Removal happens after icon is detached from details->icons, so a
++		 * batch index map may be stale; keep the original linear lookup. */
+ 		index = g_list_index (container->details->icons, icon);
  
  		g_signal_emit_by_name (atk_parent, "children_changed::remove",
- 				       index, atk_child, NULL);
-@@ -8283,6 +8309,36 @@ nemo_icon_container_icon_raise (NemoIconContainer *container, NemoIcon *icon)
+@@ -8283,6 +8302,36 @@ nemo_icon_container_icon_raise (NemoIconContainer *container, NemoIcon *icon)
      eel_canvas_item_send_behind (item, band);
  }
  
