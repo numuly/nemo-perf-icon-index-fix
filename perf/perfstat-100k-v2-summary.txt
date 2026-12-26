@@ -1,0 +1,103 @@
+original-100k run 1: Folder load time: 11.183224 seconds. First render: 235ms. Method: progressive. URI: file:///tmp/opencode/nemo-bench/100k-empty | VmHWM_kB=556684
+--- perfstat ---
+# started on Sun Dec 27 03:18:27 2026
+
+
+ Performance counter stats for process id '439283':
+
+         11,511.00 msec task-clock                                                            
+    48,078,222,292      cycles                                                                
+    51,980,710,518      instructions                                                          
+            31,543      context-switches                                                      
+                63      cpu-migrations                                                        
+            90,281      page-faults                                                           
+
+     120.003841357 seconds time elapsed
+
+===
+patched-100k run 1: Folder load time: 5.970045 seconds. First render: 245ms. Method: progressive. URI: file:///tmp/opencode/nemo-bench/100k-empty | VmHWM_kB=559712
+--- perfstat ---
+# started on Sun Dec 27 03:23:18 2026
+
+
+ Performance counter stats for process id '441058':
+
+          5,800.88 msec task-clock                                                            
+    23,248,541,692      cycles                                                                
+    44,929,614,742      instructions                                                          
+            23,209      context-switches                                                      
+                34      cpu-migrations                                                        
+            85,088      page-faults                                                           
+
+     120.004032612 seconds time elapsed
+
+===
+original-100k run 2: Folder load time: 11.318622 seconds. First render: 283ms. Method: progressive. URI: file:///tmp/opencode/nemo-bench/100k-empty | VmHWM_kB=555848
+--- perfstat ---
+# started on Sun Dec 27 03:28:06 2026
+
+
+ Performance counter stats for process id '442839':
+
+         12,745.34 msec task-clock                                                            
+    52,746,414,817      cycles                                                                
+    62,093,055,683      instructions                                                          
+            35,422      context-switches                                                      
+                63      cpu-migrations                                                        
+            90,391      page-faults                                                           
+
+     120.004236247 seconds time elapsed
+
+===
+patched-100k run 2: Folder load time: 6.073610 seconds. First render: 317ms. Method: progressive. URI: file:///tmp/opencode/nemo-bench/100k-empty | VmHWM_kB=559224
+--- perfstat ---
+# started on Sun Dec 27 03:32:57 2026
+
+
+ Performance counter stats for process id '444744':
+
+          5,950.87 msec task-clock                                                            
+    24,002,117,541      cycles                                                                
+    45,091,133,730      instructions                                                          
+            21,859      context-switches                                                      
+                48      cpu-migrations                                                        
+            88,625      page-faults                                                           
+
+     120.003859505 seconds time elapsed
+
+===
+original-100k run 3: Folder load time: 11.514774 seconds. First render: 256ms. Method: progressive. URI: file:///tmp/opencode/nemo-bench/100k-empty | VmHWM_kB=557060
+--- perfstat ---
+# started on Sun Dec 27 03:37:48 2026
+
+
+ Performance counter stats for process id '446557':
+
+         14,782.77 msec task-clock                                                            
+    61,239,376,245      cycles                                                                
+    74,394,937,624      instructions                                                          
+            36,125      context-switches                                                      
+                64      cpu-migrations                                                        
+            90,443      page-faults                                                           
+
+     120.003006993 seconds time elapsed
+
+===
+patched-100k run 3: Folder load time: 5.994058 seconds. First render: 304ms. Method: progressive. URI: file:///tmp/opencode/nemo-bench/100k-empty | VmHWM_kB=559488
+--- perfstat ---
+# started on Sun Dec 27 03:42:40 2026
+
+
+ Performance counter stats for process id '448160':
+
+          5,699.29 msec task-clock                                                            
+    22,908,166,497      cycles                                                                
+    44,699,291,772      instructions                                                          
+            22,147      context-switches                                                      
+                38      cpu-migrations                                                        
+            87,223      page-faults                                                           
+
+     120.004199375 seconds time elapsed
+
+===
+DONE

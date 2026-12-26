@@ -69,19 +69,33 @@ Workload: local tmpfs/ext4 dir with N empty files (`f_0`..), icon view, no thumb
 | 4 | 0.225s / 212ms / 112652 kB | 0.285s / 274ms / 113000 kB |
 | 5 | 0.238s / 224ms / 112440 kB | 0.249s / 238ms / 112876 kB |
 
+## 100k perf stat (3 alternating pairs, same method; perf stat attached to nemo PID, SIGINT after load line)
+
+| Run | Version | Load | First render | task-clock | cycles | instructions | ctx switches | page faults | VmHWM |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Original | 11.183s | 235ms | 11.511s | 48.08B | 51.98B | 31,543 | 90,281 | 556684 kB |
+| 1 | Patched  | 5.970s  | 245ms | 5.801s  | 23.25B | 44.93B | 23,209 | 85,088 | 559712 kB |
+| 2 | Original | 11.319s | 283ms | 12.745s | 52.75B | 62.09B | 35,422 | 90,391 | 555848 kB |
+| 2 | Patched  | 6.074s  | 317ms | 5.951s  | 24.00B | 45.09B | 21,859 | 88,625 | 559224 kB |
+| 3 | Original | 11.515s | 256ms | 14.783s | 61.24B | 74.39B | 36,125 | 90,443 | 557060 kB |
+| 3 | Patched  | 5.994s  | 304ms | 5.699s  | 22.91B | 44.70B | 22,147 | 87,223 | 559488 kB |
+
+Medians (3 runs): task-clock 12.745s -> 5.801s (-54.5%), cycles 52.75B -> 23.25B (-55.9%), instructions 62.09B -> 44.93B (-27.6%).
+
 ## Interpretation
 
 Solid:
 - Perf evidence: `g_list_index` was 4.78% self (10k before, flat) and 28.29% in the
   `nemo_icon_container_accessible_icon_added_cb -> g_list_index` callchain; after patch it is 0.00% in 100k profile.
 - Controlled 100k/50k wall-clock runs (stable machine, alternating original/patched, fresh process per run) show clear load-time reduction with unchanged RSS and unchanged first-render.
+- 100k perf stat (3 pairs) shows lower task-clock/cycles/instructions for patched build under same workload.
 
 Not claimed:
 - No cold-cache / reboot-controlled disk cache comparison.
-- No CPU task-clock/RSS time-series beyond VmHWM snapshot.
+- perf stat used a 120s window with SIGINT after load line (small idle tail, same method both sides); not a pure "load-only" counter window.
 - Only empty files, local icon view. No thumbnails, list view, network FS, search, or desktop icon workloads.
 - ATK/Orca/Accerciser behavior not manually verified.
 
 Notes:
 - Earlier same-day measurements were noisy (original 100k ranged 11s–55s across batches) due to uncontrolled machine state; those are superseded by this controlled run.
-- A bad 10k batch (wrong dir, opened /home/mint) was discarded.
+- A bad 10k batch (wrong dir, opened /home/mint) and a bad perf-stat batch (wrong dir) were discarded.
