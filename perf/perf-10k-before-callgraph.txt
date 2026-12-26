@@ -1,0 +1,1264 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 1K of event 'cpu/cycles/P'
+# Event count (approx.): 3274163122
+#
+#     Self  Symbol                                                          IPC   [IPC Coverage]
+# ........  ..............................................................  ....................
+#
+    28.29%  [.] g_list_index                                                -      -            
+            |
+            ---0x74206177a256
+               0x742061778c1a
+               redo_layout_callback.lto_priv.0
+               redo_layout_internal.lto_priv.0
+               nemo_icon_view_container_finish_adding_new_icons
+               g_signal_emit
+               g_signal_emit_valist
+               0x7420618a6b65
+               0x7420618a4bc8
+               g_closure_invoke
+               nemo_icon_container_accessible_icon_added_cb
+               g_list_index
+
+     1.79%  [.] g_hash_table_lookup                                         -      -            
+            |          
+             --1.34%--g_hash_table_lookup
+
+     1.61%  [.] _int_malloc                                                 -      -            
+            |          
+             --1.06%--_int_malloc
+
+     1.41%  [.] g_type_check_instance_is_a                                  -      -            
+     1.06%  [.] g_object_unref                                              -      -            
+            |          
+             --1.20%--g_object_unref
+
+     0.88%  [.] g_pointer_bit_lock_and_get                                  -      -            
+     0.50%  [.] nemo_file_compare_for_sort_internal.lto_priv.0              -      -            
+            |          
+             --1.41%--nemo_file_compare_for_sort_internal.lto_priv.0
+
+     0.40%  [.] gtk_text_buffer_get_bounds                                  -      -            
+            |          
+             --1.58%--gtk_text_buffer_get_bounds
+
+     0.40%  [.] gtk_text_buffer_set_text                                    -      -            
+            |          
+             --2.91%--gtk_text_buffer_set_text
+                       |          
+                        --1.85%--gtk_text_buffer_get_bounds
+
+     0.39%  [.] nemo_icon_view_container_finish_adding_new_icons            -      -            
+            |          
+             --36.08%--nemo_icon_view_container_finish_adding_new_icons
+                       |          
+                       |--29.22%--g_signal_emit
+                       |          g_signal_emit_valist
+                       |          0x7420618a6b65
+                       |          0x7420618a4bc8
+                       |          g_closure_invoke
+                       |          |          
+                       |           --28.56%--nemo_icon_container_accessible_icon_added_cb
+                       |                     |          
+                       |                      --28.29%--g_list_index
+                       |          
+                        --4.37%--nemo_icon_view_container_update_icon
+                                  |          
+                                  |--2.77%--eel_canvas_item_set
+                                  |          g_object_set_valist
+                                  |          |          
+                                  |           --2.12%--0x742061897b47
+                                  |                     nemo_icon_canvas_item_set_property
+                                  |                     |          
+                                  |                      --1.59%--gtk_text_buffer_set_text
+                                  |          
+                                   --1.20%--nemo_icon_view_container_get_icon_images
+
+     0.39%  [.] nemo_icon_view_container_lay_down_icons                     -      -            
+            |          
+             --5.25%--nemo_icon_view_container_lay_down_icons
+                       |          
+                        --5.01%--nemo_icon_canvas_item_get_bounds_for_layout
+                                  nemo_icon_canvas_item_ensure_bounds_up_to_date
+                                  |          
+                                   --4.88%--measure_label_text
+                                             |          
+                                              --4.23%--0x74206235b0ad
+                                                        |          
+                                                         --1.06%--0x742062359ba0
+                                                                   pango_default_break
+
+     0.36%  [.] __libc_malloc2                                              -      -            
+            |          
+             --2.00%--__libc_malloc2
+                       _int_malloc
+
+     0.27%  [.] g_closure_invoke                                            -      -            
+            |          
+             --36.51%--g_closure_invoke
+                       |          
+                       |--28.56%--nemo_icon_container_accessible_icon_added_cb
+                       |          |          
+                       |           --28.29%--g_list_index
+                       |          
+                       |--3.06%--icon_view_notify_clipboard_info.lto_priv.0
+                       |          |          
+                       |           --2.79%--eel_canvas_item_set
+                       |                     |          
+                       |                      --2.52%--g_object_set_valist
+                       |                                |          
+                       |                                 --2.39%--0x742061897b47
+                       |                                           nemo_icon_canvas_item_set_property
+                       |                                           atk_gobject_accessible_for_object
+                       |                                           |          
+                       |                                            --2.26%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                       |          
+                        --1.50%--g_cclosure_marshal_generic
+                                  |          
+                                   --1.37%--ffi_call
+                                             |          
+                                              --1.20%--0x742060614d15
+                                                        |          
+                                                         --1.07%--0x742060619055
+                                                                   |          
+                                                                    --1.02%--nemo_icon_view_add_file
+
+     0.27%  [.] g_object_new                                                -      -            
+            |          
+             --3.82%--g_object_new
+                       |          
+                       |--2.40%--g_object_new_valist
+                       |          
+                        --1.29%--g_object_new_with_properties
+                                  |          
+                                   --1.01%--0x7420618983e3
+                                             g_type_create_instance
+
+     0.26%  [.] g_object_new_valist                                         -      -            
+            |          
+             --2.58%--g_object_new_valist
+
+     0.26%  [.] g_type_create_instance                                      -      -            
+            |          
+             --1.51%--g_type_create_instance
+
+     0.15%  [.] _int_free_chunk                                             -      -            
+     0.13%  [.] icon_view_notify_clipboard_info.lto_priv.0                  -      -            
+            |          
+             --2.92%--icon_view_notify_clipboard_info.lto_priv.0
+                       |          
+                        --2.79%--eel_canvas_item_set
+                                  |          
+                                   --2.52%--g_object_set_valist
+                                             |          
+                                              --2.39%--0x742061897b47
+                                                        nemo_icon_canvas_item_set_property
+                                                        atk_gobject_accessible_for_object
+                                                        |          
+                                                         --2.26%--nemo_icon_canvas_item_accessible_factory_create_accessible
+
+     0.13%  [.] eel_canvas_item_set                                         -      -            
+            |          
+             --6.34%--eel_canvas_item_set
+                       |          
+                        --6.21%--g_object_set_valist
+                                  |          
+                                   --5.43%--0x742061897b47
+                                             nemo_icon_canvas_item_set_property
+                                             |          
+                                             |--2.66%--atk_gobject_accessible_for_object
+                                             |          |          
+                                             |           --2.26%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                                             |          
+                                              --2.11%--gtk_text_buffer_set_text
+
+     0.13%  [.] asm_exc_page_fault                                          -      -            
+            |          
+             --2.76%--asm_exc_page_fault
+                       |          
+                        --1.72%--exc_page_fault
+                                  do_user_addr_fault
+                                  |          
+                                   --1.53%--handle_mm_fault
+                                             __handle_mm_fault
+                                             |          
+                                              --1.49%--handle_pte_fault
+
+     0.13%  [.] nemo_icon_view_compare_files                                -      -            
+            |          
+             --2.99%--nemo_icon_view_compare_files
+                       |          
+                        --2.82%--nemo_file_compare_for_sort
+                                  |          
+                                   --1.36%--nemo_file_compare_for_sort_internal.lto_priv.0
+
+     0.13%  [.] nemo_icon_canvas_item_accessible_factory_create_accessible  -      -            
+            |          
+             --2.78%--nemo_icon_canvas_item_accessible_factory_create_accessible
+
+     0.13%  [.] nemo_icon_view_add_file                                     -      -            
+     0.13%  [.] g_signal_emit_valist                                        -      -            
+            |          
+             --37.79%--g_signal_emit_valist
+                       |          
+                       |--33.35%--0x7420618a6b65
+                       |          |          
+                       |          |--29.81%--0x7420618a4bc8
+                       |          |          g_closure_invoke
+                       |          |          |          
+                       |          |           --28.56%--nemo_icon_container_accessible_icon_added_cb
+                       |          |                     |          
+                       |          |                      --28.29%--g_list_index
+                       |          |          
+                       |          |--1.72%--0x7420618a50c0
+                       |          |          g_closure_invoke
+                       |          |          |          
+                       |          |           --1.33%--icon_view_notify_clipboard_info.lto_priv.0
+                       |          |                     |          
+                       |          |                      --1.06%--eel_canvas_item_set
+                       |          |          
+                       |           --1.02%--0x7420618a4d00
+                       |          
+                        --3.09%--0x7420618a6cc8
+                                  |          
+                                   --1.04%--0x742061d26b12
+                                             0x742061d45ada
+                                             0x742061d45ada
+                                             0x742061d45ada
+                                             0x742061d45ada
+
+     0.12%  [.] g_object_set_valist                                         -      -            
+            |          
+             --6.99%--g_object_set_valist
+                       |          
+                        --6.09%--0x742061897b47
+                                  |          
+                                   --5.56%--nemo_icon_canvas_item_set_property
+                                             |          
+                                             |--2.66%--atk_gobject_accessible_for_object
+                                             |          |          
+                                             |           --2.26%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                                             |          
+                                              --2.11%--gtk_text_buffer_set_text
+
+     0.10%  [.] nemo_file_compare_for_sort                                  -      -            
+            |          
+             --2.73%--nemo_file_compare_for_sort
+                       |          
+                        --1.36%--nemo_file_compare_for_sort_internal.lto_priv.0
+
+     0.09%  [.] g_malloc                                                    -      -            
+            |          
+             --2.11%--g_malloc
+                       |          
+                        --1.74%--__libc_malloc2
+                                  |          
+                                   --1.23%--_int_malloc
+
+     0.04%  [.] do_syscall_64                                               -      -            
+            |          
+             --3.51%--do_syscall_64
+                       |          
+                        --3.48%--x64_sys_call
+
+     0.04%  [.] __handle_mm_fault                                           -      -            
+            |          
+             --1.49%--__handle_mm_fault
+                       handle_pte_fault
+
+     0.03%  [.] __syscall_cancel                                            -      -            
+            |          
+             --1.06%--__syscall_cancel
+                       __internal_syscall_cancel (inlined)
+
+     0.00%  [.] __GI___clone3                                               -      -            
+            |
+            ---__GI___clone3
+               |          
+                --1.31%--start_thread
+
+     0.00%  [.] atk_gobject_accessible_for_object                           -      -            
+            |
+            ---atk_gobject_accessible_for_object
+               |          
+                --2.92%--nemo_icon_canvas_item_accessible_factory_create_accessible
+
+     0.00%  [.] call_ready_callbacks_at_idle                                -      -            
+            |
+            ---call_ready_callbacks_at_idle
+               ready_callback_call
+               finish_loading
+               vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] display_pending_callback.lto_priv.0                         -      -            
+            |
+            ---display_pending_callback.lto_priv.0
+               |          
+                --2.53%--display_pending_files
+                          |          
+                           --1.71%--process_new_files.lto_priv.0
+
+     0.00%  [.] display_pending_files                                       -      -            
+            |
+            ---display_pending_files
+               |          
+                --1.71%--process_new_files.lto_priv.0
+
+     0.00%  [.] do_user_addr_fault                                          -      -            
+            |
+            ---do_user_addr_fault
+               |          
+                --1.53%--handle_mm_fault
+                          __handle_mm_fault
+                          |          
+                           --1.49%--handle_pte_fault
+
+     0.00%  [.] entry_SYSCALL_64_after_hwframe                              -      -            
+            |
+            ---entry_SYSCALL_64_after_hwframe
+               |          
+                --3.56%--do_syscall_64
+                          |          
+                           --3.48%--x64_sys_call
+
+     0.00%  [.] exc_page_fault                                              -      -            
+            |
+            ---exc_page_fault
+               do_user_addr_fault
+               |          
+                --1.53%--handle_mm_fault
+                          __handle_mm_fault
+                          |          
+                           --1.49%--handle_pte_fault
+
+     0.00%  [.] ffi_call                                                    -      -            
+            |
+            ---ffi_call
+               |          
+                --1.15%--0x742060614d15
+                          |          
+                           --1.02%--0x742060619055
+                                     nemo_icon_view_add_file
+
+     0.00%  [.] finish_loading                                              -      -            
+            |
+            ---finish_loading
+               |          
+                --1.37%--vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] g_application_run                                           -      -            
+            |
+            ---g_application_run
+               g_main_context_iteration
+               |          
+                --14.51%--0x74206177a256
+                          0x742061778c1a
+                          |          
+                          |--8.48%--redo_layout_callback.lto_priv.0
+                          |          redo_layout_internal.lto_priv.0
+                          |          |          
+                          |          |--6.86%--nemo_icon_view_container_finish_adding_new_icons
+                          |          |          |          
+                          |          |           --3.97%--nemo_icon_view_container_update_icon
+                          |          |                     |          
+                          |          |                     |--2.37%--eel_canvas_item_set
+                          |          |                     |          g_object_set_valist
+                          |          |                     |          |          
+                          |          |                     |           --1.72%--0x742061897b47
+                          |          |                     |                     nemo_icon_canvas_item_set_property
+                          |          |                     |                     |          
+                          |          |                     |                      --1.19%--gtk_text_buffer_set_text
+                          |          |                     |          
+                          |          |                      --1.20%--nemo_icon_view_container_get_icon_images
+                          |          |          
+                          |           --1.41%--nemo_icon_view_container_lay_down_icons
+                          |          
+                          |--3.90%--0x74206177aa70
+                          |          |          
+                          |          |--2.41%--display_pending_callback.lto_priv.0
+                          |          |          |          
+                          |          |           --2.14%--display_pending_files
+                          |          |                     |          
+                          |          |                      --1.46%--process_new_files.lto_priv.0
+                          |          |          
+                          |           --1.01%--update_menus_timeout_callback.lto_priv.0
+                          |                     nemo_view_update_menus
+                          |                     nemo_icon_view_update_menus
+                          |                     real_update_menus.lto_priv.0
+                          |          
+                           --1.37%--call_ready_callbacks_at_idle
+                                     ready_callback_call
+                                     finish_loading
+                                     vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] g_cclosure_marshal_generic                                  -      -            
+            |
+            ---g_cclosure_marshal_generic
+               |          
+                --1.37%--ffi_call
+                          |          
+                           --1.20%--0x742060614d15
+                                     |          
+                                      --1.07%--0x742060619055
+                                                |          
+                                                 --1.02%--nemo_icon_view_add_file
+
+     0.00%  [.] g_main_context_iteration                                    -      -            
+            |
+            ---g_main_context_iteration
+               |          
+                --14.51%--0x74206177a256
+                          0x742061778c1a
+                          |          
+                          |--8.48%--redo_layout_callback.lto_priv.0
+                          |          redo_layout_internal.lto_priv.0
+                          |          |          
+                          |          |--6.86%--nemo_icon_view_container_finish_adding_new_icons
+                          |          |          |          
+                          |          |           --3.97%--nemo_icon_view_container_update_icon
+                          |          |                     |          
+                          |          |                     |--2.37%--eel_canvas_item_set
+                          |          |                     |          g_object_set_valist
+                          |          |                     |          |          
+                          |          |                     |           --1.72%--0x742061897b47
+                          |          |                     |                     nemo_icon_canvas_item_set_property
+                          |          |                     |                     |          
+                          |          |                     |                      --1.19%--gtk_text_buffer_set_text
+                          |          |                     |          
+                          |          |                      --1.20%--nemo_icon_view_container_get_icon_images
+                          |          |          
+                          |           --1.41%--nemo_icon_view_container_lay_down_icons
+                          |          
+                          |--3.90%--0x74206177aa70
+                          |          |          
+                          |          |--2.41%--display_pending_callback.lto_priv.0
+                          |          |          |          
+                          |          |           --2.14%--display_pending_files
+                          |          |                     |          
+                          |          |                      --1.46%--process_new_files.lto_priv.0
+                          |          |          
+                          |           --1.01%--update_menus_timeout_callback.lto_priv.0
+                          |                     nemo_view_update_menus
+                          |                     nemo_icon_view_update_menus
+                          |                     real_update_menus.lto_priv.0
+                          |          
+                           --1.37%--call_ready_callbacks_at_idle
+                                     ready_callback_call
+                                     finish_loading
+                                     vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] g_object_new_with_properties                                -      -            
+            |
+            ---g_object_new_with_properties
+               |          
+                --1.01%--0x7420618983e3
+                          g_type_create_instance
+
+     0.00%  [.] g_object_notify                                             -      -            
+            |
+            ---g_object_notify
+
+     0.00%  [.] g_object_notify_by_pspec                                    -      -            
+            |
+            ---g_object_notify_by_pspec
+
+     0.00%  [.] g_param_spec_pool_lookup                                    -      -            
+            |
+            ---g_param_spec_pool_lookup
+
+     0.00%  [.] g_realloc                                                   -      -            
+            |
+            ---g_realloc
+
+     0.00%  [.] g_signal_emit                                               -      -            
+            |
+            ---g_signal_emit
+               g_signal_emit_valist
+               |          
+               |--33.47%--0x7420618a6b65
+               |          |          
+               |          |--29.81%--0x7420618a4bc8
+               |          |          g_closure_invoke
+               |          |          |          
+               |          |           --28.56%--nemo_icon_container_accessible_icon_added_cb
+               |          |                     |          
+               |          |                      --28.29%--g_list_index
+               |          |          
+               |          |--1.72%--0x7420618a50c0
+               |          |          g_closure_invoke
+               |          |          |          
+               |          |           --1.33%--icon_view_notify_clipboard_info.lto_priv.0
+               |          |                     |          
+               |          |                      --1.06%--eel_canvas_item_set
+               |          |          
+               |           --1.15%--0x7420618a4d00
+               |                     |          
+               |                      --1.01%--g_closure_invoke
+               |          
+                --2.97%--0x7420618a6cc8
+                          |          
+                           --1.04%--0x742061d26b12
+                                     0x742061d45ada
+                                     0x742061d45ada
+                                     0x742061d45ada
+                                     0x742061d45ada
+
+     0.00%  [.] gtk_container_propagate_draw                                -      -            
+            |
+            ---gtk_container_propagate_draw
+               0x742061f79d7a
+
+     0.00%  [.] handle_mm_fault                                             -      -            
+            |
+            ---handle_mm_fault
+               __handle_mm_fault
+               |          
+                --1.49%--handle_pte_fault
+
+     0.00%  [.] handle_pte_fault                                            -      -            
+            |
+            ---handle_pte_fault
+
+     0.00%  [.] hb_shape_full                                               -      -            
+            |
+            ---hb_shape_full
+               |          
+                --9.29%--hb_shape_plan_execute
+                          |          
+                          |--4.55%--0x742060b4526b
+                          |          |          
+                          |           --4.42%--0x742060b4188e
+                          |                     |          
+                          |                      --4.28%--0x742060b0001c
+                          |                                |          
+                          |                                 --1.20%--0x742060af7656
+                          |          
+                           --2.76%--0x742060b4514e
+                                     |          
+                                      --2.11%--0x742060afefa2
+
+     0.00%  [.] hb_shape_plan_execute                                       -      -            
+            |
+            ---hb_shape_plan_execute
+               |          
+               |--4.55%--0x742060b4526b
+               |          |          
+               |           --4.42%--0x742060b4188e
+               |                     |          
+               |                      --4.28%--0x742060b0001c
+               |                                |          
+               |                                 --1.20%--0x742060af7656
+               |          
+                --2.76%--0x742060b4514e
+                          |          
+                           --2.11%--0x742060afefa2
+
+     0.00%  [.] load_directory.lto_priv.0                                   -      -            
+            |
+            ---load_directory.lto_priv.0
+               vfs_call_when_ready
+               nemo_directory_call_when_ready_internal
+
+     0.00%  [.] main                                                        -      -            
+            |
+            ---main
+               g_application_run
+               g_main_context_iteration
+               |          
+                --13.93%--0x74206177a256
+                          0x742061778c1a
+                          |          
+                          |--8.35%--redo_layout_callback.lto_priv.0
+                          |          redo_layout_internal.lto_priv.0
+                          |          |          
+                          |          |--6.73%--nemo_icon_view_container_finish_adding_new_icons
+                          |          |          |          
+                          |          |           --3.97%--nemo_icon_view_container_update_icon
+                          |          |                     |          
+                          |          |                     |--2.37%--eel_canvas_item_set
+                          |          |                     |          g_object_set_valist
+                          |          |                     |          |          
+                          |          |                     |           --1.72%--0x742061897b47
+                          |          |                     |                     nemo_icon_canvas_item_set_property
+                          |          |                     |                     |          
+                          |          |                     |                      --1.19%--gtk_text_buffer_set_text
+                          |          |                     |          
+                          |          |                      --1.20%--nemo_icon_view_container_get_icon_images
+                          |          |          
+                          |           --1.41%--nemo_icon_view_container_lay_down_icons
+                          |          
+                          |--3.50%--0x74206177aa70
+                          |          |          
+                          |          |--2.02%--display_pending_callback.lto_priv.0
+                          |          |          display_pending_files
+                          |          |          |          
+                          |          |           --1.34%--process_new_files.lto_priv.0
+                          |          |          
+                          |           --1.01%--update_menus_timeout_callback.lto_priv.0
+                          |                     nemo_view_update_menus
+                          |                     nemo_icon_view_update_menus
+                          |                     real_update_menus.lto_priv.0
+                          |          
+                           --1.37%--call_ready_callbacks_at_idle
+                                     ready_callback_call
+                                     finish_loading
+                                     vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] measure_label_text                                          -      -            
+            |
+            ---measure_label_text
+               |          
+                --4.23%--0x74206235b0ad
+                          |          
+                           --1.06%--0x742062359ba0
+                                     pango_default_break
+
+     0.00%  [.] nemo_directory_async_state_changed.part.0                   -      -            
+            |
+            ---nemo_directory_async_state_changed.part.0
+
+     0.00%  [.] nemo_directory_call_when_ready_internal                     -      -            
+            |
+            ---nemo_directory_call_when_ready_internal
+
+     0.00%  [.] nemo_icon_canvas_item_ensure_bounds_up_to_date              -      -            
+            |
+            ---nemo_icon_canvas_item_ensure_bounds_up_to_date
+               |          
+                --4.88%--measure_label_text
+                          |          
+                           --4.23%--0x74206235b0ad
+                                     |          
+                                      --1.06%--0x742062359ba0
+                                                pango_default_break
+
+     0.00%  [.] nemo_icon_canvas_item_get_bounds_for_layout                 -      -            
+            |
+            ---nemo_icon_canvas_item_get_bounds_for_layout
+               nemo_icon_canvas_item_ensure_bounds_up_to_date
+               |          
+                --4.88%--measure_label_text
+                          |          
+                           --4.23%--0x74206235b0ad
+                                     |          
+                                      --1.06%--0x742062359ba0
+                                                pango_default_break
+
+     0.00%  [.] nemo_icon_canvas_item_set_property                          -      -            
+            |
+            ---nemo_icon_canvas_item_set_property
+               |          
+               |--3.32%--atk_gobject_accessible_for_object
+               |          |          
+               |           --2.92%--nemo_icon_canvas_item_accessible_factory_create_accessible
+               |          
+                --2.11%--gtk_text_buffer_set_text
+
+     0.00%  [.] nemo_icon_container_accessible_icon_added_cb                -      -            
+            |
+            ---nemo_icon_container_accessible_icon_added_cb
+               |          
+                --28.29%--g_list_index
+
+     0.00%  [.] nemo_icon_view_container_get_icon_images                    -      -            
+            |
+            ---nemo_icon_view_container_get_icon_images
+
+     0.00%  [.] nemo_icon_view_container_update_icon                        -      -            
+            |
+            ---nemo_icon_view_container_update_icon
+               |          
+               |--2.90%--eel_canvas_item_set
+               |          g_object_set_valist
+               |          |          
+               |           --2.25%--0x742061897b47
+               |                     nemo_icon_canvas_item_set_property
+               |                     |          
+               |                      --1.71%--gtk_text_buffer_set_text
+               |          
+                --1.24%--nemo_icon_view_container_get_icon_images
+
+     0.00%  [.] nemo_icon_view_update_menus                                 -      -            
+            |
+            ---nemo_icon_view_update_menus
+               real_update_menus.lto_priv.0
+
+     0.00%  [.] nemo_view_update_menus                                      -      -            
+            |
+            ---nemo_view_update_menus
+               nemo_icon_view_update_menus
+               real_update_menus.lto_priv.0
+
+     0.00%  [.] pango_default_break                                         -      -            
+            |
+            ---pango_default_break
+
+     0.00%  [.] pango_shape_item                                            -      -            
+            |
+            ---pango_shape_item
+               0x74206236b5c7
+               |          
+                --2.11%--0x74206236a93b
+                          hb_shape_full
+                          |          
+                           --1.84%--hb_shape_plan_execute
+
+     0.00%  [.] pixman_fill                                                 -      -            
+            |
+            ---pixman_fill
+
+     0.00%  [.] process_new_files.lto_priv.0                                -      -            
+            |
+            ---process_new_files.lto_priv.0
+
+     0.00%  [.] ready_callback_call                                         -      -            
+            |
+            ---ready_callback_call
+               finish_loading
+               vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] real_update_menus.lto_priv.0                                -      -            
+            |
+            ---real_update_menus.lto_priv.0
+
+     0.00%  [.] redo_layout_callback.lto_priv.0                             -      -            
+            |
+            ---redo_layout_callback.lto_priv.0
+               redo_layout_internal.lto_priv.0
+               |          
+               |--35.55%--nemo_icon_view_container_finish_adding_new_icons
+               |          |          
+               |          |--28.82%--g_signal_emit
+               |          |          g_signal_emit_valist
+               |          |          0x7420618a6b65
+               |          |          0x7420618a4bc8
+               |          |          g_closure_invoke
+               |          |          |          
+               |          |           --28.56%--nemo_icon_container_accessible_icon_added_cb
+               |          |                     |          
+               |          |                      --28.29%--g_list_index
+               |          |          
+               |           --3.97%--nemo_icon_view_container_update_icon
+               |                     |          
+               |                     |--2.37%--eel_canvas_item_set
+               |                     |          g_object_set_valist
+               |                     |          |          
+               |                     |           --1.72%--0x742061897b47
+               |                     |                     nemo_icon_canvas_item_set_property
+               |                     |                     |          
+               |                     |                      --1.19%--gtk_text_buffer_set_text
+               |                     |          
+               |                      --1.20%--nemo_icon_view_container_get_icon_images
+               |          
+                --1.41%--nemo_icon_view_container_lay_down_icons
+
+     0.00%  [.] redo_layout_internal.lto_priv.0                             -      -            
+            |
+            ---redo_layout_internal.lto_priv.0
+               |          
+               |--35.55%--nemo_icon_view_container_finish_adding_new_icons
+               |          |          
+               |          |--28.82%--g_signal_emit
+               |          |          g_signal_emit_valist
+               |          |          0x7420618a6b65
+               |          |          0x7420618a4bc8
+               |          |          g_closure_invoke
+               |          |          |          
+               |          |           --28.56%--nemo_icon_container_accessible_icon_added_cb
+               |          |                     |          
+               |          |                      --28.29%--g_list_index
+               |          |          
+               |           --3.97%--nemo_icon_view_container_update_icon
+               |                     |          
+               |                     |--2.37%--eel_canvas_item_set
+               |                     |          g_object_set_valist
+               |                     |          |          
+               |                     |           --1.72%--0x742061897b47
+               |                     |                     nemo_icon_canvas_item_set_property
+               |                     |                     |          
+               |                     |                      --1.19%--gtk_text_buffer_set_text
+               |                     |          
+               |                      --1.20%--nemo_icon_view_container_get_icon_images
+               |          
+               |--1.68%--nemo_icon_view_container_lay_down_icons
+               |          |          
+               |           --1.05%--nemo_icon_canvas_item_get_bounds_for_layout
+               |                     nemo_icon_canvas_item_ensure_bounds_up_to_date
+               |          
+                --1.15%--0x74206176de24
+
+     0.00%  [.] start_thread                                                -      -            
+            |
+            ---start_thread
+
+     0.00%  [.] update_menus_timeout_callback.lto_priv.0                    -      -            
+            |
+            ---update_menus_timeout_callback.lto_priv.0
+               nemo_view_update_menus
+               nemo_icon_view_update_menus
+               real_update_menus.lto_priv.0
+
+     0.00%  [.] vfs_call_when_ready                                         -      -            
+            |
+            ---vfs_call_when_ready
+               nemo_directory_call_when_ready_internal
+
+     0.00%  [.] vfs_file_monitor_add.lto_priv.0                             -      -            
+            |
+            ---vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] x64_sys_call                                                -      -            
+            |
+            ---x64_sys_call
+
+     0.00%  [.] 0x0000742060614d15                                          -      -            
+            |
+            ---0x742060614d15
+               |          
+                --1.16%--0x742060619055
+                          |          
+                           --1.02%--nemo_icon_view_add_file
+
+     0.00%  [.] 0x0000742060619055                                          -      -            
+            |
+            ---0x742060619055
+               |          
+                --1.02%--nemo_icon_view_add_file
+
+     0.00%  [.] 0x0000742060af7656                                          -      -            
+            |
+            ---0x742060af7656
+
+     0.00%  [.] 0x0000742060afefa2                                          -      -            
+            |
+            ---0x742060afefa2
+
+     0.00%  [.] 0x0000742060b0001c                                          -      -            
+            |
+            ---0x742060b0001c
+               |          
+                --1.20%--0x742060af7656
+
+     0.00%  [.] 0x0000742060b4188e                                          -      -            
+            |
+            ---0x742060b4188e
+               |          
+                --4.28%--0x742060b0001c
+                          |          
+                           --1.20%--0x742060af7656
+
+     0.00%  [.] 0x0000742060b4514e                                          -      -            
+            |
+            ---0x742060b4514e
+               |          
+                --2.11%--0x742060afefa2
+
+     0.00%  [.] 0x0000742060b4526b                                          -      -            
+            |
+            ---0x742060b4526b
+               |          
+                --4.42%--0x742060b4188e
+                          |          
+                           --4.28%--0x742060b0001c
+                                     |          
+                                      --1.20%--0x742060af7656
+
+     0.00%  [.] 0x000074206176de13                                          -      -            
+            |
+            ---0x74206176de13
+               |          
+               |--1.50%--0x74206176de24
+               |          
+                --1.05%--0x74206176de13
+
+     0.00%  [.] 0x000074206176de24                                          -      -            
+            |
+            ---0x74206176de24
+               |          
+               |--1.47%--0x74206176de13
+               |          
+                --1.20%--0x74206176de24
+
+     0.00%  [.] 0x000074206176de74                                          -      -            
+            |
+            ---0x74206176de74
+               nemo_icon_view_compare_files
+               |          
+                --2.82%--nemo_file_compare_for_sort
+                          |          
+                           --1.36%--nemo_file_compare_for_sort_internal.lto_priv.0
+
+     0.00%  [.] 0x0000742061778c1a                                          -      -            
+            |
+            ---0x742061778c1a
+               |          
+               |--37.17%--redo_layout_callback.lto_priv.0
+               |          redo_layout_internal.lto_priv.0
+               |          |          
+               |          |--35.55%--nemo_icon_view_container_finish_adding_new_icons
+               |          |          |          
+               |          |          |--28.82%--g_signal_emit
+               |          |          |          g_signal_emit_valist
+               |          |          |          0x7420618a6b65
+               |          |          |          0x7420618a4bc8
+               |          |          |          g_closure_invoke
+               |          |          |          |          
+               |          |          |           --28.56%--nemo_icon_container_accessible_icon_added_cb
+               |          |          |                     |          
+               |          |          |                      --28.29%--g_list_index
+               |          |          |          
+               |          |           --3.97%--nemo_icon_view_container_update_icon
+               |          |                     |          
+               |          |                     |--2.37%--eel_canvas_item_set
+               |          |                     |          g_object_set_valist
+               |          |                     |          |          
+               |          |                     |           --1.72%--0x742061897b47
+               |          |                     |                     nemo_icon_canvas_item_set_property
+               |          |                     |                     |          
+               |          |                     |                      --1.19%--gtk_text_buffer_set_text
+               |          |                     |          
+               |          |                      --1.20%--nemo_icon_view_container_get_icon_images
+               |          |          
+               |           --1.41%--nemo_icon_view_container_lay_down_icons
+               |          
+               |--5.18%--0x74206177aa70
+               |          |          
+               |          |--2.93%--display_pending_callback.lto_priv.0
+               |          |          |          
+               |          |           --2.40%--display_pending_files
+               |          |                     |          
+               |          |                      --1.71%--process_new_files.lto_priv.0
+               |          |          
+               |           --1.13%--update_menus_timeout_callback.lto_priv.0
+               |                     nemo_view_update_menus
+               |                     nemo_icon_view_update_menus
+               |                     real_update_menus.lto_priv.0
+               |          
+                --1.37%--call_ready_callbacks_at_idle
+                          ready_callback_call
+                          finish_loading
+                          vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] 0x000074206177a256                                          -      -            
+            |
+            ---0x74206177a256
+               |          
+                --44.00%--0x742061778c1a
+                          |          
+                          |--37.04%--redo_layout_callback.lto_priv.0
+                          |          redo_layout_internal.lto_priv.0
+                          |          |          
+                          |          |--35.42%--nemo_icon_view_container_finish_adding_new_icons
+                          |          |          |          
+                          |          |          |--28.69%--g_signal_emit
+                          |          |          |          g_signal_emit_valist
+                          |          |          |          0x7420618a6b65
+                          |          |          |          0x7420618a4bc8
+                          |          |          |          g_closure_invoke
+                          |          |          |          |          
+                          |          |          |           --28.56%--nemo_icon_container_accessible_icon_added_cb
+                          |          |          |                     |          
+                          |          |          |                      --28.29%--g_list_index
+                          |          |          |          
+                          |          |           --3.97%--nemo_icon_view_container_update_icon
+                          |          |                     |          
+                          |          |                     |--2.37%--eel_canvas_item_set
+                          |          |                     |          g_object_set_valist
+                          |          |                     |          |          
+                          |          |                     |           --1.72%--0x742061897b47
+                          |          |                     |                     nemo_icon_canvas_item_set_property
+                          |          |                     |                     |          
+                          |          |                     |                      --1.19%--gtk_text_buffer_set_text
+                          |          |                     |          
+                          |          |                      --1.20%--nemo_icon_view_container_get_icon_images
+                          |          |          
+                          |           --1.41%--nemo_icon_view_container_lay_down_icons
+                          |          
+                          |--4.27%--0x74206177aa70
+                          |          |          
+                          |          |--2.55%--display_pending_callback.lto_priv.0
+                          |          |          |          
+                          |          |           --2.14%--display_pending_files
+                          |          |                     |          
+                          |          |                      --1.46%--process_new_files.lto_priv.0
+                          |          |          
+                          |           --1.13%--update_menus_timeout_callback.lto_priv.0
+                          |                     nemo_view_update_menus
+                          |                     nemo_icon_view_update_menus
+                          |                     real_update_menus.lto_priv.0
+                          |          
+                           --1.37%--call_ready_callbacks_at_idle
+                                     ready_callback_call
+                                     finish_loading
+                                     vfs_file_monitor_add.lto_priv.0
+
+     0.00%  [.] 0x000074206177aa70                                          -      -            
+            |
+            ---0x74206177aa70
+               |          
+               |--3.06%--display_pending_callback.lto_priv.0
+               |          |          
+               |           --2.53%--display_pending_files
+               |                     |          
+               |                      --1.71%--process_new_files.lto_priv.0
+               |          
+                --1.13%--update_menus_timeout_callback.lto_priv.0
+                          nemo_view_update_menus
+                          nemo_icon_view_update_menus
+                          real_update_menus.lto_priv.0
+
+     0.00%  [.] 0x0000742061892cd3                                          -      -            
+            |
+            ---0x742061892cd3
+               g_signal_emit
+               g_signal_emit_valist
+               |          
+                --1.17%--0x7420618a6b65
+
+     0.00%  [.] 0x0000742061897b47                                          -      -            
+            |
+            ---0x742061897b47
+               |          
+                --5.95%--nemo_icon_canvas_item_set_property
+                          |          
+                          |--2.92%--atk_gobject_accessible_for_object
+                          |          |          
+                          |           --2.52%--nemo_icon_canvas_item_accessible_factory_create_accessible
+                          |          
+                           --2.11%--gtk_text_buffer_set_text
+
+     0.00%  [.] 0x00007420618983e3                                          -      -            
+            |
+            ---0x7420618983e3
+               g_type_create_instance
+
+     0.00%  [.] 0x00007420618a4bc8                                          -      -            
+            |
+            ---0x7420618a4bc8
+               g_closure_invoke
+               |          
+                --28.56%--nemo_icon_container_accessible_icon_added_cb
+                          |          
+                           --28.29%--g_list_index
+
+     0.00%  [.] 0x00007420618a4d00                                          -      -            
+            |
+            ---0x7420618a4d00
+               |          
+                --1.60%--g_closure_invoke
+
+     0.00%  [.] 0x00007420618a50c0                                          -      -            
+            |
+            ---0x7420618a50c0
+               g_closure_invoke
+               |          
+               |--2.79%--icon_view_notify_clipboard_info.lto_priv.0
+               |          |          
+               |           --2.52%--eel_canvas_item_set
+               |                     |          
+               |                      --2.26%--g_object_set_valist
+               |                                |          
+               |                                 --2.12%--0x742061897b47
+               |                                           nemo_icon_canvas_item_set_property
+               |                                           atk_gobject_accessible_for_object
+               |                                           |          
+               |                                            --1.99%--nemo_icon_canvas_item_accessible_factory_create_accessible
+               |          
+                --1.50%--g_cclosure_marshal_generic
+                          |          
+                           --1.37%--ffi_call
+                                     |          
+                                      --1.20%--0x742060614d15
+                                                |          
+                                                 --1.07%--0x742060619055
+                                                           |          
+                                                            --1.02%--nemo_icon_view_add_file
+
+     0.00%  [.] 0x00007420618a6b65                                          -      -            
+            |
+            ---0x7420618a6b65
+               |          
+               |--30.17%--0x7420618a4bc8
+               |          g_closure_invoke
+               |          |          
+               |           --28.56%--nemo_icon_container_accessible_icon_added_cb
+               |                     |          
+               |                      --28.29%--g_list_index
+               |          
+               |--3.78%--0x7420618a50c0
+               |          g_closure_invoke
+               |          |          
+               |          |--2.66%--icon_view_notify_clipboard_info.lto_priv.0
+               |          |          |          
+               |          |           --2.39%--eel_canvas_item_set
+               |          |                     |          
+               |          |                      --2.12%--g_object_set_valist
+               |          |                                |          
+               |          |                                 --1.99%--0x742061897b47
+               |          |                                           nemo_icon_canvas_item_set_property
+               |          |                                           atk_gobject_accessible_for_object
+               |          |                                           |          
+               |          |                                            --1.86%--nemo_icon_canvas_item_accessible_factory_create_accessible
+               |          |          
+               |           --1.12%--g_cclosure_marshal_generic
+               |          
+                --1.41%--0x7420618a4d00
+                          g_closure_invoke
+
+     0.00%  [.] 0x00007420618a6cc8                                          -      -            
+            |
+            ---0x7420618a6cc8
+               |          
+                --1.04%--0x742061d26b12
+                          0x742061d45ada
+                          0x742061d45ada
+                          0x742061d45ada
+                          0x742061d45ada
+
+     0.00%  [.] 0x0000742061aef6b5                                          -      -            
+            |
+            ---0x742061aef6b5
+               pixman_fill
+
+     0.00%  [.] 0x0000742061b29819                                          -      -            
+            |
+            ---0x742061b29819
+               0x742061aef6b5
+               pixman_fill
+
+     0.00%  [.] 0x0000742061b2a7a3                                          -      -            
+            |
+            ---0x742061b2a7a3
+
+     0.00%  [.] 0x0000742061d26b12                                          -      -            
+            |
+            ---0x742061d26b12
+               0x742061d45ada
+               0x742061d45ada
+               0x742061d45ada
+               0x742061d45ada
+
+     0.00%  [.] 0x0000742061d2c4bb                                          -      -            
+            |
+            ---0x742061d2c4bb
+               gtk_container_propagate_draw
+               0x742061f79d7a
+
+     0.00%  [.] 0x0000742061d2cb85                                          -      -            
+            |
+            ---0x742061d2cb85
+
+     0.00%  [.] 0x0000742061d2cbd4                                          -      -            
+            |
+            ---0x742061d2cbd4
+
+     0.00%  [.] 0x0000742061d316ee                                          -      -            
+            |
+            ---0x742061d316ee
+               0x742061d2cb85
+
+     0.00%  [.] 0x0000742061d37541                                          -      -            
+            |
+            ---0x742061d37541
+               0x742061d2cbd4
+
+     0.00%  [.] 0x0000742061d41d5f                                          -      -            
+            |
+            ---0x742061d41d5f
+
+     0.00%  [.] 0x0000742061d45731                                          -      -            
+            |
+            ---0x742061d45731
+               0x742061d41d5f
+
+     0.00%  [.] 0x0000742061d45a5e                                          -      -            
+            |
+            ---0x742061d45a5e
+
+     0.00%  [.] 0x0000742061d45a81                                          -      -            
+            |
+            ---0x742061d45a81
+
+     0.00%  [.] 0x0000742061d45ada                                          -      -            
+            |
+            ---0x742061d45ada
+               0x742061d45ada
+               0x742061d45ada
+               |          
+                --1.42%--0x742061d45ada
+
+     0.00%  [.] 0x0000742061f79d7a                                          -      -            
+            |
+            ---0x742061f79d7a
+
+     0.00%  [.] 0x000074206234c60f                                          -      -            
+            |
+            ---0x74206234c60f
+
+     0.00%  [.] 0x00007420623538b2                                          -      -            
+            |
+            ---0x7420623538b2
+               pango_shape_item
+               0x74206236b5c7
+               |          
+                --2.11%--0x74206236a93b
+                          hb_shape_full
+                          |          
+                           --1.84%--hb_shape_plan_execute
+
+     0.00%  [.] 0x0000742062354dea                                          -      -            
+            |
+            ---0x742062354dea
+               0x7420623538b2
+               pango_shape_item
+               0x74206236b5c7
+
+     0.00%  [.] 0x0000742062356f64                                          -      -            
+            |
+            ---0x742062356f64
+
+     0.00%  [.] 0x000074206235739c                                          -      -            
+            |
+            ---0x74206235739c
+
+     0.00%  [.] 0x0000742062359ba0                                          -      -            
+            |
+            ---0x742062359ba0
+               pango_default_break
+
+     0.00%  [.] 0x000074206235b0ad                                          -      -            
+            |
+            ---0x74206235b0ad
+               |          
+                --1.06%--0x742062359ba0
+                          pango_default_break
+
+     0.00%  [.] 0x000074206236a93b                                          -      -            
+            |
+            ---0x74206236a93b
+               hb_shape_full
+               |          
+                --4.87%--hb_shape_plan_execute
+                          |          
+                           --2.76%--0x742060b4514e
+                                     |          
+                                      --2.11%--0x742060afefa2
+
+     0.00%  [.] 0x000074206236b5c7                                          -      -            
+            |
+            ---0x74206236b5c7
+               |          
+                --2.25%--0x74206236a93b
+                          hb_shape_full
+                          |          
+                           --1.98%--hb_shape_plan_execute
+
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

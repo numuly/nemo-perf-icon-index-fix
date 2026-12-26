@@ -1,0 +1,28 @@
+# Perf notes (Nemo 6.8.7, Linux Mint 27, x86_64)
+
+## Workload
+- Open a directory containing 10,000 (or 100,000) empty files in icon view.
+- `perf record -F 997 -p <nemo pid> ...` while triggering the open.
+- Before = stock `6.8.7+mint27` process. After = same source + this patch.
+
+## Before (10k, flat)
+- `g_list_index` (libglib) 4.78% self, #1.
+- Callgraph: `nemo_icon_container_accessible_icon_added_cb -> g_list_index` 28.29% cumulative;
+  `nemo_icon_view_container_finish_adding_new_icons` 36.08% cumulative.
+
+## After (10k / 100k, flat)
+- `g_list_index` absent from 10k top report; 0.00% in 100k report.
+
+## Patch rationale
+`NemoIconContainer` keeps icons in a GList (`details->icons`). During bulk add,
+`nemo_icon_view_container_finish_adding_new_icons()` emits `icon_added` per icon;
+the accessible callback computed the child index with `g_list_index()` (O(n) per icon,
+O(n^2) per batch). The patch builds a temporary `icon -> index+1` hash map once per
+bulk batch and uses O(1) lookup in the accessible add/remove callbacks. It falls back
+to `g_list_index()` when no batch map is active or an icon is missing, preserving
+behavior outside bulk loads.
+
+## Not measured / risk
+- No before/after 100k wall-clock median (5-run) yet; no cold/hot cache split.
+- Accessibility behavior (Orca/Accerciser, add/remove/reorder) not manually verified.
+- `nemo-desktop` must be restarted to load the new library.
