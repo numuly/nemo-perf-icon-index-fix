@@ -1,4 +1,4 @@
-# A/B results (NEMO_BENCHMARK_LOADING=1)
+# A/B results (NEMO_BENCHMARK_LOADING=1) — preliminary
 
 Date: 2026-12-26
 Machine: Linux Mint 27, Nemo 6.8.7+mint27, x86_64
@@ -31,18 +31,19 @@ Difference: within noise.
 | Original | 31.210s / 2118ms | 30.536s / 2349ms | 29.447s / 2303ms | 11.413s / 313ms | 11.949s / 309ms | 29.447s | 2118ms |
 | Patched  | 6.058s / 303ms | 6.010s / 310ms | 9.238s / 401ms | 6.037s / 342ms | 16.421s / 803ms | 6.058s | 342ms |
 
-## What is solid vs not
+## Current performance findings
 
-Solid:
-- Perf shows `g_list_index` went from 4.78% (10k before, flat) / 28.29% callchain hotspot to 0.00% (100k after). This confirms the O(n^2) lookup is removed.
-- Patched 100k first-render/load is consistently low in most runs (6.0–6.1s / ~310ms in 4/5 runs).
+The optimization removes repeated linear searches (`g_list_index`) from the icon accessibility notification path.
 
-Not solid:
-- Original 100k wall-clock is highly variable across batches (11s to 55s). The earlier 88% delta is **not a reliable claim**.
-- No cold/hot cache split, no CPU task-clock, no RSS, no 5-run median under controlled conditions.
-- Only empty files, local icon view. No thumbnails/list view/network/desktop.
+Profiling before the change identified this path as a significant CPU hotspot during large-directory loading (10k: 4.78% self / 28.29% callchain; callback: `nemo_icon_container_accessible_icon_added_cb -> g_list_index`). After the change, `g_list_index` no longer appeared in the 100k post-patch profile (0.00%).
 
-## Caveats
-- ATK behavior not manually verified (Orca/Accerciser).
-- Original/patched swapped by restoring backup / reinstalling build on /usr.
-- Benchmark did not isolate filesystem cache, GVfs metadata, or other desktop activity.
+Initial end-to-end measurements show a substantial difference in some runs, but repeated baseline measurements exhibited significant variance (original 100k ranged 11s–55s across batches). The benchmark environment is not yet sufficiently controlled.
+
+Therefore, the observed wall-clock differences are **preliminary** and are not presented as a confirmed performance improvement.
+
+## Further work
+- Control process/cache state during A/B testing (cold/hot split, same background activity).
+- Collect CPU time (`perf stat` task-clock/cycles/instructions) and RSS.
+- Confirm what `NEMO_BENCHMARK_LOADING` "load complete" / "first render" measure.
+- Complete accessibility regression testing with ATK/Orca/Accerciser.
+- Repeat controlled benchmarks before making quantitative performance claims.
