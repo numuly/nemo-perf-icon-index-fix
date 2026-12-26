@@ -39,6 +39,14 @@ Workload: local tmpfs/ext4 dir with N empty files (`f_0`..), icon view, no thumb
 | 4 | 4.350s / 330ms / 332528 kB | 2.826s / 312ms / 334592 kB |
 | 5 | 4.330s / 308ms / 334912 kB | 2.801s / 298ms / 334380 kB |
 
+## 100k wall-clock round 3 (extra confirmation, 3 alternating pairs)
+
+| Run | Original | Patched |
+| ---: | --- | --- |
+| 1 | 11.236s / 242ms / 557572 kB | 6.059s / 307ms / 558300 kB |
+| 2 | 11.867s / 245ms / 557328 kB | 6.029s / 301ms / 559236 kB |
+| 3 | 11.797s / 332ms / 557700 kB | 5.990s / 311ms / 559512 kB |
+
 ## 10k raw
 
 | Run | Original | Patched |
