@@ -35,3 +35,4 @@ was not the profiled hotspot.
 - Controlled 100k/50k wall-clock + perf stat evidence exists (see `AB-RESULTS.md`), but no cold/hot cache split and no non-empty-files/thumbnails/list-view/network workloads.
 - `nemo-desktop` must be restarted to load the new library.
 - Debug assertion (O(B)) checks batch-order/index invariant in `finish_adding_new_icons()` when assertions are enabled.
+- 100k debug run (temp instrumentation, not committed): batches observed (size/icons): 0/0, 0/0, 2700/2700, 3800/6500, 11500/18000, 16900/34900, 19800/54700, 19400/74100, 19300/93400, 6600/100000, 0/100000. 10k run with callback-side `g_assert_cmpint(index==g_list_index(...))` passed (batches 0,0,3600,3600,2800,0).
