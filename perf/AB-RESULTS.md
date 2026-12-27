@@ -11,7 +11,13 @@ Workload: local tmpfs dir with N empty files (`f_0`..), icon view, no thumbnails
 
 Timing definition (from `src/nemo-view.c`): `load_timer` starts at load begin; `first_render_elapsed` is recorded when the first batch of files is added for display; `Folder load time` is printed at `END_LOADING` (not "all background work finished").
 
-"Original" = stock 6.8.7+mint27 files restored from backup. "Patched" = this commit.
+"Original" = stock 6.8.7+mint27 files restored from backup. "Patched" = the
+earlier **full-index** prototype (O(N) map rebuilt per batch over all
+`details->icons`), NOT the final frozen batch-order Scheme A committed here.
+Scheme A (final patch) has compile + 100k sanity (`5.946s / 309ms` with the
+O(B) debug assertion enabled) and 10k/100k index-correctness checks, plus
+ATK A/B equivalence (`ACCESSIBILITY-TESTS.md`); its full multi-run A/B was not
+repeated after narrowing the map from full list to current batch.
 
 ## Summary (median of 5 runs each)
 

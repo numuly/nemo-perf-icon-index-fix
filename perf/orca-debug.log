@@ -1,0 +1,1305 @@
+INFO: Cleaning up these PIDs: []
+12:22:50.898069 - INFO: Preparing to launch.
+12:22:50.899716 - ORCA: Attempt to load orca-customizations from /home/mint/.local/share/orca/orca-customizations.py succeeded.
+12:22:50.910451 - INFO: About to launch Orca.
+12:22:50.912633 - ORCA: Accessibility enabled: true
+12:22:50.923360 - GSETTINGS REGISTRY: No dconf settings found; proceeding with migration.
+12:22:50.923555 - GSETTINGS REGISTRY: Migrating 'live-regions' settings to GSettings.
+12:22:50.923695 - GSETTINGS REGISTRY: Schema org.gnome.Orca.LiveRegions loaded
+12:22:50.923954 - GSETTINGS REGISTRY: Migrating 'sound' settings to GSettings.
+12:22:50.924024 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Sound loaded
+12:22:50.924179 - GSETTINGS REGISTRY: Migrating 'structural-navigation' settings to GSettings.
+12:22:50.924261 - GSETTINGS REGISTRY: Schema org.gnome.Orca.StructuralNavigation loaded
+12:22:50.924472 - GSETTINGS REGISTRY: Migrating 'say-all' settings to GSettings.
+12:22:50.924560 - GSETTINGS REGISTRY: Schema org.gnome.Orca.SayAll loaded
+12:22:50.924765 - GSETTINGS REGISTRY: Migrating 'caret-navigation' settings to GSettings.
+12:22:50.924869 - GSETTINGS REGISTRY: Schema org.gnome.Orca.CaretNavigation loaded
+12:22:50.925038 - GSETTINGS REGISTRY: Migrating 'table-navigation' settings to GSettings.
+12:22:50.925119 - GSETTINGS REGISTRY: Schema org.gnome.Orca.TableNavigation loaded
+12:22:50.925289 - GSETTINGS REGISTRY: Migrating 'document' settings to GSettings.
+12:22:50.925375 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Document loaded
+12:22:50.925650 - GSETTINGS REGISTRY: Migrating 'speech' settings to GSettings.
+12:22:50.925735 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Speech loaded
+12:22:50.925926 - GSETTINGS REGISTRY: Migrating 'voice' settings to GSettings.
+12:22:50.926015 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Voice loaded
+12:22:50.926192 - GSETTINGS REGISTRY: Migrating 'typing-echo' settings to GSettings.
+12:22:50.926277 - GSETTINGS REGISTRY: Schema org.gnome.Orca.TypingEcho loaded
+12:22:50.926445 - GSETTINGS REGISTRY: Migrating 'chat' settings to GSettings.
+12:22:50.926531 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Chat loaded
+12:22:50.926692 - GSETTINGS REGISTRY: Migrating 'flat-review' settings to GSettings.
+12:22:50.926776 - GSETTINGS REGISTRY: Schema org.gnome.Orca.FlatReview loaded
+12:22:50.926914 - GSETTINGS REGISTRY: Migrating 'mouse-review' settings to GSettings.
+12:22:50.926970 - GSETTINGS REGISTRY: Schema org.gnome.Orca.MouseReview loaded
+12:22:50.927100 - GSETTINGS REGISTRY: Migrating 'spellcheck' settings to GSettings.
+12:22:50.927172 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Spellcheck loaded
+12:22:50.927311 - GSETTINGS REGISTRY: Migrating 'system-information' settings to GSettings.
+12:22:50.927386 - GSETTINGS REGISTRY: Schema org.gnome.Orca.SystemInformation loaded
+12:22:50.927558 - GSETTINGS REGISTRY: Migrating 'text-attributes' settings to GSettings.
+12:22:50.927637 - GSETTINGS REGISTRY: Schema org.gnome.Orca.TextAttributes loaded
+12:22:50.927845 - GSETTINGS REGISTRY: Migrating 'braille' settings to GSettings.
+12:22:50.927928 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Braille loaded
+12:22:50.928076 - GSETTINGS REGISTRY: Migrating 'keybindings' settings to GSettings.
+12:22:50.928153 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Keybindings loaded
+12:22:50.928307 - GSETTINGS REGISTRY: Schema org.gnome.Orca.ProfileMetadata loaded
+12:22:50.932313 - ORCA: Loading User Settings
+12:22:50.932350 - EVENT MANAGER: Pause queueing: True. Clear queue: True. Loading user settings.
+12:22:50.932380 - INPUT EVENT MANAGER: Pause queueing: True. Loading user settings.
+12:22:50.932851 - DEFAULT: Setting up commands for None
+12:22:50.933984 - BRAILLE PRESENTER: Commands set up.
+12:22:50.934012 - NOTIFICATION PRESENTER: Commands set up.
+12:22:50.934024 - CLIPBOARD PRESENTER: Commands set up.
+12:22:50.934030 - COMMAND MANAGER: Setting up commands.
+12:22:50.934074 - SAY ALL PRESENTER: Commands set up.
+12:22:50.934087 - TYPING ECHO PRESENTER: Commands set up.
+12:22:50.934139 - SPEECH MANAGER: Commands set up.
+12:22:50.934257 - SPEECH PRESENTER: Commands set up.
+12:22:50.934320 - SLEEP MODE MANAGER: Commands set up.
+12:22:50.934363 - SYSTEM INFORMATION PRESENTER: Commands set up.
+12:22:50.934487 - OBJECT NAVIGATOR: Commands set up.
+12:22:50.934552 - GSETTINGS REGISTRY: Schema org.gnome.Orca.CaretNavigation loaded
+12:22:50.934704 - GSETTINGS SCHEMA HANDLE: caret-navigation/enabled not set [profile:default]
+12:22:50.934723 - GSETTINGS REGISTRY: caret-navigation/enabled using default value = True
+12:22:50.934854 - CARET NAVIGATOR: Commands set up. Suspended: False
+12:22:50.935495 - STRUCTURAL NAVIGATOR: Commands set up. Suspended: False
+12:22:50.935537 - TABLE NAVIGATOR: Commands set up.
+12:22:50.935553 - DOCUMENT PRESENTER: Commands set up.
+12:22:50.935590 - LIVE REGION PRESENTER: Commands set up.
+12:22:50.935603 - LEARN MODE PRESENTER: Commands set up.
+12:22:50.935613 - MOUSE REVIEW: Commands set up.
+12:22:50.935623 - ACTION PRESENTER: Commands set up.
+12:22:50.935904 - FLAT REVIEW PRESENTER: Commands set up.
+12:22:50.935945 - FLAT REVIEW FINDER: Commands set up.
+12:22:50.936014 - WHERE AM I PRESENTER: Commands set up.
+12:22:50.936028 - DEBUGGING TOOLS MANAGER: Commands set up.
+12:22:50.936043 - CHAT PRESENTER: Commands set up.
+12:22:50.936055 - PROFILE MANAGER: Commands set up.
+12:22:50.936070 - BRAILLE: Setting up key ranges.
+12:22:50.936106 - BRAILLE: Initializing. Callback: None
+12:22:50.936136 - BRAILLE: WINDOWPATH= None
+12:22:50.936159 - BRAILLE: XDG_VTNR= None
+12:22:50.936194 - BRAILLE: Attempting connection with BrlAPI.
+12:22:50.936350 - BRAILLE: Not setting up key ranges: BrlAPI not running.
+12:22:50.936370 - DEFAULT: Commands set up: 219 keyboard commands
+12:22:50.936382 - SCRIPT: default (module=orca.scripts.default) initialized
+12:22:50.936408 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Keybindings loaded
+12:22:50.936456 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:50.936466 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:50.936472 - COMMAND MANAGER: Setting keyboard layout is_desktop to True.
+12:22:50.936567 - BRAILLE: BrlAPI Connection is unavailable (ConnectionError): couldn't connect to b':0' with key b'keyfile:/etc/brlapi.key+polkit': connect: No such file or directory
+                  (brlerrno 11, libcerrno 2, gaierrno 0)
+                  Is BRLTTY really running?
+12:22:50.936623 - GSETTINGS SCHEMA HANDLE: keybindings/entries no dict values set
+12:22:50.936633 - GSETTINGS REGISTRY: keybindings/entries using default value = {}
+12:22:50.936639 - COMMAND MANAGER: No user overrides to apply
+12:22:50.936645 - COMMAND MANAGER: Device not ready, skipping grab updates.
+12:22:50.936650 - COMMAND MANAGER: Keyboard layout set to desktop.
+12:22:50.936657 - PRESENTATION MANAGER: Starting presenters
+12:22:50.936712 - SPEECH MANAGER: start_speech. Script: None Event: None notify_user: False
+12:22:50.936719 - SPEECH MANAGER: Initializing server
+12:22:50.936757 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Speech loaded
+12:22:50.936795 - GSETTINGS SCHEMA HANDLE: speech/speech-server-factory not set [profile:default]
+12:22:50.936806 - GSETTINGS REGISTRY: speech/speech-server-factory using default value = 'speechdispatcherfactory'
+12:22:51.260549 - SPEECH MANAGER: Using speech server factory: speechdispatcherfactory
+12:22:51.260647 - GSETTINGS SCHEMA HANDLE: speech/synthesizer not set [profile:default]
+12:22:51.260687 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Voice loaded
+12:22:51.260742 - GSETTINGS SCHEMA HANDLE: voice/established not set [profile:default]
+12:22:51.260765 - GSETTINGS SCHEMA HANDLE: voice/rate not set [profile:default]
+12:22:51.260788 - GSETTINGS SCHEMA HANDLE: voice/pitch not set [profile:default]
+12:22:51.260809 - GSETTINGS SCHEMA HANDLE: voice/volume not set [profile:default]
+12:22:51.260830 - GSETTINGS SCHEMA HANDLE: voice/family-name not set [profile:default]
+12:22:51.260845 - GSETTINGS SCHEMA HANDLE: voice/family-lang not set [profile:default]
+12:22:51.260859 - GSETTINGS SCHEMA HANDLE: voice/family-dialect not set [profile:default]
+12:22:51.260872 - GSETTINGS SCHEMA HANDLE: voice/family-gender not set [profile:default]
+12:22:51.260893 - GSETTINGS SCHEMA HANDLE: voice/family-variant not set [profile:default]
+12:22:51.260919 - GSETTINGS SCHEMA HANDLE: speech/punctuation-level not set [profile:default]
+12:22:51.260927 - GSETTINGS REGISTRY: speech/punctuation-level using default value = 'most'
+12:22:51.260987 - GSETTINGS SCHEMA HANDLE: speech/capitalization-style not set [profile:default]
+12:22:51.260994 - GSETTINGS REGISTRY: speech/capitalization-style using default value = 'none'
+12:22:51.261037 - SPEECH MANAGER: Server initialized
+12:22:51.261064 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Braille loaded
+12:22:51.261094 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [profile:default]
+12:22:51.261102 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:51.261137 - BRAILLE: Initializing. Callback: input_event_manager.InputEventManager.process_braille_event
+12:22:51.261145 - BRAILLE: BrlAPI connection already in progress.
+12:22:51.261163 - GSETTINGS SCHEMA HANDLE: braille/contracted-braille not set [profile:default]
+12:22:51.261170 - GSETTINGS REGISTRY: braille/contracted-braille using default value = False
+12:22:51.261184 - GSETTINGS SCHEMA HANDLE: braille/contraction-table not set [profile:default]
+12:22:51.261190 - GSETTINGS REGISTRY: braille/contraction-table using default value = ''
+12:22:51.261204 - GSETTINGS SCHEMA HANDLE: braille/computer-braille-at-cursor not set [profile:default]
+12:22:51.261210 - GSETTINGS REGISTRY: braille/computer-braille-at-cursor using default value = True
+12:22:51.261222 - GSETTINGS SCHEMA HANDLE: braille/end-of-line-indicator not set [profile:default]
+12:22:51.261228 - GSETTINGS REGISTRY: braille/end-of-line-indicator using default value = True
+12:22:51.261239 - GSETTINGS SCHEMA HANDLE: braille/word-wrap not set [profile:default]
+12:22:51.261246 - GSETTINGS REGISTRY: braille/word-wrap using default value = False
+12:22:51.261260 - GSETTINGS SCHEMA HANDLE: braille/selector-indicator not set [profile:default]
+12:22:51.261266 - GSETTINGS REGISTRY: braille/selector-indicator using default value = 'dots78'
+12:22:51.261276 - BRAILLE PRESENTER: Getting selector indicator: 192.
+12:22:51.261289 - GSETTINGS SCHEMA HANDLE: braille/link-indicator not set [profile:default]
+12:22:51.261295 - GSETTINGS REGISTRY: braille/link-indicator using default value = 'dots78'
+12:22:51.261302 - BRAILLE PRESENTER: Getting link indicator: 192.
+12:22:51.261315 - GSETTINGS SCHEMA HANDLE: braille/text-attributes-indicator not set [profile:default]
+12:22:51.261320 - GSETTINGS REGISTRY: braille/text-attributes-indicator using default value = 'none'
+12:22:51.261326 - BRAILLE PRESENTER: Getting text attributes indicator: 0.
+12:22:51.261343 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Sound loaded
+12:22:51.261367 - GSETTINGS SCHEMA HANDLE: sound/enabled not set [profile:default]
+12:22:51.261375 - GSETTINGS REGISTRY: sound/enabled using default value = True
+12:22:51.376249 - GSETTINGS REGISTRY: Schema org.gnome.Orca.MouseReview loaded
+12:22:51.376380 - GSETTINGS SCHEMA HANDLE: mouse-review/enabled not set [profile:default]
+12:22:51.376395 - GSETTINGS REGISTRY: mouse-review/enabled using default value = False
+12:22:51.376412 - ORCA MODIFIER MANAGER: Refreshing Orca modifiers: Loading user settings.
+12:22:51.376443 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.376452 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.376471 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.376480 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.376505 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.376514 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.376532 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.376542 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.376653 - INPUT EVENT MANAGER: No device to add grab for Insert
+12:22:51.376691 - INPUT EVENT MANAGER: No device to add grab for KP_Insert
+12:22:51.376714 - ORCA MODIFIER MANAGER: No stored xmodmap found
+12:22:51.379741 - ORCA MODIFIER MANAGER: Creating Orca xmodmap
+12:22:51.379807 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.379817 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.379831 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.379842 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.379866 - EVENT MANAGER: Pause queueing: False. Clear queue: False. User settings loaded.
+12:22:51.379877 - INPUT EVENT MANAGER: Pause queueing: False. User settings loaded.
+12:22:51.379884 - ORCA: User Settings Loaded
+12:22:51.379922 - DEBUGGING TOOLS MANAGER: Orca version 50.3, AT-SPI2 version: 2.60.4, Session: tty
+12:22:51.448105 - DEBUGGING TOOLS MANAGER: Desktop has 22 app(s):
+12:22:51.453714 -   1. pid: 1695       cinnamon                  /usr/bin/cinnamon --replace 
+12:22:51.460069 -   2. pid: 1804       csd-keyboard              /usr/bin/csd-keyboard 
+12:22:51.469027 -   3. pid: 1957       xapp-sn-watcher           /usr/lib/x86_64-linux-gnu/xapps/xapp-sn-watcher 
+12:22:51.478105 -   4. pid: 1831       csd-housekeeping          /usr/bin/csd-housekeeping 
+12:22:51.488577 -   5. pid: 1811       csd-color                 /usr/bin/csd-color 
+12:22:51.498675 -   6. pid: 1820       csd-wacom                 /usr/bin/csd-wacom 
+12:22:51.507386 -   7. pid: 1828       csd-clipboard             /usr/bin/csd-clipboard 
+12:22:51.514298 -   8. pid: 1819       csd-xsettings             /usr/bin/csd-xsettings 
+12:22:51.519840 -   9. pid: 1794       csd-media-keys            /usr/bin/csd-media-keys 
+12:22:51.527640 -  10. pid: 1801       csd-power                 /usr/bin/csd-power 
+12:22:51.540372 -  11. pid: 1793       cinnamon-background-daemon /usr/libexec/cinnamon/cinnamon-background-daemon 
+12:22:51.552554 -  12. pid: 2385       xdg-desktop-portal-xapp   /usr/libexec/xdg-desktop-portal-xapp 
+12:22:51.565486 -  13. pid: 2245       org.x.clockenstein.Calendar clockenstein-notification-agent                         
+12:22:51.577965 -  14. pid: 2411       xdg-desktop-portal-gtk    /usr/libexec/xdg-desktop-portal-gtk 
+12:22:51.590854 -  15. pid: 2227       nemo-desktop              /usr/bin/nemo-desktop 
+12:22:51.603665 -  16. pid: 2244       blueman-applet            /usr/bin/python3 /usr/bin/blueman-applet 
+12:22:51.616794 -  17. pid: 2468       blueman-tray              /usr/bin/python3 /usr/bin/blueman-tray 
+12:22:51.629937 -  18. pid: 4730       mintupdate                mintUpdate                                                   
+12:22:51.643320 -  19. pid: 6203       tray.py                   mintreport-tray                                        
+12:22:51.656169 -  20. pid: 2284       Unnamed                   ghostty --gtk-single-instance=true --initial-window=false 
+12:22:51.666191 -  21. pid: 25065      nemo                      /usr/bin/nemo /tmp/opencode/a11y-1k 
+12:22:51.677624 -  22. pid: 26805      accerciser                /usr/bin/python3 /usr/bin/accerciser 
+12:22:51.677767 - ORCA: Running under systemd: False
+12:22:51.678039 - ORCA: Connected to a11y applications gsetting: True
+12:22:51.678086 - REMOTE CONTROLLER: Attempting to start D-Bus service.
+12:22:51.678326 - REMOTE CONTROLLER: SessionMessageBus acquired: :1.203
+12:22:51.682277 - REMOTE CONTROLLER: Service started name=org.gnome.Orca.Service path=/org/gnome/Orca/Service.
+12:22:51.682358 - REMOTE CONTROLLER: Processing 25 pending module registrations.
+12:22:51.682385 - REMOTE CONTROLLER: Processing pending registration for LiveRegionPresenter.
+12:22:51.682664 - REMOTE CONTROLLER: Processing pending registration for SoundPresenter.
+12:22:51.683009 - DBUS SERVICE: OrcaModuleDBusInterface for SoundPresenter initialized with 0 command(s), 0 parameterized command(s), 5 getter(s), 5 setter(s).
+12:22:51.683685 - DBUS SERVICE: Successfully published SoundPresenter at /org/gnome/Orca/Service/SoundPresenter.
+12:22:51.683723 - REMOTE CONTROLLER: Successfully registered 10 commands/getters/setters for module SoundPresenter.
+12:22:51.683749 - REMOTE CONTROLLER: Processing pending registration for StructuralNavigator.
+12:22:51.684770 - DBUS SERVICE: OrcaModuleDBusInterface for StructuralNavigator initialized with 85 command(s), 0 parameterized command(s), 4 getter(s), 4 setter(s).
+12:22:51.685364 - DBUS SERVICE: Successfully published StructuralNavigator at /org/gnome/Orca/Service/StructuralNavigator.
+12:22:51.685402 - REMOTE CONTROLLER: Successfully registered 93 commands/getters/setters for module StructuralNavigator.
+12:22:51.685422 - REMOTE CONTROLLER: Processing pending registration for SayAllPresenter.
+12:22:51.685847 - DBUS SERVICE: OrcaModuleDBusInterface for SayAllPresenter initialized with 3 command(s), 0 parameterized command(s), 10 getter(s), 10 setter(s).
+12:22:51.686382 - DBUS SERVICE: Successfully published SayAllPresenter at /org/gnome/Orca/Service/SayAllPresenter.
+12:22:51.686412 - REMOTE CONTROLLER: Successfully registered 23 commands/getters/setters for module SayAllPresenter.
+12:22:51.686430 - REMOTE CONTROLLER: Processing pending registration for CaretNavigator.
+12:22:51.686763 - DBUS SERVICE: OrcaModuleDBusInterface for CaretNavigator initialized with 12 command(s), 0 parameterized command(s), 3 getter(s), 3 setter(s).
+12:22:51.687294 - DBUS SERVICE: Successfully published CaretNavigator at /org/gnome/Orca/Service/CaretNavigator.
+12:22:51.687323 - REMOTE CONTROLLER: Successfully registered 18 commands/getters/setters for module CaretNavigator.
+12:22:51.687343 - REMOTE CONTROLLER: Processing pending registration for TableNavigator.
+12:22:51.687599 - DBUS SERVICE: OrcaModuleDBusInterface for TableNavigator initialized with 15 command(s), 0 parameterized command(s), 2 getter(s), 2 setter(s).
+12:22:51.688094 - DBUS SERVICE: Successfully published TableNavigator at /org/gnome/Orca/Service/TableNavigator.
+12:22:51.688127 - REMOTE CONTROLLER: Successfully registered 19 commands/getters/setters for module TableNavigator.
+12:22:51.688144 - REMOTE CONTROLLER: Processing pending registration for DocumentPresenter.
+12:22:51.688563 - DBUS SERVICE: OrcaModuleDBusInterface for DocumentPresenter initialized with 3 command(s), 0 parameterized command(s), 10 getter(s), 7 setter(s).
+12:22:51.689050 - DBUS SERVICE: Successfully published DocumentPresenter at /org/gnome/Orca/Service/DocumentPresenter.
+12:22:51.689080 - REMOTE CONTROLLER: Successfully registered 20 commands/getters/setters for module DocumentPresenter.
+12:22:51.689102 - REMOTE CONTROLLER: Processing pending registration for SpeechPresenter.
+12:22:51.690058 - DBUS SERVICE: OrcaModuleDBusInterface for SpeechPresenter initialized with 5 command(s), 0 parameterized command(s), 33 getter(s), 33 setter(s).
+12:22:51.690555 - DBUS SERVICE: Successfully published SpeechPresenter at /org/gnome/Orca/Service/SpeechPresenter.
+12:22:51.690583 - REMOTE CONTROLLER: Successfully registered 71 commands/getters/setters for module SpeechPresenter.
+12:22:51.690604 - REMOTE CONTROLLER: Processing pending registration for SpeechManager.
+12:22:51.691335 - DBUS SERVICE: OrcaModuleDBusInterface for SpeechManager initialized with 14 command(s), 1 parameterized command(s), 18 getter(s), 15 setter(s).
+12:22:51.691707 - DBUS SERVICE: Successfully published SpeechManager at /org/gnome/Orca/Service/SpeechManager.
+12:22:51.691729 - REMOTE CONTROLLER: Successfully registered 48 commands/getters/setters for module SpeechManager.
+12:22:51.691742 - REMOTE CONTROLLER: Processing pending registration for TypingEchoPresenter.
+12:22:51.692062 - DBUS SERVICE: OrcaModuleDBusInterface for TypingEchoPresenter initialized with 1 command(s), 0 parameterized command(s), 14 getter(s), 14 setter(s).
+12:22:51.692404 - DBUS SERVICE: Successfully published TypingEchoPresenter at /org/gnome/Orca/Service/TypingEchoPresenter.
+12:22:51.692424 - REMOTE CONTROLLER: Successfully registered 29 commands/getters/setters for module TypingEchoPresenter.
+12:22:51.692439 - REMOTE CONTROLLER: Processing pending registration for SleepModeManager.
+12:22:51.692523 - DBUS SERVICE: OrcaModuleDBusInterface for SleepModeManager initialized with 1 command(s), 0 parameterized command(s), 0 getter(s), 0 setter(s).
+12:22:51.692854 - DBUS SERVICE: Successfully published SleepModeManager at /org/gnome/Orca/Service/SleepModeManager.
+12:22:51.692875 - REMOTE CONTROLLER: Successfully registered 1 commands/getters/setters for module SleepModeManager.
+12:22:51.692888 - REMOTE CONTROLLER: Processing pending registration for ActionPresenter.
+12:22:51.692976 - DBUS SERVICE: OrcaModuleDBusInterface for ActionPresenter initialized with 1 command(s), 0 parameterized command(s), 0 getter(s), 0 setter(s).
+12:22:51.693306 - DBUS SERVICE: Successfully published ActionPresenter at /org/gnome/Orca/Service/ActionPresenter.
+12:22:51.693325 - REMOTE CONTROLLER: Successfully registered 1 commands/getters/setters for module ActionPresenter.
+12:22:51.693339 - REMOTE CONTROLLER: Processing pending registration for ChatPresenter.
+12:22:51.693528 - DBUS SERVICE: OrcaModuleDBusInterface for ChatPresenter initialized with 5 command(s), 0 parameterized command(s), 5 getter(s), 5 setter(s).
+12:22:51.693819 - DBUS SERVICE: Successfully published ChatPresenter at /org/gnome/Orca/Service/ChatPresenter.
+12:22:51.693834 - REMOTE CONTROLLER: Successfully registered 15 commands/getters/setters for module ChatPresenter.
+12:22:51.693844 - REMOTE CONTROLLER: Processing pending registration for ClipboardPresenter.
+12:22:51.693925 - DBUS SERVICE: OrcaModuleDBusInterface for ClipboardPresenter initialized with 1 command(s), 0 parameterized command(s), 0 getter(s), 0 setter(s).
+12:22:51.694161 - DBUS SERVICE: Successfully published ClipboardPresenter at /org/gnome/Orca/Service/ClipboardPresenter.
+12:22:51.694176 - REMOTE CONTROLLER: Successfully registered 1 commands/getters/setters for module ClipboardPresenter.
+12:22:51.694185 - REMOTE CONTROLLER: Processing pending registration for FlatReviewPresenter.
+12:22:51.694401 - DBUS SERVICE: OrcaModuleDBusInterface for FlatReviewPresenter initialized with 33 command(s), 0 parameterized command(s), 1 getter(s), 1 setter(s).
+12:22:51.694650 - DBUS SERVICE: Successfully published FlatReviewPresenter at /org/gnome/Orca/Service/FlatReviewPresenter.
+12:22:51.694665 - REMOTE CONTROLLER: Successfully registered 35 commands/getters/setters for module FlatReviewPresenter.
+12:22:51.694675 - REMOTE CONTROLLER: Processing pending registration for MouseReviewer.
+12:22:51.694812 - DBUS SERVICE: OrcaModuleDBusInterface for MouseReviewer initialized with 1 command(s), 0 parameterized command(s), 2 getter(s), 2 setter(s).
+12:22:51.695068 - DBUS SERVICE: Successfully published MouseReviewer at /org/gnome/Orca/Service/MouseReviewer.
+12:22:51.695083 - REMOTE CONTROLLER: Successfully registered 5 commands/getters/setters for module MouseReviewer.
+12:22:51.695092 - REMOTE CONTROLLER: Processing pending registration for NotificationPresenter.
+12:22:51.695173 - DBUS SERVICE: OrcaModuleDBusInterface for NotificationPresenter initialized with 4 command(s), 0 parameterized command(s), 0 getter(s), 0 setter(s).
+12:22:51.695409 - DBUS SERVICE: Successfully published NotificationPresenter at /org/gnome/Orca/Service/NotificationPresenter.
+12:22:51.695423 - REMOTE CONTROLLER: Successfully registered 4 commands/getters/setters for module NotificationPresenter.
+12:22:51.695433 - REMOTE CONTROLLER: Processing pending registration for ObjectNavigator.
+12:22:51.695520 - DBUS SERVICE: OrcaModuleDBusInterface for ObjectNavigator initialized with 6 command(s), 0 parameterized command(s), 0 getter(s), 0 setter(s).
+12:22:51.695751 - DBUS SERVICE: Successfully published ObjectNavigator at /org/gnome/Orca/Service/ObjectNavigator.
+12:22:51.695765 - REMOTE CONTROLLER: Successfully registered 6 commands/getters/setters for module ObjectNavigator.
+12:22:51.695774 - REMOTE CONTROLLER: Processing pending registration for ProfileManager.
+12:22:51.695890 - DBUS SERVICE: OrcaModuleDBusInterface for ProfileManager initialized with 2 command(s), 0 parameterized command(s), 3 getter(s), 2 setter(s).
+12:22:51.696135 - DBUS SERVICE: Successfully published ProfileManager at /org/gnome/Orca/Service/ProfileManager.
+12:22:51.696151 - REMOTE CONTROLLER: Successfully registered 7 commands/getters/setters for module ProfileManager.
+12:22:51.696161 - REMOTE CONTROLLER: Processing pending registration for SpellCheckPresenter.
+12:22:51.696316 - DBUS SERVICE: OrcaModuleDBusInterface for SpellCheckPresenter initialized with 0 command(s), 0 parameterized command(s), 3 getter(s), 3 setter(s).
+12:22:51.696566 - DBUS SERVICE: Successfully published SpellCheckPresenter at /org/gnome/Orca/Service/SpellCheckPresenter.
+12:22:51.696579 - REMOTE CONTROLLER: Successfully registered 6 commands/getters/setters for module SpellCheckPresenter.
+12:22:51.696590 - REMOTE CONTROLLER: Processing pending registration for SystemInformationPresenter.
+12:22:51.696709 - DBUS SERVICE: OrcaModuleDBusInterface for SystemInformationPresenter initialized with 4 command(s), 0 parameterized command(s), 4 getter(s), 2 setter(s).
+12:22:51.696953 - DBUS SERVICE: Successfully published SystemInformationPresenter at /org/gnome/Orca/Service/SystemInformationPresenter.
+12:22:51.696968 - REMOTE CONTROLLER: Successfully registered 10 commands/getters/setters for module SystemInformationPresenter.
+12:22:51.696977 - REMOTE CONTROLLER: Processing pending registration for TextAttributeManager.
+12:22:51.697038 - DBUS SERVICE: OrcaModuleDBusInterface for TextAttributeManager initialized with 0 command(s), 0 parameterized command(s), 2 getter(s), 2 setter(s).
+12:22:51.697198 - DBUS SERVICE: Successfully published TextAttributeManager at /org/gnome/Orca/Service/TextAttributeManager.
+12:22:51.697207 - REMOTE CONTROLLER: Successfully registered 4 commands/getters/setters for module TextAttributeManager.
+12:22:51.697213 - REMOTE CONTROLLER: Processing pending registration for WhereAmIPresenter.
+12:22:51.697289 - DBUS SERVICE: OrcaModuleDBusInterface for WhereAmIPresenter initialized with 11 command(s), 0 parameterized command(s), 0 getter(s), 0 setter(s).
+12:22:51.697445 - DBUS SERVICE: Successfully published WhereAmIPresenter at /org/gnome/Orca/Service/WhereAmIPresenter.
+12:22:51.697455 - REMOTE CONTROLLER: Successfully registered 11 commands/getters/setters for module WhereAmIPresenter.
+12:22:51.697462 - REMOTE CONTROLLER: Processing pending registration for BraillePresenter.
+12:22:51.697773 - DBUS SERVICE: OrcaModuleDBusInterface for BraillePresenter initialized with 1 command(s), 0 parameterized command(s), 26 getter(s), 25 setter(s).
+12:22:51.697968 - DBUS SERVICE: Successfully published BraillePresenter at /org/gnome/Orca/Service/BraillePresenter.
+12:22:51.697979 - REMOTE CONTROLLER: Successfully registered 52 commands/getters/setters for module BraillePresenter.
+12:22:51.697985 - REMOTE CONTROLLER: Processing pending registration for CommandManager.
+12:22:51.698114 - DBUS SERVICE: OrcaModuleDBusInterface for CommandManager initialized with 1 command(s), 0 parameterized command(s), 3 getter(s), 3 setter(s).
+12:22:51.698283 - DBUS SERVICE: Successfully published CommandManager at /org/gnome/Orca/Service/CommandManager.
+12:22:51.698293 - REMOTE CONTROLLER: Successfully registered 7 commands/getters/setters for module CommandManager.
+12:22:51.698336 - REMOTE CONTROLLER: Registration complete. Summary: 24 modules, 210 module commands, 148 module getters, 138 module setters, 6 system commands. Total handlers: 502.
+12:22:51.698411 - GSETTINGS SCHEMA HANDLE: speech/enable not set [profile:default]
+12:22:51.698421 - GSETTINGS REGISTRY: speech/enable using default value = True
+12:22:51.698459 - GSETTINGS SCHEMA HANDLE: speech/messages-are-detailed not set [profile:default]
+12:22:51.698467 - GSETTINGS REGISTRY: speech/messages-are-detailed using default value = True
+12:22:51.698484 - GSETTINGS SCHEMA HANDLE: speech/only-speak-displayed-text not set [profile:default]
+12:22:51.698490 - GSETTINGS REGISTRY: speech/only-speak-displayed-text using default value = False
+12:22:51.698539 - GSETTINGS SCHEMA HANDLE: voice/established not set [profile:default]
+12:22:51.698561 - GSETTINGS SCHEMA HANDLE: voice/rate not set [profile:default]
+12:22:51.698578 - GSETTINGS SCHEMA HANDLE: voice/pitch not set [profile:default]
+12:22:51.698593 - GSETTINGS SCHEMA HANDLE: voice/volume not set [profile:default]
+12:22:51.698613 - GSETTINGS SCHEMA HANDLE: voice/family-name not set [profile:default]
+12:22:51.698627 - GSETTINGS SCHEMA HANDLE: voice/family-lang not set [profile:default]
+12:22:51.698647 - GSETTINGS SCHEMA HANDLE: voice/family-dialect not set [profile:default]
+12:22:51.698666 - GSETTINGS SCHEMA HANDLE: voice/family-gender not set [profile:default]
+12:22:51.698687 - GSETTINGS SCHEMA HANDLE: voice/family-variant not set [profile:default]
+12:22:51.698845 - GSETTINGS SCHEMA HANDLE: speech/punctuation-level not set [profile:default]
+12:22:51.698858 - GSETTINGS REGISTRY: speech/punctuation-level using default value = 'most'
+12:22:51.699029 - SPEECH PRESENTER: Adjusting 'Screen reader on.' from None start_offset: None
+12:22:51.699058 - GSETTINGS SCHEMA HANDLE: speech/repeated-character-limit not set [profile:default]
+12:22:51.699066 - GSETTINGS REGISTRY: speech/repeated-character-limit using default value = 4
+12:22:51.699236 - GSETTINGS SCHEMA HANDLE: speech/use-pronunciation-dictionary not set [profile:default]
+12:22:51.699248 - GSETTINGS REGISTRY: speech/use-pronunciation-dictionary using default value = True
+12:22:51.699321 - GSETTINGS REGISTRY: Schema org.gnome.Orca.Pronunciations loaded
+12:22:51.699364 - GSETTINGS SCHEMA HANDLE: pronunciations/entries no dict values set
+12:22:51.699375 - GSETTINGS REGISTRY: pronunciations/entries using default value = {}
+12:22:51.699389 - SPEECH PRESENTER: Adjusted text: 'Screen reader on.'
+12:22:51.699402 - SPEECH: Speak 'Screen reader on.' acss: {'established': False}
+12:22:51.699413 - SPEECH OUTPUT: 'Screen reader on.' {'established': False}
+12:22:51.699423 - SPEECH DISPATCHER: Speaking 'Screen reader on.' as string
+12:22:51.699773 - SPEECH DISPATCHER: Speaking '<speak><mark name="0:6"/>Screen <mark name="7:13"/>reader <mark name="14:17"/>on.</speak>' 
+                  ORCA rate 50.0, pitch 5.0, volume 10.0, language zh, punctuation: SOME
+                  SD rate 2, pitch 10, volume 100, language zh-cn
+12:22:51.700175 - SPEECH MANAGER: Speech server is <orca.speechdispatcherfactory.SpeechServer object at 0x7a2e98105a90>
+12:22:51.700224 - GSETTINGS SCHEMA HANDLE: speech/capitalization-style not set [profile:default]
+12:22:51.700234 - GSETTINGS REGISTRY: speech/capitalization-style using default value = 'none'
+12:22:51.700454 - SPEECH MANAGER: Speech server is <orca.speechdispatcherfactory.SpeechServer object at 0x7a2e98105a90>
+12:22:51.700507 - GSETTINGS SCHEMA HANDLE: speech/punctuation-level not set [profile:default]
+12:22:51.700519 - GSETTINGS REGISTRY: speech/punctuation-level using default value = 'most'
+12:22:51.700588 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [profile:default]
+12:22:51.700598 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:51.700613 - GSETTINGS SCHEMA HANDLE: braille/flash-messages not set [profile:default]
+12:22:51.700619 - GSETTINGS REGISTRY: braille/flash-messages using default value = True
+12:22:51.700632 - GSETTINGS SCHEMA HANDLE: braille/flash-messages-detailed not set [profile:default]
+12:22:51.700639 - GSETTINGS REGISTRY: braille/flash-messages-detailed using default value = True
+12:22:51.700654 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [profile:default]
+12:22:51.700660 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:51.700673 - GSETTINGS SCHEMA HANDLE: braille/flash-messages-persistent not set [profile:default]
+12:22:51.700679 - GSETTINGS REGISTRY: braille/flash-messages-persistent using default value = False
+12:22:51.700692 - GSETTINGS SCHEMA HANDLE: braille/flash-message-duration not set [profile:default]
+12:22:51.700698 - GSETTINGS REGISTRY: braille/flash-message-duration using default value = 5000
+12:22:51.700711 - BRAILLE: Display message: 'Screen reader on.' (flash_time: 5000)
+12:22:51.700720 - BRAILLE: Initializing flash: Source ID: 0
+12:22:51.700757 - BRAILLE: Not contracting 'Screen reader on.' because contracted braille is not enabled.
+12:22:51.700897 - BRAILLE: Refresh. Pan: True target: 0
+12:22:51.700928 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [profile:default]
+12:22:51.700936 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:51.700973 - BRAILLE: Last text object: None (Caret: 0, Line: 0, Cell: 0)
+12:22:51.701017 - BRAILLE: Current text object: None (Caret: 0, Line: 0). On same line: False
+12:22:51.701029 - BRAILLE: Line 0: 'Screen reader on.' focusOffset: 0 [[0, 17]]
+12:22:51.701039 - BRAILLE: Current range: (0, 32). Target cell: 0
+12:22:51.701048 - BRAILLE LINE:  'Screen reader on.'
+12:22:51.701053 -      VISIBLE:  'Screen reader on.', cursor=0
+12:22:51.701078 - BRAILLE: Enabling braille. BrlAPI running: False
+12:22:51.701084 - BRAILLE: Need to initialize first.
+12:22:51.701111 - BRAILLE: Initializing. Callback: input_event_manager.InputEventManager.process_braille_event
+12:22:51.701118 - BRAILLE: BrlAPI connection already in progress.
+12:22:51.701142 - EVENT MANAGER: Activating <unknown>.<module>:373 > orca._activate_services:248 > event_manager.activate:85
+12:22:51.706373 - INPUT EVENT MANAGER: Starting key watcher.
+12:22:51.706475 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.706491 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.706513 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.706523 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.706831 - INPUT EVENT MANAGER: Grab id for Insert: 0
+12:22:51.706922 - INPUT EVENT MANAGER: Grab id for KP_Insert: 1
+12:22:51.706936 - EVENT MANAGER: Activated
+12:22:51.706950 - SCRIPT MANAGER: Activating <unknown>.<module>:373 > orca._activate_services:249 > script_manager.activate:56
+12:22:51.707433 - EVENT MANAGER: Registering listeners for: default (module=orca.scripts.default)
+12:22:51.707450 - EVENT MANAGER: registering listener for: document:attributes-changed
+12:22:51.708314 - EVENT MANAGER: registering listener for: document:load-complete
+12:22:51.708920 - EVENT MANAGER: registering listener for: document:load-stopped
+12:22:51.709569 - EVENT MANAGER: registering listener for: document:page-changed
+12:22:51.710166 - EVENT MANAGER: registering listener for: document:reload
+12:22:51.710773 - EVENT MANAGER: registering listener for: mouse:button
+12:22:51.711365 - EVENT MANAGER: registering listener for: object:active-descendant-changed
+12:22:51.712032 - EVENT MANAGER: registering listener for: object:announcement
+12:22:51.712544 - EVENT MANAGER: registering listener for: object:attributes-changed
+12:22:51.713093 - EVENT MANAGER: registering listener for: object:children-changed:add
+12:22:51.713659 - EVENT MANAGER: registering listener for: object:children-changed:remove
+12:22:51.714199 - EVENT MANAGER: registering listener for: object:column-reordered
+12:22:51.714702 - EVENT MANAGER: registering listener for: object:property-change:accessible-description
+12:22:51.715223 - EVENT MANAGER: registering listener for: object:property-change:accessible-name
+12:22:51.715673 - EVENT MANAGER: registering listener for: object:property-change:accessible-value
+12:22:51.716220 - EVENT MANAGER: registering listener for: object:row-reordered
+12:22:51.716680 - EVENT MANAGER: registering listener for: object:selection-changed
+12:22:51.717097 - EVENT MANAGER: registering listener for: object:state-changed:active
+12:22:51.717564 - EVENT MANAGER: registering listener for: object:state-changed:busy
+12:22:51.718016 - EVENT MANAGER: registering listener for: object:state-changed:checked
+12:22:51.718604 - EVENT MANAGER: registering listener for: object:state-changed:expanded
+12:22:51.719382 - EVENT MANAGER: registering listener for: object:state-changed:focused
+12:22:51.720119 - EVENT MANAGER: registering listener for: object:state-changed:indeterminate
+12:22:51.720889 - EVENT MANAGER: registering listener for: object:state-changed:invalid-entry
+12:22:51.721529 - EVENT MANAGER: registering listener for: object:state-changed:pressed
+12:22:51.722325 - EVENT MANAGER: registering listener for: object:state-changed:selected
+12:22:51.723078 - EVENT MANAGER: registering listener for: object:state-changed:sensitive
+12:22:51.723806 - EVENT MANAGER: registering listener for: object:state-changed:showing
+12:22:51.724562 - EVENT MANAGER: registering listener for: object:text-attributes-changed
+12:22:51.725392 - EVENT MANAGER: registering listener for: object:text-caret-moved
+12:22:51.726190 - EVENT MANAGER: registering listener for: object:text-changed:delete
+12:22:51.727247 - EVENT MANAGER: registering listener for: object:text-changed:insert
+12:22:51.728058 - EVENT MANAGER: registering listener for: object:text-selection-changed
+12:22:51.728954 - EVENT MANAGER: registering listener for: object:value-changed
+12:22:51.729737 - EVENT MANAGER: registering listener for: window:activate
+12:22:51.730670 - EVENT MANAGER: registering listener for: window:create
+12:22:51.731327 - EVENT MANAGER: registering listener for: window:deactivate
+12:22:51.732115 - EVENT MANAGER: registering listener for: window:destroy
+12:22:51.733045 - SCRIPT MANAGER: Setting active script to default (module=orca.scripts.default) reason: activate
+12:22:51.733102 - DEFAULT: Activating script for None
+12:22:51.733440 - SPEECH MANAGER: Speech server is <orca.speechdispatcherfactory.SpeechServer object at 0x7a2e98105a90>
+12:22:51.733528 - GSETTINGS SCHEMA HANDLE: speech/punctuation-level not set [profile:default]
+12:22:51.733542 - GSETTINGS REGISTRY: speech/punctuation-level using default value = 'most'
+12:22:51.733835 - SPEECH MANAGER: Speech server is <orca.speechdispatcherfactory.SpeechServer object at 0x7a2e98105a90>
+12:22:51.733901 - GSETTINGS SCHEMA HANDLE: speech/capitalization-style not set [profile:default]
+12:22:51.733916 - GSETTINGS REGISTRY: speech/capitalization-style using default value = 'none'
+12:22:51.734156 - SPEECH MANAGER: Speech server is <orca.speechdispatcherfactory.SpeechServer object at 0x7a2e98105a90>
+12:22:51.734247 - GSETTINGS SCHEMA HANDLE: speech/synthesizer not set [profile:default]
+12:22:51.734309 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.734323 - CARET NAVIGATOR: Commands suspended: False: script activation, no prior state
+12:22:51.734356 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.734365 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.734382 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.734392 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.734475 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.734486 - STRUCTURAL NAVIGATOR: Suspended: False: script activation, no prior state
+12:22:51.734506 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.734515 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.734530 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.734539 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.734618 - STRUCTURAL NAVIGATOR: Setting mode for default (module=orca.scripts.default) to NavigationMode.OFF
+12:22:51.734646 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.734670 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.734679 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.734694 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.734701 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.734780 - CARET NAVIGATOR: Setting enabled state for default (module=orca.scripts.default) to False
+12:22:51.734816 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.734852 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.734865 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.734889 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.734899 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.734951 - GSETTINGS REGISTRY: Schema org.gnome.Orca.TableNavigation loaded
+12:22:51.735007 - GSETTINGS SCHEMA HANDLE: table-navigation/enabled not set [profile:default]
+12:22:51.735019 - GSETTINGS REGISTRY: table-navigation/enabled using default value = True
+12:22:51.735029 - TABLE NAVIGATOR: Refreshing enabled state for active app: True.
+12:22:51.735052 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.735060 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.735075 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.735083 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.735112 - COMMAND MANAGER: Activating commands: activated default (module=orca.scripts.default)
+12:22:51.735262 - GSETTINGS SCHEMA HANDLE: keybindings/entries no dict values set
+12:22:51.735273 - GSETTINGS REGISTRY: keybindings/entries using default value = {}
+12:22:51.735282 - COMMAND MANAGER: No user overrides to apply
+12:22:51.735448 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.735461 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.735478 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.735486 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+
+vvvvv COMMAND MANAGER: Grab diff: activated default (module=orca.scripts.default) (old: 77, new: 77) vvvvv
+12:22:51.739810 -   Added (77):
+12:22:51.739879 -     Orca+KP_Divide: routePointerToItemHandler
+12:22:51.739895 -     KP_Divide: leftClickReviewItemHandler
+12:22:51.739904 -     KP_Multiply: rightClickReviewItemHandler
+12:22:51.739921 -     Orca+space: preferencesSettingsHandler
+12:22:51.739935 -     Orca+Control+space: appPreferencesSettingsHandler
+12:22:51.739944 -     KP_Add: sayAllHandler
+12:22:51.739954 -     Orca+s: toggleSilenceSpeechHandler
+12:22:51.739964 -     Orca+v: toggleSpeechVerbosityHandler
+12:22:51.739974 -     Orca+F11: toggleTableCellReadModeHandler
+12:22:51.739983 -     Orca+Shift+d: toggle_speech_monitor
+12:22:51.739993 -     Alt+BackSpace: bypass_mode_toggle
+12:22:51.740004 -     Alt+Control+Shift+q: toggle_sleep_mode
+12:22:51.740013 -     Orca+t: presentTimeHandler
+12:22:51.740023 -     Orca+t x2: presentDateHandler
+12:22:51.740032 -     Orca+Control+Up: object_navigator_up
+12:22:51.740041 -     Orca+Control+Down: object_navigator_down
+12:22:51.740056 -     Orca+Control+Right: object_navigator_next
+12:22:51.740069 -     Orca+Control+Left: object_navigator_previous
+12:22:51.740086 -     Orca+Control+Return: object_navigator_perform_action
+12:22:51.740100 -     Orca+Control+s: object_navigator_toggle_simplify
+12:22:51.740116 -     Orca+F12: toggle_enabled
+12:22:51.740132 -     Orca+z: structural_navigator_mode_cycle
+12:22:51.740148 -     Orca+Shift+t: table_navigator_toggle_enabled
+12:22:51.740163 -     Alt+Shift+Left: table_cell_left
+12:22:51.740178 -     Alt+Shift+Right: table_cell_right
+12:22:51.740193 -     Alt+Shift+Up: table_cell_up
+12:22:51.740207 -     Alt+Shift+Down: table_cell_down
+12:22:51.740223 -     Alt+Shift+Home: table_cell_first
+12:22:51.740239 -     Alt+Shift+End: table_cell_last
+12:22:51.740255 -     Orca+Alt+Shift+Left: table_cell_beginning_of_row
+12:22:51.740277 -     Orca+Alt+Shift+Right: table_cell_end_of_row
+12:22:51.740295 -     Orca+Alt+Shift+Up: table_cell_top_of_column
+12:22:51.740313 -     Orca+Alt+Shift+Down: table_cell_bottom_of_column
+12:22:51.740331 -     Orca+Shift+r: set_dynamic_column_headers_row
+12:22:51.740350 -     Orca+Shift+r x2: clear_dynamic_column_headers_row
+12:22:51.740368 -     Orca+Shift+c: set_dynamic_row_headers_column
+12:22:51.740387 -     Orca+Shift+c x2: clear_dynamic_row_headers_column
+12:22:51.740406 -     Orca+a: toggle_presentation_mode
+12:22:51.740423 -     Orca+a x2: enable_sticky_focus_mode
+12:22:51.740441 -     Orca+a x3: enable_sticky_browse_mode
+12:22:51.740458 -     Orca+backslash: toggle_live_region_support
+12:22:51.740476 -     Orca+h: enterLearnModeHandler
+12:22:51.740493 -     Orca+Shift+a: show_actions_list
+12:22:51.740507 -     KP_Subtract: toggleFlatReviewModeHandler
+12:22:51.740530 -     Orca+KP_Home: reviewHomeHandler
+12:22:51.740548 -     Orca+KP_Page_Up: reviewEndHandler
+12:22:51.740561 -     KP_Home: reviewPreviousLineHandler
+12:22:51.740575 -     KP_Up: reviewCurrentLineHandler
+12:22:51.740588 -     KP_Page_Up: reviewNextLineHandler
+12:22:51.740602 -     KP_Up x2: reviewSpellCurrentLineHandler
+12:22:51.740616 -     KP_Up x3: reviewPhoneticCurrentLineHandler
+12:22:51.740633 -     Orca+KP_End: reviewEndOfLineHandler
+12:22:51.740647 -     KP_Left: reviewPreviousItemHandler
+12:22:51.740660 -     KP_Begin: reviewCurrentItemHandler
+12:22:51.740672 -     KP_Right: reviewNextItemHandler
+12:22:51.740686 -     KP_Begin x2: reviewSpellCurrentItemHandler
+12:22:51.740699 -     KP_Begin x3: reviewPhoneticCurrentItemHandler
+12:22:51.740713 -     KP_End: reviewPreviousCharacterHandler
+12:22:51.740726 -     KP_Down: reviewCurrentCharacterHandler
+12:22:51.740739 -     KP_Down x2: reviewSpellCurrentCharacterHandler
+12:22:51.740753 -     KP_Down x3: reviewUnicodeCurrentCharacterHandler
+12:22:51.740766 -     KP_Page_Down: reviewNextCharacterHandler
+12:22:51.740789 -     Orca+KP_Begin: reviewCurrentAccessibleHandler
+12:22:51.740807 -     Orca+KP_Left: reviewAboveHandler
+12:22:51.740824 -     Orca+KP_Right: reviewBelowHandler
+12:22:51.740838 -     KP_Add x2: flatReviewSayAllHandler
+12:22:51.740850 -     KP_Delete: findHandler
+12:22:51.740865 -     Orca+KP_Delete: findNextHandler
+12:22:51.740880 -     Orca+Shift+KP_Delete: findPreviousHandler
+12:22:51.740894 -     Orca+f: readCharAttributesHandler
+12:22:51.740909 -     Orca+KP_Enter: getTitleHandler
+12:22:51.740925 -     Orca+KP_Enter x2: getStatusBarHandler
+12:22:51.740939 -     Orca+e: present_default_button
+12:22:51.740954 -     Orca+equal: present_cell_formula
+12:22:51.740967 -     KP_Enter: whereAmIBasicHandler
+12:22:51.740979 -     KP_Enter x2: whereAmIDetailedHandler
+12:22:51.740997 -     Orca+Shift+Up: whereAmISelectionHandler
+^^^^^ COMMAND MANAGER: Diff completed in 0.0055s. Removed 0, added 77, transferred 0 ^^^^^
+
+12:22:51.741139 - GSETTINGS SCHEMA HANDLE: speech/enable not set [profile:default]
+12:22:51.741161 - GSETTINGS REGISTRY: speech/enable using default value = True
+12:22:51.741176 - SPEECH MANAGER: Speech is enabled.
+12:22:51.741322 - SPEECH MANAGER: start_speech. Script: None Event: None notify_user: False
+12:22:51.741343 - SPEECH MANAGER: Initializing server
+12:22:51.741357 - SPEECH MANAGER: Already initialized
+12:22:51.741412 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.741431 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.741447 - COMMAND MANAGER: Setting keyboard layout is_desktop to True.
+12:22:51.741686 - GSETTINGS SCHEMA HANDLE: keybindings/entries no dict values set
+12:22:51.741708 - GSETTINGS REGISTRY: keybindings/entries using default value = {}
+12:22:51.741722 - COMMAND MANAGER: No user overrides to apply
+12:22:51.741910 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.741931 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.741962 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.741977 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+
+vvvvv COMMAND MANAGER: Grab diff: keyboard layout change (old: 77, new: 77) vvvvv
+12:22:51.742037 -   No grab changes
+^^^^^ COMMAND MANAGER: Diff completed in 0.0001s. Removed 0, added 0, transferred 0 ^^^^^
+
+12:22:51.742151 - COMMAND MANAGER: Keyboard layout set to desktop.
+12:22:51.742215 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.742233 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.742276 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.742292 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.742307 - SCRIPT MANAGER: Activated
+
+12:22:51.743385 - AXObject: Exception in get_name: object no longer exists
+12:22:51.747862 - EVENT MANAGER: object:children-changed:add for [panel (0x7a2e9811fac0)]  in cinnamon (clutter 6.8.9) (72, 0, [invalid (0x7a2e7f6f7ac0)])
+12:22:51.747954 - FOCUS MANAGER: Locus of focus is None
+12:22:51.750262 - AXObject: Accessible is dead: object no longer exists
+12:22:51.750310 - EVENT_MANAGER: Ignoring object:children-changed:add due to null/dead event.any_data
+
+12:22:51.750639 - AXObject: Exception in get_name: object no longer exists
+12:22:51.751182 - EVENT MANAGER: object:property-change:accessible-name for [invalid (0x7a2e9811fac0)]  in cinnamon (clutter 6.8.9) (0, 0, Speech-dispatche...: 0%)
+12:22:51.751227 - FOCUS MANAGER: Locus of focus is None
+12:22:51.752566 - AXObject: Exception in get_name: object no longer exists
+12:22:51.752594 - AXObject: Adding to known dead objects ax_utilities_debugging._accessible_as_string:63 > ax_object.get_name:707 > ax_object.handle_error:193 > ax_object._set_known_dead_status:170
+12:22:51.754454 - EVENT MANAGER: Queueing object:property-change:accessible-name for [invalid (0x7a2e9811fac0)]  in cinnamon (clutter 6.8.9) (0, 0, Speech-dispatche...: 0%)
+12:22:51.754788 - EVENT MANAGER: App for event source is [application: 'cinnamon' (0x7a2e7dfa7b40)] 
+12:22:51.754959 - SCRIPT MANAGER: Getting script for [application: 'cinnamon' (0x7a2e7dfa7b40)]  [DEAD (0x7a2e9811fac0)] 
+12:22:51.755122 - SCRIPT MANAGER: Creating app script for [application: 'cinnamon' (0x7a2e7dfa7b40)] 
+12:22:51.755369 - SCRIPT MANAGER: Mapped [application: 'cinnamon' (0x7a2e7dfa7b40)]  to cinnamon
+12:22:51.756754 - DEFAULT: Setting up commands for [application: 'cinnamon' (0x7a2e7dfa7b40)] 
+12:22:51.756788 - DEFAULT: Commands already initialized.
+12:22:51.756799 - SCRIPT: cinnamon (module=orca.scripts.default) initialized
+12:22:51.756942 - SCRIPT MANAGER: Default script created for [application: 'cinnamon' (0x7a2e7dfa7b40)]  (obj:  None)
+12:22:51.756976 - SCRIPT MANAGER: Script is app script cinnamon (module=orca.scripts.default)
+12:22:51.757489 - EVENT MANAGER: object:property-change:accessible-name for [DEAD (0x7a2e9811fac0)]  in cinnamon (clutter 6.8.9) (0, 0, Speech-dispatche...: 0%) has priority level: 4
+12:22:51.758006 - EVENT MANAGER: Queued object:property-change:accessible-name for [DEAD (0x7a2e9811fac0)]  in cinnamon (clutter 6.8.9) (0, 0, Speech-dispatche...: 0%) priority: 4, counter: 0
+
+12:22:51.758212 - AXObject: Exception in get_name: object no longer exists
+12:22:51.760979 - EVENT MANAGER: object:children-changed:add for [panel (0x7a2e7dfcc480)]  in cinnamon (clutter 6.8.9) (1, 0, [invalid (0x7a2e7dfcc480)])
+12:22:51.761028 - FOCUS MANAGER: Locus of focus is None
+12:22:51.762256 - EVENT_MANAGER: Ignoring object:children-changed:add due to multiple instances in short time
+
+12:22:51.762820 - EVENT MANAGER: object:property-change:accessible-name for [DEAD (0x7a2e9811fac0)]  in cinnamon (clutter 6.8.9) (0, 0, Speech-dispatche...: 100%)
+12:22:51.762855 - FOCUS MANAGER: Locus of focus is None
+12:22:51.763061 - EVENT_MANAGER: Ignoring object:property-change:accessible-name due to multiple instances in short time
+
+12:22:51.763239 - AXObject: Exception in get_name: object no longer exists
+12:22:51.763706 - EVENT MANAGER: object:children-changed:remove for [DEAD (0x7a2e9811fac0)]  in cinnamon (clutter 6.8.9) (0, 0, [text (0x7a2e7dfcc640)])
+12:22:51.763737 - FOCUS MANAGER: Locus of focus is None
+12:22:51.764074 - AXObject: Accessible is dead: object no longer exists
+12:22:51.764087 - EVENT_MANAGER: Ignoring object:children-changed:remove due to null/dead event.any_data
+
+12:22:51.765389 - EVENT MANAGER: object:children-changed:remove for [panel (0x7a2e7dfccd80)]  in cinnamon (clutter 6.8.9) (72, 0, [DEAD (0x7a2e9811fac0)])
+12:22:51.765420 - FOCUS MANAGER: Locus of focus is None
+12:22:51.766194 - EVENT_MANAGER: Ignoring object:children-changed:remove due to multiple instances in short time
+
+12:22:51.766370 - AXObject: Exception in get_name: object no longer exists
+12:22:51.766511 - AXObject: Exception in get_name: object no longer exists
+12:22:51.766972 - EVENT MANAGER: object:children-changed:remove for [menu item (0x7a2e9811f600)]  in cinnamon (clutter 6.8.9) (0, 0, [panel (0x7a2e7f758440)])
+12:22:51.767003 - FOCUS MANAGER: Locus of focus is None
+12:22:51.767538 - EVENT_MANAGER: Ignoring object:children-changed:remove due to multiple instances in short time
+
+12:22:51.767704 - AXObject: Exception in get_name: object no longer exists
+12:22:51.767832 - AXObject: Exception in get_name: object no longer exists
+12:22:51.767845 - AXObject: Adding to known dead objects ax_utilities_debugging._accessible_as_string:63 > ax_object.get_name:707 > ax_object.handle_error:193 > ax_object._set_known_dead_status:170
+12:22:51.768865 - EVENT MANAGER: object:children-changed:remove for [menu item (0x7a2e7f688ec0)]  in cinnamon (clutter 6.8.9) (0, 0, [panel (0x7a2e7dfcd280)])
+12:22:51.768901 - FOCUS MANAGER: Locus of focus is None
+12:22:51.769109 - EVENT_MANAGER: Ignoring object:children-changed:remove due to multiple instances in short time
+
+12:22:51.769275 - AXObject: Exception in get_name: object no longer exists
+12:22:51.769761 - EVENT MANAGER: object:children-changed:remove for [panel (0x7a2e7dfce0c0)]  in cinnamon (clutter 6.8.9) (0, 0, [DEAD (0x7a2e7f688ec0)])
+12:22:51.769797 - FOCUS MANAGER: Locus of focus is None
+12:22:51.770333 - EVENT_MANAGER: Ignoring object:children-changed:remove due to multiple instances in short time
+
+12:22:51.770486 - AXObject: Exception in get_name: object no longer exists
+12:22:51.770499 - AXObject: Adding to known dead objects ax_utilities_debugging._accessible_as_string:63 > ax_object.get_name:707 > ax_object.handle_error:193 > ax_object._set_known_dead_status:170
+12:22:51.779666 - EVENT MANAGER: object:children-changed:remove for [panel (0x7a2e997f2880)]  in cinnamon (clutter 6.8.9) (1, 0, [panel (0x7a2e7dfce040)])
+12:22:51.779729 - FOCUS MANAGER: Locus of focus is None
+12:22:51.781103 - EVENT_MANAGER: Ignoring object:children-changed:remove due to multiple instances in short time
+
+12:22:51.782690 - EVENT MANAGER: object:children-changed:add for [panel (0x7a2e9877bdc0)]  in cinnamon (clutter 6.8.9) (72, 0, [label: 'Speech-dispatche...: 100%' (0x7a2e7f6daec0)])
+12:22:51.782729 - FOCUS MANAGER: Locus of focus is None
+12:22:51.783568 - EVENT_MANAGER: Ignoring object:children-changed:add due to multiple instances in short time
+
+12:22:51.785361 - EVENT MANAGER: object:property-change:accessible-name for [label: 'Speech-dispatche...: 100%' (0x7a2e7dfcc640)]  in cinnamon (clutter 6.8.9) (0, 0, Speech-dispatche...: 0%)
+12:22:51.785394 - FOCUS MANAGER: Locus of focus is None
+12:22:51.786287 - EVENT_MANAGER: Ignoring object:property-change:accessible-name due to multiple instances in short time
+
+12:22:51.789122 - EVENT MANAGER: object:children-changed:add for [panel (0x7a2e7dfcd440)]  in cinnamon (clutter 6.8.9) (1, 0, [panel (0x7a2e7dfcd280)])
+12:22:51.789154 - FOCUS MANAGER: Locus of focus is None
+12:22:51.790442 - EVENT_MANAGER: Ignoring object:children-changed:add due to multiple instances in short time
+
+12:22:51.792287 - EVENT MANAGER: object:property-change:accessible-name for [label: 'Speech-dispatche...: 100%' (0x7a2e7dfce800)]  in cinnamon (clutter 6.8.9) (0, 0, Speech-dispatche...: 100%)
+12:22:51.792320 - FOCUS MANAGER: Locus of focus is None
+12:22:51.793235 - EVENT_MANAGER: Ignoring object:property-change:accessible-name due to multiple instances in short time
+12:22:51.800536 - AXObject: Clearing AT-SPI cache on [window (0x7a2e7dfcea00)]  Recursive: False.  Reason: Checking if window can be the active window
+12:22:51.801202 - AXUtilities: [window (0x7a2e7dfcea00)]  from [application: 'cinnamon' (0x7a2e7dfa7b40)]  lacks active state
+12:22:51.801898 - AXObject: Clearing AT-SPI cache on [frame (0x7a2e7dfcea00)]  Recursive: False.  Reason: Checking if window can be the active window
+12:22:51.802758 - AXUtilities: [frame (0x7a2e7dfcea00)]  from [application: 'cinnamon-background-daemon' (0x7a2e7dfce940)]  lacks active state
+12:22:51.803133 - AXObject: Clearing AT-SPI cache on [frame: '桌面' (0x7a2e7dfcea00)]  Recursive: False.  Reason: Checking if window can be the active window
+12:22:51.803666 - AXUtilities: [frame: '桌面' (0x7a2e7dfcea00)]  from [application: 'nemo-desktop' (0x7a2e7dfcc280)]  lacks active state
+12:22:51.803905 - AXObject: Clearing AT-SPI cache on [window (0x7a2e7f686c00)]  Recursive: False.  Reason: Checking if window can be the active window
+12:22:51.804416 - AXUtilities: [window (0x7a2e7f686c00)]  from [application: 'nemo-desktop' (0x7a2e7dfcc280)]  lacks active state
+12:22:51.804647 - AXObject: Clearing AT-SPI cache on [window (0x7a2e7f675b00)]  Recursive: False.  Reason: Checking if window can be the active window
+12:22:51.805164 - AXUtilities: [window (0x7a2e7f675b00)]  from [application: 'nemo-desktop' (0x7a2e7dfcc280)]  lacks active state
+12:22:51.805720 - AXObject: Clearing AT-SPI cache on [frame: 'OpenCode' (0x7a2e7dfce9c0)]  Recursive: False.  Reason: Checking if window can be the active window
+12:22:51.806596 - AXUtilities: [frame: 'OpenCode' (0x7a2e7dfce9c0)]  from [application: 'Unnamed' (0x7a2e7f6de0c0)]  lacks active state
+12:22:51.806894 - AXObject: Clearing AT-SPI cache on [frame: 'a11y-1k' (0x7a2e7dfce9c0)]  Recursive: False.  Reason: Checking if window can be the active window
+12:22:51.807357 - AXUtilities: [frame: 'a11y-1k' (0x7a2e7dfce9c0)]  from [application: 'nemo' (0x7a2e7dfce8c0)]  lacks active state
+12:22:51.808086 - AXObject: Clearing AT-SPI cache on [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  Recursive: False.  Reason: Checking if window can be the active window
+12:22:51.813881 - AXUtilities: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  from [application: 'accerciser' (0x7a2e7dfcc640)]  can be active window
+12:22:51.814043 - AXUtilities: Active window is [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:51.814075 - FOCUS MANAGER: Locus of focus is None
+12:22:51.814575 - FOCUS MANAGER: Request to set active window to [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  in [application: 'accerciser' (0x7a2e7dfcc640)] 
+12:22:51.814724 - FOCUS MANAGER: Request to set locus of focus to [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  <unknown>.<module>:373 > orca._activate_services:253 > focus_manager.set_active_window:366 > focus_manager.set_locus_of_focus:271
+12:22:51.815524 - AXObject: Clearing AT-SPI cache on [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  Recursive: False.  Reason: Setting locus of focus.
+12:22:51.815565 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.815989 - FOCUS MANAGER: Changing locus of focus from None to [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] . Notify: True
+12:22:51.816060 - FOCUS MANAGER: Switching mode from None to focus-tracking
+12:22:51.816330 - FOCUS MANAGER: Region of interest: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  (0, 0)
+12:22:51.816617 - FOCUS MANAGER: Switching object of interest from None to [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:51.817591 - DOCUMENT PRESENTER: Updating mode for focus change. Old focus: None old doc: None New focus: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  new doc: None
+12:22:51.817629 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.817638 - CARET NAVIGATOR: Commands suspended: False: locus of focus no longer in document
+12:22:51.817687 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.817697 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.817714 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.817723 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.817769 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.817777 - STRUCTURAL NAVIGATOR: Suspended: False: locus of focus no longer in document
+12:22:51.817801 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.817808 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.817821 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.817828 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.817887 - STRUCTURAL NAVIGATOR: Setting mode for default (module=orca.scripts.default) to NavigationMode.OFF
+12:22:51.817909 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.817927 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.817934 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.817946 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.817953 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.818005 - CARET NAVIGATOR: Setting enabled state for default (module=orca.scripts.default) to False
+12:22:51.818026 - SCRIPT MANAGER: Active script is: default (module=orca.scripts.default)
+12:22:51.818042 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [profile:default]
+12:22:51.818048 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.818060 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [profile:default]
+12:22:51.818066 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.818622 - SCRIPT UTILITIES: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  is top-level object for: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:51.818771 - FOCUS MANAGER: Request to set active window to [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:51.818787 - FOCUS MANAGER: Setting active window to existing active window
+12:22:51.819278 - SCRIPT MANAGER: Getting script for [application: 'accerciser' (0x7a2e7dfcc640)]  [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:51.819709 - SCRIPT MANAGER: Creating toolkit script for [application: 'accerciser' (0x7a2e7dfcc640)]  [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  gtk
+12:22:51.819952 - SCRIPT MANAGER: Mapped [application: 'accerciser' (0x7a2e7dfcc640)]  to accerciser
+12:22:51.823058 - SCRIPT MANAGER: Found orca.scripts.toolkits.gtk
+12:22:51.823802 - DEFAULT: Setting up commands for [application: 'accerciser' (0x7a2e7dfcc640)] 
+12:22:51.823818 - DEFAULT: Commands already initialized.
+12:22:51.823826 - SCRIPT: accerciser (module=orca.scripts.toolkits.gtk.script) initialized
+12:22:51.823976 - SCRIPT MANAGER: Creating app script for [application: 'accerciser' (0x7a2e7dfcc640)] 
+12:22:51.824204 - SCRIPT MANAGER: Mapped [application: 'accerciser' (0x7a2e7dfcc640)]  to accerciser
+12:22:51.824551 - SCRIPT MANAGER: Found orca.scripts.toolkits.gtk
+12:22:51.825100 - DEFAULT: Setting up commands for [application: 'accerciser' (0x7a2e7dfcc640)] 
+12:22:51.825114 - DEFAULT: Commands already initialized.
+12:22:51.825121 - SCRIPT: accerciser (module=orca.scripts.toolkits.gtk.script) initialized
+12:22:51.825219 - SCRIPT MANAGER: Script is app script accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:51.825259 - SCRIPT MANAGER: Deactivating default (module=orca.scripts.default) reason: Setting active window
+12:22:51.825301 - SCRIPT MANAGER: Setting active script to accerciser (module=orca.scripts.toolkits.gtk.script) reason: Setting active window
+12:22:51.825452 - DEFAULT: Activating script for [application: 'accerciser' (0x7a2e7dfcc640)] 
+12:22:51.825702 - SPEECH MANAGER: Speech server is <orca.speechdispatcherfactory.SpeechServer object at 0x7a2e98105a90>
+12:22:51.825801 - GSETTINGS SCHEMA HANDLE: speech/punctuation-level not set [app:accerciser, profile:default]
+12:22:51.825812 - GSETTINGS REGISTRY: speech/punctuation-level using default value = 'most'
+12:22:51.826082 - SPEECH MANAGER: Speech server is <orca.speechdispatcherfactory.SpeechServer object at 0x7a2e98105a90>
+12:22:51.826129 - GSETTINGS SCHEMA HANDLE: speech/capitalization-style not set [app:accerciser, profile:default]
+12:22:51.826138 - GSETTINGS REGISTRY: speech/capitalization-style using default value = 'none'
+12:22:51.826318 - SPEECH MANAGER: Speech server is <orca.speechdispatcherfactory.SpeechServer object at 0x7a2e98105a90>
+12:22:51.826384 - GSETTINGS SCHEMA HANDLE: speech/synthesizer not set [app:accerciser, profile:default]
+12:22:51.826420 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:51.826429 - CARET NAVIGATOR: Commands suspended: False: script activation, no prior state
+12:22:51.826476 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.826485 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.826506 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:51.826513 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.826556 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:51.826563 - STRUCTURAL NAVIGATOR: Suspended: False: script activation, no prior state
+12:22:51.826584 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.826590 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.826607 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:51.826613 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.826669 - STRUCTURAL NAVIGATOR: Setting mode for accerciser (module=orca.scripts.toolkits.gtk.script) to NavigationMode.OFF
+12:22:51.826691 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:51.826713 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.826719 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.826736 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:51.826742 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.826801 - CARET NAVIGATOR: Setting enabled state for accerciser (module=orca.scripts.toolkits.gtk.script) to False
+12:22:51.826824 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:51.826844 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.826851 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.826867 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:51.826874 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.826923 - GSETTINGS SCHEMA HANDLE: table-navigation/enabled not set [app:accerciser, profile:default]
+12:22:51.826932 - GSETTINGS REGISTRY: table-navigation/enabled using default value = True
+12:22:51.826938 - TABLE NAVIGATOR: Refreshing enabled state for active app: True.
+12:22:51.826959 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.826965 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.826981 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:51.826987 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.827006 - COMMAND MANAGER: Activating commands: activated accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:51.827108 - GSETTINGS SCHEMA HANDLE: keybindings/entries no dict values set
+12:22:51.827116 - GSETTINGS REGISTRY: keybindings/entries using default value = {}
+12:22:51.827121 - COMMAND MANAGER: No user overrides to apply
+12:22:51.827191 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.827197 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.827214 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:51.827220 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+
+vvvvv COMMAND MANAGER: Grab diff: activated accerciser (module=orca.scripts.toolkits.gtk.script) (old: 77, new: 77) vvvvv
+12:22:51.827245 -   No grab changes
+^^^^^ COMMAND MANAGER: Diff completed in 0.0000s. Removed 0, added 0, transferred 0 ^^^^^
+
+12:22:51.827277 - GSETTINGS SCHEMA HANDLE: speech/enable not set [app:accerciser, profile:default]
+12:22:51.827284 - GSETTINGS REGISTRY: speech/enable using default value = True
+12:22:51.827289 - SPEECH MANAGER: Speech is enabled.
+12:22:51.827339 - SPEECH MANAGER: start_speech. Script: None Event: None notify_user: False
+12:22:51.827345 - SPEECH MANAGER: Initializing server
+12:22:51.827349 - SPEECH MANAGER: Already initialized
+12:22:51.827369 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.827376 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.827382 - COMMAND MANAGER: Setting keyboard layout is_desktop to True.
+12:22:51.827469 - GSETTINGS SCHEMA HANDLE: keybindings/entries no dict values set
+12:22:51.827477 - GSETTINGS REGISTRY: keybindings/entries using default value = {}
+12:22:51.827483 - COMMAND MANAGER: No user overrides to apply
+12:22:51.827550 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.827557 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.827573 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:51.827580 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+
+vvvvv COMMAND MANAGER: Grab diff: keyboard layout change (old: 77, new: 77) vvvvv
+12:22:51.827598 -   No grab changes
+^^^^^ COMMAND MANAGER: Diff completed in 0.0000s. Removed 0, added 0, transferred 0 ^^^^^
+
+12:22:51.827608 - COMMAND MANAGER: Keyboard layout set to desktop.
+12:22:51.827633 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:51.827640 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:51.827656 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:51.827662 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:51.827674 - PRESENTATION MANAGER: Not interrupting for locusOfFocus change: event is None
+12:22:51.827963 - FOCUS MANAGER: Active mode: focus-tracking Object of interest: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:51.827998 - GSETTINGS SCHEMA HANDLE: speech/enable not set [app:accerciser, profile:default]
+12:22:51.828006 - GSETTINGS REGISTRY: speech/enable using default value = True
+12:22:51.828029 - GSETTINGS SCHEMA HANDLE: speech/verbosity-level not set [app:accerciser, profile:default]
+12:22:51.828035 - GSETTINGS REGISTRY: speech/verbosity-level using default value = 'verbose'
+12:22:51.828185 - FOCUS MANAGER: Locus of focus is [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:51.828222 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:51.828250 - GSETTINGS SCHEMA HANDLE: speech/only-speak-displayed-text not set [app:accerciser, profile:default]
+12:22:51.828257 - GSETTINGS REGISTRY: speech/only-speak-displayed-text using default value = False
+12:22:51.828275 - GSETTINGS SCHEMA HANDLE: speech/speak-description not set [app:accerciser, profile:default]
+12:22:51.828282 - GSETTINGS REGISTRY: speech/speak-description using default value = True
+12:22:51.828299 - GSETTINGS SCHEMA HANDLE: speech/speak-tutorial-messages not set [app:accerciser, profile:default]
+12:22:51.828305 - GSETTINGS REGISTRY: speech/speak-tutorial-messages using default value = True
+12:22:51.828322 - GSETTINGS SCHEMA HANDLE: speech/speak-position-in-set not set [app:accerciser, profile:default]
+12:22:51.828328 - GSETTINGS REGISTRY: speech/speak-position-in-set using default value = False
+12:22:51.828344 - GSETTINGS SCHEMA HANDLE: speech/speak-widget-mnemonic not set [app:accerciser, profile:default]
+12:22:51.828349 - GSETTINGS REGISTRY: speech/speak-widget-mnemonic using default value = True
+12:22:51.828365 - GSETTINGS SCHEMA HANDLE: speech/speak-blank-lines not set [app:accerciser, profile:default]
+12:22:51.828371 - GSETTINGS REGISTRY: speech/speak-blank-lines using default value = True
+12:22:51.828387 - GSETTINGS SCHEMA HANDLE: speech/speak-indentation-and-justification not set [app:accerciser, profile:default]
+12:22:51.828393 - GSETTINGS REGISTRY: speech/speak-indentation-and-justification using default value = False
+12:22:51.828409 - GSETTINGS SCHEMA HANDLE: speech/announce-cell-headers not set [app:accerciser, profile:default]
+12:22:51.828415 - GSETTINGS REGISTRY: speech/announce-cell-headers using default value = True
+12:22:51.828431 - GSETTINGS SCHEMA HANDLE: speech/announce-cell-coordinates not set [app:accerciser, profile:default]
+12:22:51.828436 - GSETTINGS REGISTRY: speech/announce-cell-coordinates using default value = True
+12:22:51.828452 - GSETTINGS SCHEMA HANDLE: speech/announce-spreadsheet-cell-coordinates not set [app:accerciser, profile:default]
+12:22:51.828458 - GSETTINGS REGISTRY: speech/announce-spreadsheet-cell-coordinates using default value = True
+12:22:51.828474 - GSETTINGS SCHEMA HANDLE: speech/announce-blockquote not set [app:accerciser, profile:default]
+12:22:51.828479 - GSETTINGS REGISTRY: speech/announce-blockquote using default value = True
+12:22:51.828495 - GSETTINGS SCHEMA HANDLE: speech/announce-form not set [app:accerciser, profile:default]
+12:22:51.828501 - GSETTINGS REGISTRY: speech/announce-form using default value = True
+12:22:51.828516 - GSETTINGS SCHEMA HANDLE: speech/announce-landmark not set [app:accerciser, profile:default]
+12:22:51.828522 - GSETTINGS REGISTRY: speech/announce-landmark using default value = True
+12:22:51.828537 - GSETTINGS SCHEMA HANDLE: speech/announce-list not set [app:accerciser, profile:default]
+12:22:51.828543 - GSETTINGS REGISTRY: speech/announce-list using default value = True
+12:22:51.828558 - GSETTINGS SCHEMA HANDLE: speech/announce-grouping not set [app:accerciser, profile:default]
+12:22:51.828564 - GSETTINGS REGISTRY: speech/announce-grouping using default value = True
+12:22:51.828579 - GSETTINGS SCHEMA HANDLE: speech/announce-table not set [app:accerciser, profile:default]
+12:22:51.828584 - GSETTINGS REGISTRY: speech/announce-table using default value = True
+12:22:51.829035 - GENERATOR: _get_functional_role: frame
+12:22:51.829406 - SPEECH GENERATOR: speech_generator.SpeechGenerator._generate_frame for [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  args: {'formatType': 'unfocused', 'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ", 'role': 'frame'}
+12:22:51.829525 - SPEECH GENERATOR: _generate_old_ancestors: []
+12:22:51.829623 - SPEECH GENERATOR: _generate_new_ancestors: []
+12:22:51.830343 - AXUtilitiesRelation: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  is labelled by: []
+12:22:51.830380 - GENERATOR: _generate_accessible_label: []
+12:22:51.830406 - SPEECH GENERATOR: _generate_accessible_label: []
+12:22:51.830519 - GENERATOR: _generate_accessible_name: [Accerciser 无障碍功能探测器]
+12:22:51.830586 - GSETTINGS SCHEMA HANDLE: voice/established not set [app:accerciser, profile:default]
+12:22:51.830614 - GSETTINGS SCHEMA HANDLE: voice/rate not set [app:accerciser, profile:default]
+12:22:51.830635 - GSETTINGS SCHEMA HANDLE: voice/pitch not set [app:accerciser, profile:default]
+12:22:51.830655 - GSETTINGS SCHEMA HANDLE: voice/volume not set [app:accerciser, profile:default]
+12:22:51.830677 - GSETTINGS SCHEMA HANDLE: voice/family-name not set [app:accerciser, profile:default]
+12:22:51.830695 - GSETTINGS SCHEMA HANDLE: voice/family-lang not set [app:accerciser, profile:default]
+12:22:51.830713 - GSETTINGS SCHEMA HANDLE: voice/family-dialect not set [app:accerciser, profile:default]
+12:22:51.830731 - GSETTINGS SCHEMA HANDLE: voice/family-gender not set [app:accerciser, profile:default]
+12:22:51.830748 - GSETTINGS SCHEMA HANDLE: voice/family-variant not set [app:accerciser, profile:default]
+12:22:51.830994 - SPEECH GENERATOR: default voice requested for [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  language='', dialect='' Unmodified voice={'established': False}
+12:22:51.831281 - SPEECH GENERATOR: Reported locale of [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  is zh_CN
+12:22:51.831407 - GSETTINGS SCHEMA HANDLE: speech/auto-language-switching not set [app:accerciser, profile:default]
+12:22:51.831420 - GSETTINGS REGISTRY: speech/auto-language-switching using default value = True
+12:22:51.831437 - SPEECH DISPATCHER: Searching for language='zh' dialect='CN' variant='None'.
+12:22:52.325772 - SPEECH DISPATCHER: Unfiltered voice list has 0 entries.
+12:22:52.326999 - SPEECH DISPATCHER: Unfiltered voice list (try 2) has 0 entries.
+12:22:52.327106 - SPEECH DISPATCHER: Found 0 match(es) for language='zh' dialect='CN' variant='None' in 0.4957s.
+12:22:52.327458 - SPEECH GENERATOR: Family updated to {'dialect': 'CN', 'lang': 'zh', 'name': ''}
+12:22:52.327776 - SPEECH GENERATOR: Final voice is {'established': 'False', 'family': "{'dialect': 'CN', 'lang': 'zh', 'name': ''}"}
+12:22:52.328164 - SPEECH GENERATOR: _generate_accessible_name: [Accerciser 无障碍功能探测器, {'established': 'False', 'family': "{'dialect': 'CN', 'lang': 'zh', 'name': ''}"}]
+12:22:52.329487 - GENERATOR: _generate_accessible_label_and_name: [Accerciser 无障碍功能探测器, {'established': 'False', 'family': "{'dialect': 'CN', 'lang': 'zh', 'name': ''}"}]
+12:22:52.331323 - SPEECH PRESENTER: Adjusting 'Accerciser 无障碍功能探测器' from [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  start_offset: None
+12:22:52.332322 - GSETTINGS SCHEMA HANDLE: speech/speak-numbers-as-digits not set [app:accerciser, profile:default]
+12:22:52.332395 - GSETTINGS REGISTRY: speech/speak-numbers-as-digits using default value = False
+12:22:52.334106 - GSETTINGS SCHEMA HANDLE: speech/repeated-character-limit not set [app:accerciser, profile:default]
+12:22:52.334178 - GSETTINGS REGISTRY: speech/repeated-character-limit using default value = 4
+12:22:52.339746 - GSETTINGS SCHEMA HANDLE: speech/use-pronunciation-dictionary not set [app:accerciser, profile:default]
+12:22:52.339834 - GSETTINGS REGISTRY: speech/use-pronunciation-dictionary using default value = True
+12:22:52.340040 - GSETTINGS SCHEMA HANDLE: pronunciations/entries no dict values set
+12:22:52.340074 - GSETTINGS REGISTRY: pronunciations/entries using default value = {}
+12:22:52.340116 - SPEECH PRESENTER: Adjusted text: 'Accerciser 无障碍功能探测器'
+12:22:52.340455 - SPEECH GENERATOR: _generate_accessible_label_and_name: [Accerciser 无障碍功能探测器, {'established': 'False', 'family': "{'dialect': 'CN', 'lang': 'zh', 'name': ''}"}]
+12:22:52.343618 - SPEECH GENERATOR: _generate_accessible_role: []
+12:22:52.349000 - AXUtilities: Unfocused alerts and dialogs for [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] : []
+12:22:52.349038 - SPEECH GENERATOR: _generate_unfocused_dialog_count: []
+12:22:52.349151 - SPEECH GENERATOR: Results: [Accerciser 无障碍功能探测器, {'established': 'False', 'family': "{'dialect': 'CN', 'lang': 'zh', 'name': ''}"}]
+12:22:52.349255 - SPEECH: Speak [Accerciser 无障碍功能探测器, {'established': 'False', 'family': "{'dialect': 'CN', 'lang': 'zh', 'name': ''}"}], acss: None
+12:22:52.349292 - SPEECH OUTPUT: 'Accerciser 无障碍功能探测器' {'established': False, 'family': {'name': '', 'gender': None, 'lang': 'zh', 'dialect': 'CN', 'variant': None}}
+12:22:52.349302 - SPEECH DISPATCHER: Speaking 'Accerciser 无障碍功能探测器' as string
+12:22:52.349937 - SPEECH DISPATCHER: Speaking '<speak><mark name="0:10"/>Accerciser <mark name="11:19"/>无障碍功能探测器</speak>' 
+                  ORCA rate 50.0, pitch 5.0, volume 10.0, language zh, punctuation: MOST
+                  SD rate 2, pitch 10, volume 100, language zh-cn
+12:22:52.350243 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [app:accerciser, profile:default]
+12:22:52.350266 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:52.350563 - FOCUS MANAGER: Active mode: focus-tracking Object of interest: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:52.350614 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [app:accerciser, profile:default]
+12:22:52.350625 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:52.350652 - GSETTINGS SCHEMA HANDLE: braille/verbosity-level not set [app:accerciser, profile:default]
+12:22:52.350659 - GSETTINGS REGISTRY: braille/verbosity-level using default value = 'verbose'
+12:22:52.350901 - FOCUS MANAGER: Locus of focus is [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:52.350951 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.350993 - GSETTINGS SCHEMA HANDLE: braille/rolename-style not set [app:accerciser, profile:default]
+12:22:52.351003 - GSETTINGS REGISTRY: braille/rolename-style using default value = 'verbose'
+12:22:52.351024 - GSETTINGS SCHEMA HANDLE: braille/display-ancestors not set [app:accerciser, profile:default]
+12:22:52.351031 - GSETTINGS REGISTRY: braille/display-ancestors using default value = True
+12:22:52.351049 - GSETTINGS SCHEMA HANDLE: braille/end-of-line-indicator not set [app:accerciser, profile:default]
+12:22:52.351055 - GSETTINGS REGISTRY: braille/end-of-line-indicator using default value = True
+12:22:52.351072 - GSETTINGS SCHEMA HANDLE: braille/present-mnemonics not set [app:accerciser, profile:default]
+12:22:52.351078 - GSETTINGS REGISTRY: braille/present-mnemonics using default value = True
+12:22:52.351512 - GENERATOR: _get_functional_role: frame
+12:22:52.351865 - BRAILLE GENERATOR: braille_generator.BrailleGenerator._generate_frame for [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  args: {'formatType': 'focused', 'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ", 'role': 'frame'}
+12:22:52.353635 - GENERATOR: _get_functional_role: application
+12:22:52.353798 - BRAILLE GENERATOR: [application: 'accerciser' (0x7a2e7dfcc640)]  lacks dedicated generator
+12:22:52.354143 - BRAILLE GENERATOR: braille_generator.BrailleGenerator._generate_default_presentation for [application: 'accerciser' (0x7a2e7dfcc640)]  args: {'formatType': 'ancestor', 'includeContext': 'False', 'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ", 'role': 'application'}
+12:22:52.354790 - AXUtilitiesRelation: [application: 'accerciser' (0x7a2e7dfcc640)]  is labelled by: []
+12:22:52.354819 - GENERATOR: _generate_accessible_label: []
+12:22:52.354924 - GENERATOR: _generate_accessible_name: [accerciser]
+12:22:52.355019 - GENERATOR: _generate_accessible_label_and_name: [accerciser]
+12:22:52.355905 - BRAILLE GENERATOR: _generate_accessible_role: [application]
+12:22:52.355937 - BRAILLE: Not contracting 'accerciser application' because contracted braille is not enabled.
+12:22:52.355976 - BRAILLE GENERATOR: Results: [COMPONENT: 'accerciser application', cursor offset:0]
+12:22:52.356109 - BRAILLE GENERATOR: _generate_ancestors: [COMPONENT: 'accerciser application', cursor offset:0]
+12:22:52.356317 - AXUtilitiesRelation: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  is labelled by: []
+12:22:52.356348 - GENERATOR: _generate_accessible_label: []
+12:22:52.356462 - GENERATOR: _generate_accessible_name: [Accerciser 无障碍功能探测器]
+12:22:52.356570 - GENERATOR: _generate_accessible_label_and_name: [Accerciser 无障碍功能探测器]
+12:22:52.357022 - BRAILLE GENERATOR: _generate_accessible_role: [frame]
+12:22:52.358362 - AXUtilities: Unfocused alerts and dialogs for [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] : []
+12:22:52.358393 - BRAILLE GENERATOR: _generate_alert_and_dialog_count: []
+12:22:52.358406 - BRAILLE: Not contracting 'Accerciser 无障碍功能探测器 frame' because contracted braille is not enabled.
+12:22:52.358766 - AXUtilitiesRelation: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  is described by: []
+12:22:52.358803 - GENERATOR: _generate_accessible_description: []
+12:22:52.358933 - GENERATOR: _generate_state_current: []
+12:22:52.358990 - BRAILLE GENERATOR: Results: [COMPONENT: 'accerciser application', cursor offset:0, REGION: ' ', cursor offset:0, COMPONENT: 'Accerciser 无障碍功能探测器 frame', cursor offset:0]
+12:22:52.359139 - BRAILLE: Refresh. Pan: True target: 0
+12:22:52.359154 - BRAILLE: Kill flash message braille.display_line:1618 > braille.refresh:2097 > braille._prepare_refresh:1856 > braille.kill_flash:2182
+12:22:52.360467 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [app:accerciser, profile:default]
+12:22:52.360484 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:52.360520 - BRAILLE: Last text object: None (Caret: 0, Line: 0, Cell: 0)
+12:22:52.360561 - BRAILLE: Current text object: None (Caret: 0, Line: 0). On same line: False
+12:22:52.360574 - BRAILLE: Line 0: 'accerciser application Accerciser 无障碍功能探测器 frame' focusOffset: 23 [[0, 23], [23, 48]]
+12:22:52.360585 - BRAILLE: Cursor offset in line string is: 23
+12:22:52.360598 - BRAILLE: Adjusting offset to 23 (unhandled condition)
+12:22:52.360605 - BRAILLE: Current range: (23, 55). Target cell: 0
+12:22:52.360613 - BRAILLE LINE:  'accerciser application Accerciser 无障碍功能探测器 frame'
+12:22:52.360619 -      VISIBLE:  'Accerciser 无障碍功能探测器 frame', cursor=1
+12:22:52.360644 - BRAILLE: Enabling braille. BrlAPI running: False
+12:22:52.360650 - BRAILLE: Need to initialize first.
+12:22:52.360672 - BRAILLE: Initializing. Callback: input_event_manager.InputEventManager.process_braille_event
+12:22:52.360678 - BRAILLE: BrlAPI connection already in progress.
+12:22:52.361456 - AXTable: Setting last cell coordinates to row=-1, column=-1
+12:22:52.361669 - FOCUS MANAGER: Setting last cursor position to [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  -1
+12:22:52.362390 - FOCUS MANAGER: Active window is [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  focus_manager.set_locus_of_focus:327 > focus_manager._save_object_details:254 > ax_utilities_event.save_object_info_for_events:195 > focus_manager.get_active_window:342
+12:22:52.363676 - SCRIPT MANAGER: Getting script for [application: 'accerciser' (0x7a2e7dfcc640)]  [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:52.363873 - SCRIPT MANAGER: Script is app script accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.366032 - AXCollection: found [page tab list (0x7a2e7d65b900)]  in 0.0010s
+12:22:52.366372 - FOCUS MANAGER: Focused object in [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  is [page tab list (0x7a2e7d65b900)] 
+12:22:52.366544 - FOCUS MANAGER: Request to set locus of focus to [page tab list (0x7a2e7d65b900)]  <unknown>.<module>:373 > orca._activate_services:262 > focus_manager.set_locus_of_focus:271
+12:22:52.367152 - AXObject: Clearing AT-SPI cache on [page tab list (0x7a2e7d65b900)]  Recursive: False.  Reason: Setting locus of focus.
+12:22:52.367189 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.367874 - FOCUS MANAGER: Changing locus of focus from [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  to [page tab list (0x7a2e7d65b900)] . Notify: True
+12:22:52.368211 - FOCUS MANAGER: Region of interest: [page tab list (0x7a2e7d65b900)]  (0, 0)
+12:22:52.368741 - FOCUS MANAGER: Switching object of interest from [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  to [page tab list (0x7a2e7d65b900)] 
+12:22:52.374560 - DOCUMENT PRESENTER: Updating mode for focus change. Old focus: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  old doc: None New focus: [page tab list (0x7a2e7d65b900)]  new doc: None
+12:22:52.374604 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.374613 - CARET NAVIGATOR: Commands suspended: False: locus of focus no longer in document
+12:22:52.374669 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:52.374684 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:52.374708 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:52.374717 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:52.374766 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.374773 - STRUCTURAL NAVIGATOR: Suspended: False: locus of focus no longer in document
+12:22:52.374803 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:52.374811 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:52.374829 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:52.374837 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:52.374904 - STRUCTURAL NAVIGATOR: Setting mode for accerciser (module=orca.scripts.toolkits.gtk.script) to NavigationMode.OFF
+12:22:52.374928 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.374951 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:52.374958 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:52.374975 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:52.374982 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:52.375048 - CARET NAVIGATOR: Setting enabled state for accerciser (module=orca.scripts.toolkits.gtk.script) to False
+12:22:52.375069 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.375088 - GSETTINGS SCHEMA HANDLE: keybindings/keyboard-layout not set [app:accerciser, profile:default]
+12:22:52.375095 - GSETTINGS REGISTRY: keybindings/keyboard-layout using default value = 'desktop'
+12:22:52.375111 - GSETTINGS SCHEMA HANDLE: keybindings/desktop-modifier-keys not set [app:accerciser, profile:default]
+12:22:52.375118 - GSETTINGS REGISTRY: keybindings/desktop-modifier-keys using default value = ['Insert', 'KP_Insert']
+12:22:52.377252 - SCRIPT UTILITIES: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  is top-level object for: [page tab list (0x7a2e7d65b900)] 
+12:22:52.377414 - FOCUS MANAGER: Request to set active window to [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:52.377427 - FOCUS MANAGER: Setting active window to existing active window
+12:22:52.379386 - SCRIPT MANAGER: Getting script for [application: 'accerciser' (0x7a2e7dfcc640)]  [page tab list (0x7a2e7d65b900)] 
+12:22:52.379678 - SCRIPT MANAGER: Script is app script accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.379693 - PRESENTATION MANAGER: Not interrupting for locusOfFocus change: event is None
+12:22:52.379867 - FOCUS MANAGER: Active mode: focus-tracking Object of interest: [page tab list (0x7a2e7d65b900)] 
+12:22:52.379912 - GSETTINGS SCHEMA HANDLE: speech/enable not set [app:accerciser, profile:default]
+12:22:52.379921 - GSETTINGS REGISTRY: speech/enable using default value = True
+12:22:52.379946 - GSETTINGS SCHEMA HANDLE: speech/verbosity-level not set [app:accerciser, profile:default]
+12:22:52.379953 - GSETTINGS REGISTRY: speech/verbosity-level using default value = 'verbose'
+12:22:52.380096 - FOCUS MANAGER: Locus of focus is [page tab list (0x7a2e7d65b900)] 
+12:22:52.380125 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.380152 - GSETTINGS SCHEMA HANDLE: speech/only-speak-displayed-text not set [app:accerciser, profile:default]
+12:22:52.380160 - GSETTINGS REGISTRY: speech/only-speak-displayed-text using default value = False
+12:22:52.380178 - GSETTINGS SCHEMA HANDLE: speech/speak-description not set [app:accerciser, profile:default]
+12:22:52.380185 - GSETTINGS REGISTRY: speech/speak-description using default value = True
+12:22:52.380204 - GSETTINGS SCHEMA HANDLE: speech/speak-tutorial-messages not set [app:accerciser, profile:default]
+12:22:52.380211 - GSETTINGS REGISTRY: speech/speak-tutorial-messages using default value = True
+12:22:52.380227 - GSETTINGS SCHEMA HANDLE: speech/speak-position-in-set not set [app:accerciser, profile:default]
+12:22:52.380233 - GSETTINGS REGISTRY: speech/speak-position-in-set using default value = False
+12:22:52.380250 - GSETTINGS SCHEMA HANDLE: speech/speak-widget-mnemonic not set [app:accerciser, profile:default]
+12:22:52.380255 - GSETTINGS REGISTRY: speech/speak-widget-mnemonic using default value = True
+12:22:52.380272 - GSETTINGS SCHEMA HANDLE: speech/speak-blank-lines not set [app:accerciser, profile:default]
+12:22:52.380278 - GSETTINGS REGISTRY: speech/speak-blank-lines using default value = True
+12:22:52.380295 - GSETTINGS SCHEMA HANDLE: speech/speak-indentation-and-justification not set [app:accerciser, profile:default]
+12:22:52.380301 - GSETTINGS REGISTRY: speech/speak-indentation-and-justification using default value = False
+12:22:52.380317 - GSETTINGS SCHEMA HANDLE: speech/announce-cell-headers not set [app:accerciser, profile:default]
+12:22:52.380323 - GSETTINGS REGISTRY: speech/announce-cell-headers using default value = True
+12:22:52.380340 - GSETTINGS SCHEMA HANDLE: speech/announce-cell-coordinates not set [app:accerciser, profile:default]
+12:22:52.380345 - GSETTINGS REGISTRY: speech/announce-cell-coordinates using default value = True
+12:22:52.380362 - GSETTINGS SCHEMA HANDLE: speech/announce-spreadsheet-cell-coordinates not set [app:accerciser, profile:default]
+12:22:52.380367 - GSETTINGS REGISTRY: speech/announce-spreadsheet-cell-coordinates using default value = True
+12:22:52.380383 - GSETTINGS SCHEMA HANDLE: speech/announce-blockquote not set [app:accerciser, profile:default]
+12:22:52.380388 - GSETTINGS REGISTRY: speech/announce-blockquote using default value = True
+12:22:52.380403 - GSETTINGS SCHEMA HANDLE: speech/announce-form not set [app:accerciser, profile:default]
+12:22:52.380409 - GSETTINGS REGISTRY: speech/announce-form using default value = True
+12:22:52.380425 - GSETTINGS SCHEMA HANDLE: speech/announce-landmark not set [app:accerciser, profile:default]
+12:22:52.380430 - GSETTINGS REGISTRY: speech/announce-landmark using default value = True
+12:22:52.380446 - GSETTINGS SCHEMA HANDLE: speech/announce-list not set [app:accerciser, profile:default]
+12:22:52.380451 - GSETTINGS REGISTRY: speech/announce-list using default value = True
+12:22:52.380467 - GSETTINGS SCHEMA HANDLE: speech/announce-grouping not set [app:accerciser, profile:default]
+12:22:52.380473 - GSETTINGS REGISTRY: speech/announce-grouping using default value = True
+12:22:52.380489 - GSETTINGS SCHEMA HANDLE: speech/announce-table not set [app:accerciser, profile:default]
+12:22:52.380494 - GSETTINGS REGISTRY: speech/announce-table using default value = True
+12:22:52.380891 - GENERATOR: _get_functional_role: page-tab-list
+12:22:52.381051 - SPEECH GENERATOR: [page tab list (0x7a2e7d65b900)]  lacks dedicated generator
+12:22:52.381403 - SPEECH GENERATOR: speech_generator.SpeechGenerator._generate_default_presentation for [page tab list (0x7a2e7d65b900)]  args: {'formatType': 'unfocused', 'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ", 'role': 'page-tab-list'}
+12:22:52.383464 - SPEECH GENERATOR: _generate_old_ancestors: []
+12:22:52.384259 - AXUtilitiesObject: Looking for common ancestor of [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  and [page tab list (0x7a2e7d65b900)] 
+12:22:52.386786 - AXUtilitiesObject: Common ancestor of [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  and [page tab list (0x7a2e7d65b900)]  is [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] 
+12:22:52.387208 - GENERATOR: _get_functional_role: frame
+12:22:52.388078 - GENERATOR: _get_functional_role: split-pane
+12:22:52.389102 - GENERATOR: _get_functional_role: filler
+12:22:52.389329 - AXUtilities: [filler (0x7a2e7d688d00)]  believed to be layout only: True, has layout-only role
+12:22:52.390002 - GENERATOR: _get_functional_role: frame
+12:22:52.390796 - SPEECH GENERATOR: speech_generator.SpeechGenerator._generate_split_pane for [split pane (0x7a2e7d688b40)]  args: {'ancestorOf': '[page tab list (0x7a2e7d65b900)] ',
+                   'count': '1',
+                   'formatType': 'ancestor',
+                   'leaving': 'None',
+                   'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ",
+                   'role': 'split-pane'}
+12:22:52.390835 - SPEECH GENERATOR: Results: []
+12:22:52.390870 - SPEECH GENERATOR: _generate_new_ancestors: [[]]
+12:22:52.391132 - AXUtilitiesRelation: [page tab list (0x7a2e7d65b900)]  is labelled by: []
+12:22:52.391160 - GENERATOR: _generate_accessible_label: []
+12:22:52.391183 - SPEECH GENERATOR: _generate_accessible_label: []
+12:22:52.391543 - GENERATOR: _generate_accessible_name: []
+12:22:52.391569 - SPEECH GENERATOR: _generate_accessible_name: []
+12:22:52.391655 - GENERATOR: _generate_accessible_label_and_name: []
+12:22:52.391679 - SPEECH GENERATOR: _generate_accessible_label_and_name: []
+12:22:52.394307 - GSETTINGS SCHEMA HANDLE: voice/established not set [app:accerciser, profile:default]
+12:22:52.394340 - GSETTINGS SCHEMA HANDLE: voice/rate not set [app:accerciser, profile:default]
+12:22:52.394362 - GSETTINGS SCHEMA HANDLE: voice/pitch not set [app:accerciser, profile:default]
+12:22:52.394381 - GSETTINGS SCHEMA HANDLE: voice/volume not set [app:accerciser, profile:default]
+12:22:52.394403 - GSETTINGS SCHEMA HANDLE: voice/family-name not set [app:accerciser, profile:default]
+12:22:52.394421 - GSETTINGS SCHEMA HANDLE: voice/family-lang not set [app:accerciser, profile:default]
+12:22:52.394438 - GSETTINGS SCHEMA HANDLE: voice/family-dialect not set [app:accerciser, profile:default]
+12:22:52.394455 - GSETTINGS SCHEMA HANDLE: voice/family-gender not set [app:accerciser, profile:default]
+12:22:52.394472 - GSETTINGS SCHEMA HANDLE: voice/family-variant not set [app:accerciser, profile:default]
+12:22:52.394719 - SPEECH GENERATOR: system voice requested for [page tab list (0x7a2e7d65b900)]  language='', dialect='' Unmodified voice={'established': False}
+12:22:52.395009 - SPEECH GENERATOR: Reported locale of [page tab list (0x7a2e7d65b900)]  is zh_CN
+12:22:52.395084 - GSETTINGS SCHEMA HANDLE: voice/established not set [app:accerciser, profile:default]
+12:22:52.395109 - GSETTINGS SCHEMA HANDLE: voice/rate not set [app:accerciser, profile:default]
+12:22:52.395131 - GSETTINGS SCHEMA HANDLE: voice/pitch not set [app:accerciser, profile:default]
+12:22:52.395149 - GSETTINGS SCHEMA HANDLE: voice/volume not set [app:accerciser, profile:default]
+12:22:52.395172 - GSETTINGS SCHEMA HANDLE: voice/family-name not set [app:accerciser, profile:default]
+12:22:52.395189 - GSETTINGS SCHEMA HANDLE: voice/family-lang not set [app:accerciser, profile:default]
+12:22:52.395207 - GSETTINGS SCHEMA HANDLE: voice/family-dialect not set [app:accerciser, profile:default]
+12:22:52.395224 - GSETTINGS SCHEMA HANDLE: voice/family-gender not set [app:accerciser, profile:default]
+12:22:52.395241 - GSETTINGS SCHEMA HANDLE: voice/family-variant not set [app:accerciser, profile:default]
+12:22:52.395307 - SPEECH GENERATOR: Final voice is {'established': 'False', 'family': '{}'}
+12:22:52.395371 - SPEECH GENERATOR: _generate_accessible_role: [page tab list, {'established': 'False', 'family': '{}'}]
+12:22:52.395539 - GENERATOR: _generate_state_sensitive: []
+12:22:52.395567 - SPEECH GENERATOR: _generate_state_sensitive: []
+12:22:52.395600 - GSETTINGS SCHEMA HANDLE: speech/insert-pauses-between-utterances not set [app:accerciser, profile:default]
+12:22:52.395608 - GSETTINGS REGISTRY: speech/insert-pauses-between-utterances using default value = True
+12:22:52.395632 - GSETTINGS SCHEMA HANDLE: speech/punctuation-level not set [app:accerciser, profile:default]
+12:22:52.395639 - GSETTINGS REGISTRY: speech/punctuation-level using default value = 'most'
+12:22:52.395704 - GENERATOR: _generate_keyboard_mnemonic: []
+12:22:52.395729 - SPEECH GENERATOR: _generate_keyboard_mnemonic: []
+12:22:52.395864 - GENERATOR: _generate_state_current: []
+12:22:52.395890 - SPEECH GENERATOR: _generate_state_current: []
+12:22:52.395914 - SPEECH GENERATOR: _generate_has_click_action: []
+12:22:52.395936 - SPEECH GENERATOR: _generate_has_details: []
+12:22:52.395957 - SPEECH GENERATOR: _generate_details_for: []
+12:22:52.396373 - AXUtilitiesRelation: [page tab list (0x7a2e7d65b900)]  is described by: []
+12:22:52.396402 - GENERATOR: _generate_accessible_description: []
+12:22:52.396424 - SPEECH GENERATOR: _generate_accessible_description: []
+12:22:52.396604 - SPEECH GENERATOR: _generate_state_has_popup: []
+12:22:52.398793 - SPEECH GENERATOR: _generate_tutorial: []
+12:22:52.398887 - SPEECH GENERATOR: Results: [[], page tab list, {'established': 'False', 'family': '{}'}, PAUSE]
+12:22:52.398982 - SPEECH: Speak [[], page tab list, {'established': 'False', 'family': '{}'}, PAUSE], acss: None
+12:22:52.399010 - SPEECH OUTPUT: 'page tab list.' {'established': False}
+12:22:52.399018 - SPEECH DISPATCHER: Speaking 'page tab list.' as string
+12:22:52.399645 - SPEECH DISPATCHER: Speaking '<speak><mark name="0:4"/>page <mark name="5:8"/>tab <mark name="9:14"/>list.</speak>' 
+                  ORCA rate 50.0, pitch 5.0, volume 10.0, language zh, punctuation: MOST
+                  SD rate 2, pitch 10, volume 100, language zh-cn
+12:22:52.399971 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [app:accerciser, profile:default]
+12:22:52.399982 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:52.400188 - FOCUS MANAGER: Active mode: focus-tracking Object of interest: [page tab list (0x7a2e7d65b900)] 
+12:22:52.400221 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [app:accerciser, profile:default]
+12:22:52.400229 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:52.400254 - GSETTINGS SCHEMA HANDLE: braille/verbosity-level not set [app:accerciser, profile:default]
+12:22:52.400261 - GSETTINGS REGISTRY: braille/verbosity-level using default value = 'verbose'
+12:22:52.400432 - FOCUS MANAGER: Locus of focus is [page tab list (0x7a2e7d65b900)] 
+12:22:52.400466 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.400497 - GSETTINGS SCHEMA HANDLE: braille/rolename-style not set [app:accerciser, profile:default]
+12:22:52.400504 - GSETTINGS REGISTRY: braille/rolename-style using default value = 'verbose'
+12:22:52.400523 - GSETTINGS SCHEMA HANDLE: braille/display-ancestors not set [app:accerciser, profile:default]
+12:22:52.400529 - GSETTINGS REGISTRY: braille/display-ancestors using default value = True
+12:22:52.400547 - GSETTINGS SCHEMA HANDLE: braille/end-of-line-indicator not set [app:accerciser, profile:default]
+12:22:52.400553 - GSETTINGS REGISTRY: braille/end-of-line-indicator using default value = True
+12:22:52.400569 - GSETTINGS SCHEMA HANDLE: braille/present-mnemonics not set [app:accerciser, profile:default]
+12:22:52.400575 - GSETTINGS REGISTRY: braille/present-mnemonics using default value = True
+12:22:52.400954 - GENERATOR: _get_functional_role: page-tab-list
+12:22:52.401143 - BRAILLE GENERATOR: [page tab list (0x7a2e7d65b900)]  lacks dedicated generator
+12:22:52.401507 - BRAILLE GENERATOR: braille_generator.BrailleGenerator._generate_default_presentation for [page tab list (0x7a2e7d65b900)]  args: {'formatType': 'focused', 'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ", 'role': 'page-tab-list'}
+12:22:52.402596 - GENERATOR: _get_functional_role: split-pane
+12:22:52.402995 - BRAILLE GENERATOR: braille_generator.BrailleGenerator._generate_split_pane for [split pane (0x7a2e7d689280)]  args: {'formatType': 'ancestor', 'includeContext': 'False', 'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ", 'role': 'split-pane'}
+12:22:52.403634 - AXUtilitiesRelation: [split pane (0x7a2e7d689280)]  is labelled by: []
+12:22:52.403664 - GENERATOR: _generate_accessible_label: []
+12:22:52.404059 - GENERATOR: _generate_accessible_name: []
+12:22:52.404166 - GENERATOR: _generate_accessible_label_and_name: []
+12:22:52.404674 - BRAILLE GENERATOR: _generate_accessible_role: [horizontal splitter]
+12:22:52.404694 - BRAILLE: Not contracting 'horizontal splitter' because contracted braille is not enabled.
+12:22:52.404728 - BRAILLE GENERATOR: Results: [COMPONENT: 'horizontal splitter', cursor offset:0]
+12:22:52.405335 - AXUtilities: [filler (0x7a2e7f758880)]  believed to be layout only: True, has layout-only role
+12:22:52.406119 - GENERATOR: _get_functional_role: frame
+12:22:52.406532 - BRAILLE GENERATOR: braille_generator.BrailleGenerator._generate_frame for [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  args: {'formatType': 'ancestor', 'includeContext': 'False', 'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ", 'role': 'frame'}
+12:22:52.406841 - AXUtilitiesRelation: [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  is labelled by: []
+12:22:52.406873 - GENERATOR: _generate_accessible_label: []
+12:22:52.407009 - GENERATOR: _generate_accessible_name: [Accerciser 无障碍功能探测器]
+12:22:52.407136 - GENERATOR: _generate_accessible_label_and_name: [Accerciser 无障碍功能探测器]
+12:22:52.407502 - BRAILLE GENERATOR: _generate_accessible_role: [frame]
+12:22:52.409126 - AXUtilities: Unfocused alerts and dialogs for [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] : []
+12:22:52.409194 - BRAILLE GENERATOR: _generate_alert_and_dialog_count: []
+12:22:52.409214 - BRAILLE: Not contracting 'Accerciser 无障碍功能探测器 frame' because contracted braille is not enabled.
+12:22:52.409337 - GENERATOR: _generate_accessible_description: []
+12:22:52.409456 - GENERATOR: _generate_state_current: []
+12:22:52.409497 - BRAILLE GENERATOR: Results: [COMPONENT: 'Accerciser 无障碍功能探测器 frame', cursor offset:0]
+12:22:52.410735 - GENERATOR: _get_functional_role: application
+12:22:52.410921 - BRAILLE GENERATOR: [application: 'accerciser' (0x7a2e7dfcc640)]  lacks dedicated generator
+12:22:52.411267 - BRAILLE GENERATOR: braille_generator.BrailleGenerator._generate_default_presentation for [application: 'accerciser' (0x7a2e7dfcc640)]  args: {'formatType': 'ancestor', 'includeContext': 'False', 'priorObj': "[frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)] ", 'role': 'application'}
+12:22:52.411822 - AXUtilitiesRelation: [application: 'accerciser' (0x7a2e7dfcc640)]  is labelled by: []
+12:22:52.411850 - GENERATOR: _generate_accessible_label: []
+12:22:52.411959 - GENERATOR: _generate_accessible_name: [accerciser]
+12:22:52.412059 - GENERATOR: _generate_accessible_label_and_name: [accerciser]
+12:22:52.412828 - BRAILLE GENERATOR: _generate_accessible_role: [application]
+12:22:52.412845 - BRAILLE: Not contracting 'accerciser application' because contracted braille is not enabled.
+12:22:52.412881 - BRAILLE GENERATOR: Results: [COMPONENT: 'accerciser application', cursor offset:0]
+12:22:52.413029 - BRAILLE GENERATOR: _generate_ancestors: [COMPONENT: 'accerciser application', cursor offset:0, REGION: ' ', cursor offset:0, COMPONENT: 'Accerciser 无障碍功能探测器 frame', cursor offset:0, REGION: ' ', cursor offset:0, COMPONENT: 'horizontal splitter', cursor offset:0]
+12:22:52.413223 - AXUtilitiesRelation: [page tab list (0x7a2e7d65b900)]  is labelled by: []
+12:22:52.413251 - GENERATOR: _generate_accessible_label: []
+12:22:52.413629 - GENERATOR: _generate_accessible_name: []
+12:22:52.413726 - GENERATOR: _generate_accessible_label_and_name: []
+12:22:52.413858 - GENERATOR: _generate_text_substring: []
+12:22:52.414054 - GENERATOR: _generate_text_content: []
+12:22:52.414168 - GENERATOR: _generate_value: []
+12:22:52.414490 - BRAILLE GENERATOR: _generate_accessible_role: [page tab list]
+12:22:52.414660 - GENERATOR: _generate_state_required: []
+12:22:52.414760 - GENERATOR: _generate_state_invalid: []
+12:22:52.414811 - GENERATOR: _generate_keyboard_mnemonic: []
+12:22:52.414822 - BRAILLE: Not contracting 'page tab list' because contracted braille is not enabled.
+12:22:52.414918 - GENERATOR: _generate_accessible_description: []
+12:22:52.415016 - GENERATOR: _generate_state_current: []
+12:22:52.415095 - BRAILLE GENERATOR: Results: [COMPONENT: 'accerciser application', cursor offset:0, REGION: ' ', cursor offset:0, COMPONENT: 'Accerciser 无障碍功能探测器 frame', cursor offset:0, REGION: ' ', cursor offset:0, COMPONENT: 'horizontal splitter', cursor offset:0, REGION: ' ', cursor offset:0, COMPONENT: 'page tab list', cursor offset:0]
+12:22:52.415347 - BRAILLE: Refresh. Pan: True target: 0
+12:22:52.415360 - BRAILLE: Kill flash message braille.display_line:1618 > braille.refresh:2097 > braille._prepare_refresh:1856 > braille.kill_flash:2182
+12:22:52.416645 - GSETTINGS SCHEMA HANDLE: braille/enabled not set [app:accerciser, profile:default]
+12:22:52.416666 - GSETTINGS REGISTRY: braille/enabled using default value = True
+12:22:52.416702 - BRAILLE: Last text object: None (Caret: 0, Line: 0, Cell: 0)
+12:22:52.416741 - BRAILLE: Current text object: None (Caret: 0, Line: 0). On same line: False
+12:22:52.416752 - BRAILLE: Line 0: 'accerciser application Accerciser 无障碍功能探测器 frame horizontal splitter page tab list' focusOffset: 69 [[0, 23], [23, 49], [49, 69], [69, 82]]
+12:22:52.416760 - BRAILLE: Cursor offset in line string is: 69
+12:22:52.416770 - BRAILLE: Adjusting offset to 69 (unhandled condition)
+12:22:52.416776 - BRAILLE: Current range: (69, 101). Target cell: 0
+12:22:52.416789 - BRAILLE LINE:  'accerciser application Accerciser 无障碍功能探测器 frame horizontal splitter page tab list'
+12:22:52.416795 -      VISIBLE:  'page tab list', cursor=1
+12:22:52.416819 - BRAILLE: Enabling braille. BrlAPI running: False
+12:22:52.416824 - BRAILLE: Need to initialize first.
+12:22:52.416846 - BRAILLE: Initializing. Callback: input_event_manager.InputEventManager.process_braille_event
+12:22:52.416851 - BRAILLE: BrlAPI connection already in progress.
+12:22:52.418814 - AXTable: Setting last cell coordinates to row=-1, column=-1
+12:22:52.418982 - FOCUS MANAGER: Setting last cursor position to [page tab list (0x7a2e7d65b900)]  -1
+12:22:52.419772 - FOCUS MANAGER: Active window is [frame: 'Accerciser 无障碍功能探测器' (0x7a2e7dfce9c0)]  focus_manager.set_locus_of_focus:327 > focus_manager._save_object_details:254 > ax_utilities_event.save_object_info_for_events:195 > focus_manager.get_active_window:342
+12:22:52.420713 - SCRIPT MANAGER: Getting script for [application: 'accerciser' (0x7a2e7dfcc640)]  [page tab list (0x7a2e7d65b900)] 
+12:22:52.420948 - SCRIPT MANAGER: Script is app script accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.420965 - CLIPBOARD PRESENTER: Activating
+12:22:52.422406 - CLIPBOARD PRESENTER: Could not access klipper interface: The name org.kde.klipper was not provided by any .service files
+12:22:52.422739 - CLIPBOARD PRESENTER: Could not access GPaste interface: The name org.gnome.GPaste was not provided by any .service files
+12:22:52.422996 - CLIPBOARD PRESENTER: Using Gtk.Clipboard as fallback.
+12:22:52.423012 - CLIPBOARD PRESENTER: Activated
+12:22:52.423033 - ORCA: Starting Atspi main event loop
+12:22:52.438880 - WARNING: Braille initialization failed: BrlAPI connection unavailable.
+12:22:52.438954 - BRAILLE: Scheduling BrlAPI retry in 2000 ms.
+
+12:22:52.439447 - EVENT MANAGER: object:children-changed:add for [desktop frame: 'main' (0x7a2e7f74fc40)]  in  (22, 0, [application: 'orca' (0x7a2e7f6ee0c0)])
+12:22:52.439510 - FOCUS MANAGER: Locus of focus is [page tab list (0x7a2e7d65b900)] 
+12:22:52.439793 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:52.439821 - EVENT MANAGER: Ignoring object:children-changed:add because event is not from active app
+12:22:52.439932 - EVENT MANAGER: Dequeueing object:property-change:accessible-name for [DEAD (0x7a2e7dfcc480)]  in  (None None) (0, 0, Speech-dispatche...: 0%)
+12:22:52.440014 - EVENT MANAGER: Dequeued object:property-change:accessible-name for [DEAD (0x7a2e7dfcc480)]  in  (None None) (0, 0, Speech-dispatche...: 0%) priority: 4, counter: 0
+
+vvvvv START PRIORITY-4 OBJECT EVENT OBJECT:PROPERTY-CHANGE:ACCESSIBLE-NAME (queue size: 0) vvvvv
+12:22:52.440076 - EVENT MANAGER: Ignoring defunct object: [DEAD (0x7a2e7d69c3c0)] 
+TOTAL PROCESSING TIME: 0.0001
+^^^^^ FINISHED PRIORITY-4 OBJECT EVENT OBJECT:PROPERTY-CHANGE:ACCESSIBLE-NAME ^^^^^
+
+12:22:52.829868 - GENERATOR: Clearing cache.
+INFO: Timeout cleaning up: []
+12:22:54.464539 - BRAILLE: Attempting connection with BrlAPI.
+12:22:54.464991 - BRAILLE: BrlAPI Connection is unavailable (ConnectionError): couldn't connect to b':0' with key b'keyfile:/etc/brlapi.key+polkit': connect: No such file or directory
+                  (brlerrno 11, libcerrno 2, gaierrno 0)
+                  Is BRLTTY really running?
+12:22:54.465083 - WARNING: Braille initialization failed: BrlAPI connection unavailable.
+12:22:54.465118 - BRAILLE: Scheduling BrlAPI retry in 4000 ms.
+12:22:54.830186 - GENERATOR: Clearing cache.
+12:22:56.830585 - GENERATOR: Clearing cache.
+
+12:22:56.923948 - EVENT MANAGER: object:property-change:accessible-name for [label: '无线连接: Redmi_408 (61%)' (0x7a2e7dfcc380)]  in cinnamon (clutter 6.8.9) (0, 0, 无线连接: Redmi_408 (61%))
+12:22:56.924233 - FOCUS MANAGER: Locus of focus is [page tab list (0x7a2e7d65b900)] 
+12:22:56.925302 - EVENT MANAGER: Queueing object:property-change:accessible-name for [label: '无线连接: Redmi_408 (61%)' (0x7a2e7f688200)]  in cinnamon (clutter 6.8.9) (0, 0, 无线连接: Redmi_408 (61%))
+12:22:56.925538 - EVENT MANAGER: App for event source is [application: 'cinnamon' (0x7a2e7dfa7b40)] 
+12:22:56.925769 - SCRIPT MANAGER: Getting script for [application: 'cinnamon' (0x7a2e7dfa7b40)]  [label: '无线连接: Redmi_408 (61%)' (0x7a2e7f6c4600)] 
+12:22:56.926618 - SCRIPT MANAGER: Creating toolkit script for [application: 'cinnamon' (0x7a2e7dfa7b40)]  [label: '无线连接: Redmi_408 (61%)' (0x7a2e7f6c4600)]  clutter
+12:22:56.926908 - SCRIPT MANAGER: Mapped [application: 'cinnamon' (0x7a2e7dfa7b40)]  to cinnamon
+12:22:56.929001 - DEFAULT: Setting up commands for [application: 'cinnamon' (0x7a2e7dfa7b40)] 
+12:22:56.929056 - DEFAULT: Commands already initialized.
+12:22:56.929085 - SCRIPT: cinnamon (module=orca.scripts.default) initialized
+12:22:56.929247 - SCRIPT MANAGER: Default script created for [application: 'cinnamon' (0x7a2e7dfa7b40)]  (obj:  [label: '无线连接: Redmi_408 (61%)' (0x7a2e7f6c4600)] )
+12:22:56.929393 - SCRIPT MANAGER: Script is app script cinnamon (module=orca.scripts.default)
+12:22:56.929723 - EVENT MANAGER: object:property-change:accessible-name for [label: '无线连接: Redmi_408 (61%)' (0x7a2e7d6a16c0)]  in cinnamon (clutter 6.8.9) (0, 0, 无线连接: Redmi_408 (61%)) has priority level: 4
+12:22:56.929906 - EVENT MANAGER: Queued object:property-change:accessible-name for [label: '无线连接: Redmi_408 (61%)' (0x7a2e7d6a16c0)]  in cinnamon (clutter 6.8.9) (0, 0, 无线连接: Redmi_408 (61%)) priority: 4, counter: 1
+12:22:56.930084 - EVENT MANAGER: Dequeueing object:property-change:accessible-name for [label: '无线连接: Redmi_408 (61%)' (0x7a2e7d6a1680)]  in cinnamon (clutter 6.8.9) (0, 0, 无线连接: Redmi_408 (61%))
+12:22:56.930153 - EVENT MANAGER: Dequeued object:property-change:accessible-name for [label: '无线连接: Redmi_408 (61%)' (0x7a2e7d6a1800)]  in cinnamon (clutter 6.8.9) (0, 0, 无线连接: Redmi_408 (61%)) priority: 4, counter: 1
+
+vvvvv START PRIORITY-4 OBJECT EVENT OBJECT:PROPERTY-CHANGE:ACCESSIBLE-NAME (queue size: 0) vvvvv
+12:22:56.933528 - EVENT SOURCE:
+                  app='cinnamon (clutter 6.8.9)' name='无线连接: Redmi_408 (61%)' role='label' axid='' id=0x7a2e7dfed680
+                  description=''
+                  help=''
+                  locale='zh_CN.UTF-8'
+                  states=''
+                  relations=''
+                  actions=''
+                  interfaces='Action, Collection, Component'
+                  attributes='toolkit:clutter'
+                  text=''
+                  path=[-1, 0, 0, 0, 48]
+                  
+12:22:56.933686 - SCRIPT MANAGER: Active script is: accerciser (module=orca.scripts.toolkits.gtk.script)
+12:22:56.933847 - FOCUS MANAGER: Locus of focus is [page tab list (0x7a2e7d65b900)] 
+12:22:56.934047 - EVENT MANAGER: Getting script for event for [application: 'cinnamon' (0x7a2e7dfa7b40)]  [label: '无线连接: Redmi_408 (61%)' (0x7a2e7d6a18c0)] 
+12:22:56.934169 - SCRIPT MANAGER: Getting script for [application: 'cinnamon' (0x7a2e7dfa7b40)]  [label: '无线连接: Redmi_408 (61%)' (0x7a2e7d6a18c0)] 
+12:22:56.934335 - SCRIPT MANAGER: Script is app script cinnamon (module=orca.scripts.default)
+12:22:56.934419 - EVENT MANAGER: Script for event is cinnamon (module=orca.scripts.default)
+12:22:56.951683 - EVENT MANAGER: Change active script: False (No reason found to activate a different script.)
+12:22:56.951745 - EVENT MANAGER: Processing object:property-change:accessible-name: script handles events when inactive
+12:22:56.951912 - AXUtilitiesEvent: The event source is not showing.
+12:22:56.952001 - FOCUS MANAGER: Locus of focus is [page tab list (0x7a2e7d65b900)] 
+TOTAL PROCESSING TIME: 0.0219
+^^^^^ FINISHED PRIORITY-4 OBJECT EVENT OBJECT:PROPERTY-CHANGE:ACCESSIBLE-NAME ^^^^^
+
+12:22:58.465625 - BRAILLE: Attempting connection with BrlAPI.
+12:22:58.466767 - BRAILLE: BrlAPI Connection is unavailable (ConnectionError): couldn't connect to b':0' with key b'keyfile:/etc/brlapi.key+polkit': connect: No such file or directory
+                  (brlerrno 11, libcerrno 2, gaierrno 0)
+                  Is BRLTTY really running?
+12:22:58.467200 - WARNING: Braille initialization failed: BrlAPI connection unavailable.
+12:22:58.467310 - BRAILLE: Scheduling BrlAPI retry in 8000 ms.
+12:22:58.830970 - GENERATOR: Clearing cache.
+
+12:23:00.003227 - EVENT MANAGER: object:property-change:accessible-name for [label: '12:23' (0x7a2e7f6c4600)]  in cinnamon (clutter 6.8.9) (0, 0, 12:23)
+12:23:00.003401 - FOCUS MANAGER: Locus of focus is [page tab list (0x7a2e7d65b900)] 
+12:23:00.004077 - EVENT MANAGER: Queueing object:property-change:accessible-name for [label: '12:23' (0x7a2e7d6a2200)]  in cinnamon (clutter 6.8.9) (0, 0, 12:23)
+12:23:00.004197 - EVENT MANAGER: App for event source is [application: 'cinnamon' (0x7a2e7dfa7b40)] 
+12:23:00.004310 - SCRIPT MANAGER: Getting script for [application: 'cinnamon' (0x7a2e7dfa7b40)]  [label: '12:23' (0x7a2e7d6a2140)] 
+12:23:00.004962 - SCRIPT MANAGER: Script is app script cinnamon (module=orca.scripts.default)
+12:23:00.005291 - EVENT MANAGER: object:property-change:accessible-name for [label: '12:23' (0x7a2e7d6a22c0)]  in cinnamon (clutter 6.8.9) (0, 0, 12:23) has priority level: 4
+12:23:00.005550 - EVENT MANAGER: Queued object:property-change:accessible-name for [label: '12:23' (0x7a2e7d6a23c0)]  in cinnamon (clutter 6.8.9) (0, 0, 12:23) priority: 4, counter: 2
+12:23:00.005731 - EVENT MANAGER: Dequeueing object:property-change:accessible-name for [label: '12:23' (0x7a2e7d6a24c0)]  in cinnamon (clutter 6.8.9) (0, 0, 12:23)
+12:23:00.005796 - EVENT MANAGER: Dequeued object:property-change:accessible-name for [label: '12:23' (0x7a2e7d6a2480)]  in cinnamon (clutter 6.8.9) (0, 0, 12:23) priority: 4, counter: 2
+
+vvvvv START PRIORITY-4 OBJECT EVENT OBJECT:PROPERTY-CHANGE:ACCESSIBLE-NAME (queue size: 0) vvvvv
+12:23:00.006891 - EVENT SOURCE:
+                  app='cinnamon (clutter 6.8.9)' name='12:23' role='label' axid='' id=0x7a2e7f75a480
+                  description=''
+                  help=''
+                  locale='zh_CN.UTF-8'
+                  states='enabled, sensitive, showing, visible'
+                  relations='label-for: [panel]'
+                  actions=''
+                  interfaces='Action, Collection, Component'
+                  attributes='toolkit:clutter'
+                  text=''
+                  path=[-1, 0, 0, 0, 6, 2, 8, 0, 0]
+                  

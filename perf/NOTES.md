@@ -30,9 +30,13 @@ The `icon_removed` callback keeps the original `g_list_index()` because removal 
 after the icon is detached from `details->icons` (batch map may be stale), and removal
 was not the profiled hotspot.
 
+## Evidence version attribution
+- Controlled multi-run A/B wall-clock + perf-stat numbers in `AB-RESULTS.md` were measured on the earlier full-index prototype (O(N) map per batch).
+- The frozen batch-only Scheme A in this patch has: successful compile/install, 100k sanity (`5.946s / 309ms`), 10k callback-level `g_list_index` assertion, 100k O(B) assertion, batch-distribution log, and stock-vs-patched ATK A/B equivalence (`ACCESSIBILITY-TESTS.md`). Its own full multi-run A/B was not repeated.
+
 ## Not measured / risk
-- Accessibility behavior (Orca/Accerciser, add/remove/reorder) not manually verified.
-- Controlled 100k/50k wall-clock + perf stat evidence exists (see `AB-RESULTS.md`), but no cold/hot cache split and no non-empty-files/thumbnails/list-view/network workloads.
+- Accessibility A/B equivalence and 1k child/index checks passed (`ACCESSIBILITY-TESTS.md`); live Orca keyboard-navigation speech was not automated (Wayland lacks input injection here). Pre-existing upstream AT-SPI cache quirks are documented there.
+- No cold/hot cache split and no non-empty-files/thumbnails/list-view/network workloads.
 - `nemo-desktop` must be restarted to load the new library.
 - Debug O(B) assertion checks batch-order/index invariant in `finish_adding_new_icons()` when assertions are enabled (including `hash_table_size == batch_size`). 100k run with this assertion enabled passed (no abort, load completed).
 - 100k debug run (temp instrumentation, not committed): batches observed (size/icons): 0/0, 0/0, 2700/2700, 3800/6500, 11500/18000, 16900/34900, 19800/54700, 19400/74100, 19300/93400, 6600/100000, 0/100000. 10k run with callback-side `g_assert_cmpint(index==g_list_index(...))` passed (batches 0,0,3600,3600,2800,0).
