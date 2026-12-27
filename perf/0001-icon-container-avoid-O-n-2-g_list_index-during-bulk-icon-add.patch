@@ -1,16 +1,19 @@
-From c74ebd551d2f342e397c187c8c164ae59f0f2781 Mon Sep 17 00:00:00 2001
-From: OpenCode <opencode@local>
-Date: Sat, 26 Dec 2026 20:24:26 +0800
+From 80e2291e266a54783530dbd5a3140de8093180ff Mon Sep 17 00:00:00 2001
+From: numuly <2309679559@qq.com>
+Date: Sun, 27 Dec 2026 12:33:00 +0800
 Subject: [PATCH] icon-container: avoid O(n^2) g_list_index during bulk icon
  add
 
-Build a temporary icon->index map once per bulk add batch so the
-accessible icon_added/icon_removed callbacks can resolve the icon
-position in O(1) instead of scanning container->details->icons for
-every icon. Fall back to g_list_index when no batch map is active or an
-icon is not found, preserving existing behavior outside bulk loads.
+Build a temporary icon -> index+1 map for the current bulk-add batch
+(O(B)) and use it in nemo_icon_container_accessible_icon_added_cb to
+resolve the ATK child index in O(1) instead of scanning
+container->details->icons for every icon (O(n^2) per batch).
 
-Co-authored-by: OpenCode <opencode@local>
+After new_icons is reversed in finish_adding_new_icons(), the batch
+occupies the head of details->icons in reverse order, so the icon at
+position i has list index B-1-i. Fall back to g_list_index when no map
+is active or the icon is missing; icon_removed keeps the original
+g_list_index lookup.
 ---
  libnemo-private/nemo-icon-container.c | 30 ++++++++++++++++++++++++-
  libnemo-private/nemo-icon-private.h   |  3 +++
