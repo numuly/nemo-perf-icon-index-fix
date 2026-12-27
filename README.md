@@ -59,9 +59,8 @@ The scripts are evidence artifacts, not polished portable tooling. Before runnin
 
 1. Build/install Nemo from this source snapshot with the patch applied (or apply `perf/0001-...patch` to a matching Nemo 6.8.7 source).
 2. Prepare a local test directory (the original measurements used tmpfs with empty files, e.g. 10k/100k).
-3. Run `perf/bench.sh` after adjusting `BIN`, `LARGE`, `SMALL`, and `SAMPLES` for your machine.
-
-The benchmark uses Nemo's built-in loading timer (`Folder load time ... First render ...` from `src/nemo-view.c`).
+3. Use Nemo's built-in loading timer (`Folder load time ... First render ...` from `src/nemo-view.c`) with `NEMO_BENCHMARK_LOADING=1`.
+4. For CPU profiling, use `perf/bench.sh <nemo-pid> <dir> <out.data> [duration-seconds]` (see script header for the example).
 
 ### Accessibility / AT-SPI A/B
 

@@ -1,9 +1,49 @@
-import os, sys, time, threading, json, re, subprocess
+import os, sys, time, threading, json, subprocess
 import pyatspi
 
+"""
+AT-SPI A/B capture for Nemo icon-view.
+
+Usage:
+  python3 perf/a11y_ab.py OUT.json
+
+Environment (defaults match the original test machine):
+  A11Y_WORKDIR      directory observed by the main Nemo window (default: /tmp/opencode/a11y-ab)
+  A11Y_LARGE_DIR    directory for the 1k-child check (default: /tmp/opencode/a11y-1k)
+  A11Y_LARGE_CMD    optional shell command to launch Nemo for A11Y_LARGE_DIR
+                    (default: launches /usr/bin/nemo <A11Y_LARGE_DIR> with current env)
+  NEMO_BIN          nemo binary (default: /usr/bin/nemo)
+  DISPLAY           X11 display (default: :0)
+  XDG_RUNTIME_DIR   runtime dir (default: /run/user/<uid>)
+  DBUS_SESSION_BUS_ADDRESS  session bus (default: current env)
+
+Menu labels (override for non-Chinese locales):
+  A11Y_MENU_RELOAD  default: 重新加载(R)
+  A11Y_MENU_BY_TYPE default: 按类型(T)
+  A11Y_MENU_BY_NAME default: 按名称(N)
+  A11Y_LABEL_ICON_VIEW default: 图标视图
+  A11Y_LABEL_TMP    default: tmp
+"""
+
 OUT = sys.argv[1]
-D = '/tmp/opencode/a11y-ab'
-env = 'DISPLAY=:0 XDG_RUNTIME_DIR=/run/user/1000 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus'
+D = os.environ.get('A11Y_WORKDIR', '/tmp/opencode/a11y-ab')
+LARGE_DIR = os.environ.get('A11Y_LARGE_DIR', '/tmp/opencode/a11y-1k')
+NEMO_BIN = os.environ.get('NEMO_BIN', '/usr/bin/nemo')
+DISPLAY = os.environ.get('DISPLAY', ':0')
+XDG_RUNTIME_DIR = os.environ.get('XDG_RUNTIME_DIR', f'/run/user/{os.getuid()}')
+DBUS_SESSION_BUS_ADDRESS = os.environ.get('DBUS_SESSION_BUS_ADDRESS', f'unix:path={XDG_RUNTIME_DIR}/bus')
+
+LABEL_ICON_VIEW = os.environ.get('A11Y_LABEL_ICON_VIEW', '图标视图')
+MENU_RELOAD = os.environ.get('A11Y_MENU_RELOAD', '重新加载(R)')
+MENU_BY_TYPE = os.environ.get('A11Y_MENU_BY_TYPE', '按类型(T)')
+MENU_BY_NAME = os.environ.get('A11Y_MENU_BY_NAME', '按名称(N)')
+LABEL_TMP = os.environ.get('A11Y_LABEL_TMP', 'tmp')
+LABEL_WORKDIR = os.environ.get('A11Y_LABEL_WORKDIR', os.path.basename(D.rstrip('/')))
+
+child_env = os.environ.copy()
+child_env.setdefault('DISPLAY', DISPLAY)
+child_env.setdefault('XDG_RUNTIME_DIR', XDG_RUNTIME_DIR)
+child_env.setdefault('DBUS_SESSION_BUS_ADDRESS', DBUS_SESSION_BUS_ADDRESS)
 
 reg = pyatspi.Registry
 EV = []
@@ -41,7 +81,7 @@ def pane():
     for _ in range(20):
         a=app()
         if a:
-            v=find(a, lambda o: o.getRoleName()=='layered pane' and o.name=='图标视图')
+            v=find(a, lambda o: o.getRoleName()=='layered pane' and o.name==LABEL_ICON_VIEW)
             if v: return v[0]
         time.sleep(0.3)
     raise RuntimeError('no icon view')
@@ -71,7 +111,7 @@ def snap(p, check_indices=True):
             names.append('<err>'); bad.append(i)
     return {'count': cnt, 'names': names, 'bad_indices': bad}
 
-result = {'version': subprocess.check_output(['/usr/bin/nemo','--version'],text=True).strip(), 'steps': {}}
+result = {'version': subprocess.check_output([NEMO_BIN,'--version'], text=True).strip(), 'steps': {}}
 p = pane()
 def step(label, sleep_t=1.6, check_indices=True):
     time.sleep(sleep_t)
@@ -85,18 +125,22 @@ step('burst_add')
 for i in range(1,4): os.remove(f'{D}/burst_{i}.txt')
 for i in range(6,9): open(f'{D}/burst_{i}.txt','w').write(str(i))
 step('burst_mixed')
-act('重新加载(R)','menu item'); step('reload', 2.2)
-act('按类型(T)','check menu item'); step('sort_type', 1.8)
-act('按名称(N)','check menu item'); step('sort_name', 1.8)
-# navigate: click path bar 'tmp', then 'a11y-ab'
-act('tmp','toggle button'); time.sleep(1.5)
+act(MENU_RELOAD,'menu item'); step('reload', 2.2)
+act(MENU_BY_TYPE,'check menu item'); step('sort_type', 1.8)
+act(MENU_BY_NAME,'check menu item'); step('sort_name', 1.8)
+# navigate: click path bar parent, then workdir
+act(LABEL_TMP,'toggle button'); time.sleep(1.5)
 result['steps']['nav_parent'] = {'events': drain(), 'title': None}
-act('a11y-ab','toggle button'); step('nav_return', 1.8)
+act(LABEL_WORKDIR,'toggle button'); step('nav_return', 1.8)
 
 # large dir check (1000 files) in separate window
-subprocess.Popen(f'runuser -u mint -- env {env} /usr/bin/nemo /tmp/opencode/a11y-1k >/tmp/opencode/nemo-1k.out 2>&1', shell=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+large_cmd = os.environ.get('A11Y_LARGE_CMD')
+if large_cmd:
+    subprocess.Popen(large_cmd, shell=True, env=child_env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+else:
+    subprocess.Popen([NEMO_BIN, LARGE_DIR], env=child_env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
 time.sleep(4)
-p1k = find(app(), lambda o: o.getRoleName()=='layered pane' and o.name=='图标视图')[0][0]
+p1k = find(app(), lambda o: o.getRoleName()=='layered pane' and o.name==LABEL_ICON_VIEW)[0]
 s = snap(p1k, check_indices=False)
 big_names = [n for n in s['names'] if n]
 big_bad=[]
