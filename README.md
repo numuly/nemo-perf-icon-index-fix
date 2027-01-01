@@ -4,6 +4,8 @@ Evidence repository for [linuxmint/nemo#3939](https://github.com/linuxmint/nemo/
 
 This repository is an evidence/package repo, not a Nemo development fork. The actual PR changes only 3 source files; the patch and supporting evidence are kept here for review and reproduction.
 
+> Related: [numuly/nemo-sort-probe](https://github.com/numuly/nemo-sort-probe) is the separate investigation log (Phase 1/2 sort-path probe + Phase 3 verification of the reviewer’s follow-up index-cache patch). The two repos are related to the same PR but record different patches/stages; do not treat them as competing fixes.
+
 ## Baseline
 
 - Nemo **6.8.7** (`meson.build` in this snapshot reports `6.8.7`).
