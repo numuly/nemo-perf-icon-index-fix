@@ -1,6 +1,6 @@
 INFO: Cleaning up these PIDs: []
 12:22:50.898069 - INFO: Preparing to launch.
-12:22:50.899716 - ORCA: Attempt to load orca-customizations from /home/mint/.local/share/orca/orca-customizations.py succeeded.
+12:22:50.899716 - ORCA: Attempt to load orca-customizations from /home/user/.local/share/orca/orca-customizations.py succeeded.
 12:22:50.910451 - INFO: About to launch Orca.
 12:22:50.912633 - ORCA: Accessibility enabled: true
 12:22:50.923360 - GSETTINGS REGISTRY: No dconf settings found; proceeding with migration.
